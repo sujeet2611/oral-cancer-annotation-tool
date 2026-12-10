@@ -1,0 +1,476 @@
+{
+  "nodes": [
+    {
+      "id": "src_assets_images_oral_cancer_logo_asset",
+      "label": "Oral Cancer Logo Image Asset",
+      "file_type": "image",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_brand_mark",
+      "label": "Oral Cancer Product Brand Mark",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_wordmark",
+      "label": "ORAL CANCER Wordmark",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_head_profile_glyph",
+      "label": "Human Head Profile Glyph",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_oral_cavity_anatomy",
+      "label": "Oral Cavity and Pharynx Anatomy Motif",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_line_art_outline_style",
+      "label": "Single-Weight Line Art Outline Style",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_neon_glow_treatment",
+      "label": "Neon Glow Visual Treatment",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_indigo_blue_palette",
+      "label": "Indigo Blue Brand Palette",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_dark_background_composition",
+      "label": "Dark Background Composition",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_horizontal_lockup",
+      "label": "Horizontal Icon-Plus-Text Lockup",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_oral_cancer_domain",
+      "label": "Oral Cancer Clinical Domain",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_medical_screening_identity",
+      "label": "Medical Screening Product Identity",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_app_header_splash_usage",
+      "label": "App Header and Splash Screen Usage",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_dark_theme_ui",
+      "label": "Dark Theme UI Context",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_static_asset_bundle",
+      "label": "Frontend Static Asset Bundle",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_icmr_project_branding",
+      "label": "ICMR Project Branding Association",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_patient_facing_reassurance_rationale",
+      "label": "Rationale: Abstract Anatomy Over Clinical Imagery",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_assets_images_oral_cancer_logo_asset",
+      "target": "src_assets_images_oral_cancer_logo_brand_mark",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_asset",
+      "target": "src_assets_images_oral_cancer_logo_wordmark",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_asset",
+      "target": "src_assets_images_oral_cancer_logo_head_profile_glyph",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_asset",
+      "target": "src_assets_images_oral_cancer_logo_neon_glow_treatment",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_asset",
+      "target": "src_assets_images_oral_cancer_logo_dark_background_composition",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_brand_mark",
+      "target": "src_assets_images_oral_cancer_logo_horizontal_lockup",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_horizontal_lockup",
+      "target": "src_assets_images_oral_cancer_logo_head_profile_glyph",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_horizontal_lockup",
+      "target": "src_assets_images_oral_cancer_logo_wordmark",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_head_profile_glyph",
+      "target": "src_assets_images_oral_cancer_logo_oral_cavity_anatomy",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_head_profile_glyph",
+      "target": "src_assets_images_oral_cancer_logo_line_art_outline_style",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_wordmark",
+      "target": "src_assets_images_oral_cancer_logo_oral_cancer_domain",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_oral_cavity_anatomy",
+      "target": "src_assets_images_oral_cancer_logo_oral_cancer_domain",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_neon_glow_treatment",
+      "target": "src_assets_images_oral_cancer_logo_indigo_blue_palette",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_neon_glow_treatment",
+      "target": "src_assets_images_oral_cancer_logo_dark_background_composition",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_brand_mark",
+      "target": "src_assets_images_oral_cancer_logo_medical_screening_identity",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_medical_screening_identity",
+      "target": "src_assets_images_oral_cancer_logo_oral_cancer_domain",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_asset",
+      "target": "src_assets_images_oral_cancer_logo_static_asset_bundle",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_asset",
+      "target": "src_assets_images_oral_cancer_logo_app_header_splash_usage",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_dark_background_composition",
+      "target": "src_assets_images_oral_cancer_logo_dark_theme_ui",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_indigo_blue_palette",
+      "target": "src_assets_images_oral_cancer_logo_dark_theme_ui",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_app_header_splash_usage",
+      "target": "src_assets_images_oral_cancer_logo_dark_theme_ui",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_patient_facing_reassurance_rationale",
+      "target": "src_assets_images_oral_cancer_logo_line_art_outline_style",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_patient_facing_reassurance_rationale",
+      "target": "src_assets_images_oral_cancer_logo_head_profile_glyph",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_line_art_outline_style",
+      "target": "src_assets_images_oral_cancer_logo_static_asset_bundle",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.55,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_brand_mark",
+      "target": "src_assets_images_oral_cancer_logo_icmr_project_branding",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_icmr_project_branding",
+      "target": "src_assets_images_oral_cancer_logo_medical_screening_identity",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_neon_glow_treatment",
+      "target": "src_assets_images_oral_cancer_logo_medical_screening_identity",
+      "relation": "semantically_similar_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.2,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oral_cancer_logo_oral_cavity_anatomy",
+      "target": "src_assets_images_oral_cancer_logo_app_header_splash_usage",
+      "relation": "shares_data_with",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.15,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oral_cancer_logo.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

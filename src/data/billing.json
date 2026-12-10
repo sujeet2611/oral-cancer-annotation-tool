@@ -1,0 +1,16 @@
+[
+  {
+    "billId": "B001",
+    "patientId": "P001",
+    "amount": 12000,
+    "date": "2025-02-10",
+    "status": "Paid"
+  },
+  {
+    "billId": "B002",
+    "patientId": "P002",
+    "amount": 5000,
+    "date": "2025-02-11",
+    "status": "Unpaid"
+  }
+]

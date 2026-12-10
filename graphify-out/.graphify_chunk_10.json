@@ -1,0 +1,413 @@
+{
+  "nodes": [
+    {
+      "id": "src_assets_images_gmch_logo",
+      "label": "GMCH Logo Image Asset",
+      "file_type": "image",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_gmch",
+      "label": "Government Medical College Chandigarh (GMCH)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_institutional_seal",
+      "label": "Circular Institutional Seal / Emblem",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_motto_in_service_of_humanity",
+      "label": "Motto: In Service of Humanity",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_rod_of_asclepius",
+      "label": "Rod of Asclepius / Caduceus Medical Symbol",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_torch_flame",
+      "label": "Flaming Torch (Knowledge / Learning)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_laurel_wreath",
+      "label": "Laurel Wreath Heraldic Element",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_open_hand_monument",
+      "label": "Chandigarh Open Hand Monument Motif",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_chandigarh",
+      "label": "Chandigarh (City / Union Territory)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_medical_college_hospital",
+      "label": "Medical College and Teaching Hospital",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_product_branding",
+      "label": "Product Branding / Institutional Identity",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_ui_header_branding_asset",
+      "label": "UI Header / Splash Branding Asset",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_icmr_project_sponsor",
+      "label": "ICMR Project Institutional Sponsor / Study Site",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_gmch_logo_government_public_healthcare",
+      "label": "Government / Public Healthcare Institution",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_assets_images_gmch_logo",
+      "target": "src_assets_images_gmch_logo_gmch",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo",
+      "target": "src_assets_images_gmch_logo_institutional_seal",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo",
+      "target": "src_assets_images_gmch_logo_motto_in_service_of_humanity",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo",
+      "target": "src_assets_images_gmch_logo_rod_of_asclepius",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo",
+      "target": "src_assets_images_gmch_logo_torch_flame",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo",
+      "target": "src_assets_images_gmch_logo_laurel_wreath",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_gmch",
+      "target": "src_assets_images_gmch_logo_chandigarh",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_gmch",
+      "target": "src_assets_images_gmch_logo_motto_in_service_of_humanity",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_gmch",
+      "target": "src_assets_images_gmch_logo_medical_college_hospital",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_gmch",
+      "target": "src_assets_images_gmch_logo_government_public_healthcare",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_rod_of_asclepius",
+      "target": "src_assets_images_gmch_logo_medical_college_hospital",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_torch_flame",
+      "target": "src_assets_images_gmch_logo_medical_college_hospital",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_laurel_wreath",
+      "target": "src_assets_images_gmch_logo_institutional_seal",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo",
+      "target": "src_assets_images_gmch_logo_open_hand_monument",
+      "relation": "references",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_open_hand_monument",
+      "target": "src_assets_images_gmch_logo_chandigarh",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo",
+      "target": "src_assets_images_gmch_logo_product_branding",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo",
+      "target": "src_assets_images_gmch_logo_ui_header_branding_asset",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_ui_header_branding_asset",
+      "target": "src_assets_images_gmch_logo_product_branding",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_product_branding",
+      "target": "src_assets_images_gmch_logo_gmch",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_gmch",
+      "target": "src_assets_images_gmch_logo_icmr_project_sponsor",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_icmr_project_sponsor",
+      "target": "src_assets_images_gmch_logo_product_branding",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_icmr_project_sponsor",
+      "target": "src_assets_images_gmch_logo_medical_college_hospital",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_institutional_seal",
+      "target": "src_assets_images_gmch_logo_government_public_healthcare",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_motto_in_service_of_humanity",
+      "target": "src_assets_images_gmch_logo_government_public_healthcare",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_gmch_logo_medical_college_hospital",
+      "target": "src_assets_images_gmch_logo_chandigarh",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\gmch_logo.jpg",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 1850,
+  "output_tokens": 3100
+}

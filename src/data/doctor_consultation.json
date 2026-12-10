@@ -1,0 +1,16 @@
+[
+  {
+    "consultId": "C1001",
+    "patientId": "P001",
+    "doctor": "Dr. A Kumar",
+    "date": "2025-02-06",
+    "notes": "Advised surgery"
+  },
+  {
+    "consultId": "C1002",
+    "patientId": "P002",
+    "doctor": "Dr. B Singh",
+    "date": "2025-02-07",
+    "notes": "Follow-up in 1 month"
+  }
+]

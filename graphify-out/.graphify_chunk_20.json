@@ -1,0 +1,394 @@
+{
+  "nodes": [
+    {
+      "id": "src_assets_images_truncated_oral_img_asset",
+      "label": "Truncated Oral Image Asset",
+      "file_type": "image",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_intraoral_view",
+      "label": "Intraoral Close-Up View",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_truncated_capture",
+      "label": "Truncated / Partial Frame Capture",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_green_channel_dominance",
+      "label": "Green Channel Dominant Color Cast",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_low_light_capture",
+      "label": "Low-Light Underexposed Capture",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_image_quality_validation",
+      "label": "Image Quality Validation / Rejection Sample",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_capture_guidance_ui",
+      "label": "Capture Guidance / Retake Prompt UI",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_oral_lesion_detection",
+      "label": "Oral Lesion Detection Use Case",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_icmr_oral_screening",
+      "label": "ICMR Oral Cancer Screening Program",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_buccal_mucosa",
+      "label": "Buccal Mucosa / Soft Tissue Surface",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_dentition",
+      "label": "Visible Dentition / Tooth Surfaces",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_cheek_retractor",
+      "label": "Cheek Retractor / Intraoral Instrument",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_fluorescence_imaging",
+      "label": "Autofluorescence / Narrow-Band Imaging Modality",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_frontend_asset_bundle",
+      "label": "Frontend Static Image Asset Bundle",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_truncated_oral_img_negative_example_rationale",
+      "label": "Rationale: Ship a Known-Bad Capture as Reference",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_assets_images_truncated_oral_img_asset",
+      "target": "src_assets_images_truncated_oral_img_intraoral_view",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_asset",
+      "target": "src_assets_images_truncated_oral_img_truncated_capture",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_asset",
+      "target": "src_assets_images_truncated_oral_img_green_channel_dominance",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_asset",
+      "target": "src_assets_images_truncated_oral_img_low_light_capture",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_green_channel_dominance",
+      "target": "src_assets_images_truncated_oral_img_low_light_capture",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_green_channel_dominance",
+      "target": "src_assets_images_truncated_oral_img_fluorescence_imaging",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_asset",
+      "target": "src_assets_images_truncated_oral_img_image_quality_validation",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_truncated_capture",
+      "target": "src_assets_images_truncated_oral_img_image_quality_validation",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_image_quality_validation",
+      "target": "src_assets_images_truncated_oral_img_capture_guidance_ui",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_asset",
+      "target": "src_assets_images_truncated_oral_img_capture_guidance_ui",
+      "relation": "shares_data_with",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_negative_example_rationale",
+      "target": "src_assets_images_truncated_oral_img_asset",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_negative_example_rationale",
+      "target": "src_assets_images_truncated_oral_img_image_quality_validation",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_asset",
+      "target": "src_assets_images_truncated_oral_img_oral_lesion_detection",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_oral_lesion_detection",
+      "target": "src_assets_images_truncated_oral_img_icmr_oral_screening",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_asset",
+      "target": "src_assets_images_truncated_oral_img_icmr_oral_screening",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_intraoral_view",
+      "target": "src_assets_images_truncated_oral_img_buccal_mucosa",
+      "relation": "references",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_intraoral_view",
+      "target": "src_assets_images_truncated_oral_img_dentition",
+      "relation": "references",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_intraoral_view",
+      "target": "src_assets_images_truncated_oral_img_cheek_retractor",
+      "relation": "references",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.2,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_buccal_mucosa",
+      "target": "src_assets_images_truncated_oral_img_oral_lesion_detection",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_asset",
+      "target": "src_assets_images_truncated_oral_img_frontend_asset_bundle",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_truncated_capture",
+      "target": "src_assets_images_truncated_oral_img_oral_lesion_detection",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.55,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_truncated_oral_img_fluorescence_imaging",
+      "target": "src_assets_images_truncated_oral_img_oral_lesion_detection",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\truncated_oral_img.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

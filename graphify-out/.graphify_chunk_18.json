@@ -1,0 +1,704 @@
+{
+  "nodes": [
+    {
+      "id": "src_assets_images_oralcancer_png",
+      "label": "Oral Cancer Detection Using AI (promotional graphic)",
+      "file_type": "image",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_title_banner",
+      "label": "Title Banner: 'Oral Cancer Detection Using AI'",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_clinical_photograph",
+      "label": "Intraoral Clinical Photograph (oral cavity view)",
+      "file_type": "image",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_oral_lesion",
+      "label": "Oral Mucosal Lesion (raised nodular mass)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_oral_cancer",
+      "label": "Oral Cancer",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_oral_squamous_cell_carcinoma",
+      "label": "Oral Squamous Cell Carcinoma",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_leukoplakia",
+      "label": "Leukoplakia (white keratotic patch on lesion surface)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_erythroplakia",
+      "label": "Erythroplakia / Erythematous Mucosal Change",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_soft_palate_uvula_site",
+      "label": "Soft Palate / Uvula Anatomic Site",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_oral_potentially_malignant_disorder",
+      "label": "Oral Potentially Malignant Disorder (OPMD)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_upload_image_button",
+      "label": "'Upload Image' Call-to-Action Button",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_ai_image_analysis",
+      "label": "Feature: AI-Based Image Analysis",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_image_upload_camera_capture",
+      "label": "Feature: Image Upload or Camera Capture",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_real_time_diagnosis",
+      "label": "Feature: Real-Time Diagnosis",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_data_privacy_security",
+      "label": "Feature: Data Privacy & Security",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_screening_workflow",
+      "label": "Capture-Upload-Predict Screening Workflow",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_early_detection",
+      "label": "Early Detection of Oral Lesions",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_deep_learning_classifier",
+      "label": "Deep Learning Image Classifier (CNN inference backend)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_mobile_camera_device",
+      "label": "Smartphone / Mobile Camera Device",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_patient_facing_message",
+      "label": "Patient-Facing Message: Photograph Your Mouth, Get Screened Instantly",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_tobacco_betel_quid_risk",
+      "label": "Tobacco / Betel Quid / Areca Nut Risk Factors",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_icmr_screening_program",
+      "label": "ICMR Community Screening Program Context",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_health_data_consent",
+      "label": "Health Data Consent & Confidentiality",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_landing_page_hero_asset",
+      "label": "Landing Page Hero / Marketing Asset Role",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_clinician_referral",
+      "label": "Referral to Clinician / Biopsy Confirmation",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_assets_images_oralcancer_png",
+      "target": "src_assets_images_oralcancer_title_banner",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_png",
+      "target": "src_assets_images_oralcancer_clinical_photograph",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_png",
+      "target": "src_assets_images_oralcancer_upload_image_button",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_png",
+      "target": "src_assets_images_oralcancer_ai_image_analysis",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_png",
+      "target": "src_assets_images_oralcancer_image_upload_camera_capture",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_png",
+      "target": "src_assets_images_oralcancer_real_time_diagnosis",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_png",
+      "target": "src_assets_images_oralcancer_data_privacy_security",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_title_banner",
+      "target": "src_assets_images_oralcancer_oral_cancer",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_clinical_photograph",
+      "target": "src_assets_images_oralcancer_oral_lesion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_oral_lesion",
+      "target": "src_assets_images_oralcancer_oral_cancer",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_oral_lesion",
+      "target": "src_assets_images_oralcancer_oral_squamous_cell_carcinoma",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_oral_squamous_cell_carcinoma",
+      "target": "src_assets_images_oralcancer_oral_cancer",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_oral_lesion",
+      "target": "src_assets_images_oralcancer_leukoplakia",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_oral_lesion",
+      "target": "src_assets_images_oralcancer_erythroplakia",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.2,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_oral_lesion",
+      "target": "src_assets_images_oralcancer_soft_palate_uvula_site",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_leukoplakia",
+      "target": "src_assets_images_oralcancer_oral_potentially_malignant_disorder",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_erythroplakia",
+      "target": "src_assets_images_oralcancer_oral_potentially_malignant_disorder",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_oral_potentially_malignant_disorder",
+      "target": "src_assets_images_oralcancer_oral_cancer",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_upload_image_button",
+      "target": "src_assets_images_oralcancer_image_upload_camera_capture",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_image_upload_camera_capture",
+      "target": "src_assets_images_oralcancer_ai_image_analysis",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_ai_image_analysis",
+      "target": "src_assets_images_oralcancer_real_time_diagnosis",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_screening_workflow",
+      "target": "src_assets_images_oralcancer_image_upload_camera_capture",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_screening_workflow",
+      "target": "src_assets_images_oralcancer_ai_image_analysis",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_screening_workflow",
+      "target": "src_assets_images_oralcancer_real_time_diagnosis",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_png",
+      "target": "src_assets_images_oralcancer_screening_workflow",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_ai_image_analysis",
+      "target": "src_assets_images_oralcancer_deep_learning_classifier",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_deep_learning_classifier",
+      "target": "src_assets_images_oralcancer_clinical_photograph",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_image_upload_camera_capture",
+      "target": "src_assets_images_oralcancer_mobile_camera_device",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_data_privacy_security",
+      "target": "src_assets_images_oralcancer_health_data_consent",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_data_privacy_security",
+      "target": "src_assets_images_oralcancer_clinical_photograph",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_png",
+      "target": "src_assets_images_oralcancer_patient_facing_message",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_patient_facing_message",
+      "target": "src_assets_images_oralcancer_early_detection",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_early_detection",
+      "target": "src_assets_images_oralcancer_oral_cancer",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_real_time_diagnosis",
+      "target": "src_assets_images_oralcancer_early_detection",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_oral_cancer",
+      "target": "src_assets_images_oralcancer_tobacco_betel_quid_risk",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_png",
+      "target": "src_assets_images_oralcancer_icmr_screening_program",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_icmr_screening_program",
+      "target": "src_assets_images_oralcancer_screening_workflow",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_png",
+      "target": "src_assets_images_oralcancer_landing_page_hero_asset",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_real_time_diagnosis",
+      "target": "src_assets_images_oralcancer_clinician_referral",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.55,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_clinician_referral",
+      "target": "src_assets_images_oralcancer_oral_squamous_cell_carcinoma",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_clinical_photograph",
+      "target": "src_assets_images_oralcancer_soft_palate_uvula_site",
+      "relation": "references",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_title_banner",
+      "target": "src_assets_images_oralcancer_ai_image_analysis",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

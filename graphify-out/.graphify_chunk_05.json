@@ -1,0 +1,372 @@
+{
+  "nodes": [
+    {
+      "id": "src_assets_images_ministryofhealthindia",
+      "label": "Ministry of Health India Logo Asset",
+      "file_type": "image",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_mohfw",
+      "label": "Ministry of Health and Family Welfare (MoHFW)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_state_emblem",
+      "label": "State Emblem of India (Lion Capital of Ashoka)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_satyameva_jayate",
+      "label": "Satyameva Jayate National Motto",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_ashoka_chakra",
+      "label": "Ashoka Chakra Dharma Wheel",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_government_of_india",
+      "label": "Government of India",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_bilingual_devanagari_latin_branding",
+      "label": "Bilingual Hindi-English Wordmark",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_monochrome_vector_lockup",
+      "label": "Monochrome Transparent Logo Lockup",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_institutional_branding_role",
+      "label": "Institutional Branding Role in UI Header/Footer",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_government_endorsement_rationale",
+      "label": "Rationale: Signal Official Government Backing",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_icmr",
+      "label": "Indian Council of Medical Research (ICMR)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_public_health_domain",
+      "label": "Indian Public Health / Family Welfare Domain",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_ministryofhealthindia_frontend_asset_pipeline",
+      "label": "Frontend src/assets/images Static Asset Pipeline",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_assets_images_ministryofhealthindia",
+      "target": "src_assets_images_ministryofhealthindia_mohfw",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia",
+      "target": "src_assets_images_ministryofhealthindia_state_emblem",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia",
+      "target": "src_assets_images_ministryofhealthindia_satyameva_jayate",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia",
+      "target": "src_assets_images_ministryofhealthindia_bilingual_devanagari_latin_branding",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_state_emblem",
+      "target": "src_assets_images_ministryofhealthindia_ashoka_chakra",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_state_emblem",
+      "target": "src_assets_images_ministryofhealthindia_satyameva_jayate",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_mohfw",
+      "target": "src_assets_images_ministryofhealthindia_government_of_india",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_state_emblem",
+      "target": "src_assets_images_ministryofhealthindia_government_of_india",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia",
+      "target": "src_assets_images_ministryofhealthindia_monochrome_vector_lockup",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia",
+      "target": "src_assets_images_ministryofhealthindia_institutional_branding_role",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_government_endorsement_rationale",
+      "target": "src_assets_images_ministryofhealthindia_institutional_branding_role",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_government_endorsement_rationale",
+      "target": "src_assets_images_ministryofhealthindia",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_mohfw",
+      "target": "src_assets_images_ministryofhealthindia_icmr",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia",
+      "target": "src_assets_images_ministryofhealthindia_icmr",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_mohfw",
+      "target": "src_assets_images_ministryofhealthindia_public_health_domain",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia",
+      "target": "src_assets_images_ministryofhealthindia_frontend_asset_pipeline",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_bilingual_devanagari_latin_branding",
+      "target": "src_assets_images_ministryofhealthindia_public_health_domain",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_monochrome_vector_lockup",
+      "target": "src_assets_images_ministryofhealthindia_frontend_asset_pipeline",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_icmr",
+      "target": "src_assets_images_ministryofhealthindia_public_health_domain",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_institutional_branding_role",
+      "target": "src_assets_images_ministryofhealthindia_bilingual_devanagari_latin_branding",
+      "relation": "semantically_similar_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia",
+      "target": "src_assets_images_ministryofhealthindia_government_of_india",
+      "relation": "cites",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_ministryofhealthindia_icmr",
+      "target": "src_assets_images_ministryofhealthindia_frontend_asset_pipeline",
+      "relation": "shares_data_with",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.2,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\MinistryofHealthIndia.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

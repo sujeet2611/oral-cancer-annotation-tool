@@ -1,0 +1,487 @@
+{
+  "nodes": [
+    {
+      "id": "src_assets_images_background_asset",
+      "label": "Background Image Asset (background.jpg)",
+      "file_type": "image",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_flowing_silk_ribbon",
+      "label": "Flowing Translucent Silk Ribbon Motif",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_pale_blue_gradient",
+      "label": "Pale Blue to White Gradient Field",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_minimalist_aesthetic",
+      "label": "Minimalist Low-Contrast Aesthetic",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_3d_render_technique",
+      "label": "3D Cloth Simulation Render Technique",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_hero_backdrop_usage",
+      "label": "Full-Bleed Hero / Landing Backdrop Usage",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_login_screen_backdrop",
+      "label": "Login / Auth Screen Backdrop Usage",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_negative_space_overlay_zone",
+      "label": "Negative Space Overlay Zone for Text and Forms",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_4k_widescreen_canvas",
+      "label": "3840x2160 16:9 Widescreen Canvas",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_clinical_trust_tone",
+      "label": "Clinical Calm and Institutional Trust Tone",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_light_theme_palette",
+      "label": "Light Theme Only Palette Constraint",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_dark_text_legibility_rationale",
+      "label": "Rationale: Pale Field Requires Dark Foreground Text",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_unobtrusive_motif_rationale",
+      "label": "Rationale: Subject Kept Faint So UI Chrome Dominates",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_diagonal_visual_flow",
+      "label": "Lower-Left to Upper-Right Diagonal Visual Flow",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_icmr_health_portal_branding",
+      "label": "ICMR Health Research Portal Branding Context",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_css_background_image_binding",
+      "label": "CSS background-image / img src Binding Point",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_page_weight_concern",
+      "label": "4K JPEG Page Weight and Load Time Concern",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_background_stock_wallpaper_provenance",
+      "label": "Generic Stock Wallpaper Provenance",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_assets_images_background_asset",
+      "target": "src_assets_images_background_flowing_silk_ribbon",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_asset",
+      "target": "src_assets_images_background_pale_blue_gradient",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_asset",
+      "target": "src_assets_images_background_4k_widescreen_canvas",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_asset",
+      "target": "src_assets_images_background_diagonal_visual_flow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_asset",
+      "target": "src_assets_images_background_minimalist_aesthetic",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_flowing_silk_ribbon",
+      "target": "src_assets_images_background_3d_render_technique",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_asset",
+      "target": "src_assets_images_background_hero_backdrop_usage",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_asset",
+      "target": "src_assets_images_background_login_screen_backdrop",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_hero_backdrop_usage",
+      "target": "src_assets_images_background_login_screen_backdrop",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_pale_blue_gradient",
+      "target": "src_assets_images_background_negative_space_overlay_zone",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_unobtrusive_motif_rationale",
+      "target": "src_assets_images_background_minimalist_aesthetic",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_unobtrusive_motif_rationale",
+      "target": "src_assets_images_background_negative_space_overlay_zone",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_dark_text_legibility_rationale",
+      "target": "src_assets_images_background_light_theme_palette",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_pale_blue_gradient",
+      "target": "src_assets_images_background_light_theme_palette",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_pale_blue_gradient",
+      "target": "src_assets_images_background_clinical_trust_tone",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_clinical_trust_tone",
+      "target": "src_assets_images_background_icmr_health_portal_branding",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_asset",
+      "target": "src_assets_images_background_icmr_health_portal_branding",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_asset",
+      "target": "src_assets_images_background_css_background_image_binding",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_css_background_image_binding",
+      "target": "src_assets_images_background_hero_backdrop_usage",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_4k_widescreen_canvas",
+      "target": "src_assets_images_background_page_weight_concern",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_4k_widescreen_canvas",
+      "target": "src_assets_images_background_hero_backdrop_usage",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_asset",
+      "target": "src_assets_images_background_stock_wallpaper_provenance",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_stock_wallpaper_provenance",
+      "target": "src_assets_images_background_4k_widescreen_canvas",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.2,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_flowing_silk_ribbon",
+      "target": "src_assets_images_background_diagonal_visual_flow",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_minimalist_aesthetic",
+      "target": "src_assets_images_background_clinical_trust_tone",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_negative_space_overlay_zone",
+      "target": "src_assets_images_background_login_screen_backdrop",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_dark_text_legibility_rationale",
+      "target": "src_assets_images_background_negative_space_overlay_zone",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_background_3d_render_technique",
+      "target": "src_assets_images_background_page_weight_concern",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.15,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\background.jpg",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

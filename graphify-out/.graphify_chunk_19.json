@@ -1,0 +1,590 @@
+{
+  "nodes": [
+    {
+      "id": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "label": "Oral Cancer AI Detection Hindi Awareness Graphic",
+      "file_type": "image",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_hindi_localization",
+      "label": "Hindi (Devanagari) Localization",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_oral_cancer_detection",
+      "label": "Oral Cancer Detection (मौखिक कैंसर का पता लगाना)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_ai_image_analysis",
+      "label": "AI-Based Image Analysis (एआई-आधारित छवि विश्लेषण)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_image_upload_or_camera_capture",
+      "label": "Image Upload or Camera Capture (छवि अपलोड या कैमरा कैप्चर)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_realtime_diagnosis",
+      "label": "Real-Time Diagnosis (वास्तविक समय निदान)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_data_privacy_and_security",
+      "label": "Data Privacy and Security (डेटा गोपनीयता और सुरक्षा)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_upload_photo_cta",
+      "label": "Upload Photo Call-To-Action Button (तस्विर अपलोड करना)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_upload_card_ui_mockup",
+      "label": "Upload Card UI Mockup Panel",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_feature_icon_list",
+      "label": "Four-Feature Icon List (Brain, Camera, Clock, Lock)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_intraoral_clinical_photograph",
+      "label": "Intraoral Clinical Photograph Sample",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_soft_palate_uvular_lesion",
+      "label": "Nodular Soft Palate / Uvular Lesion",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_white_keratotic_patch",
+      "label": "White Keratotic Patch on Lesion Surface",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_leukoplakia_differential",
+      "label": "Leukoplakia / Premalignant Lesion Differential",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_tobacco_betel_risk_context",
+      "label": "Tobacco / Betel Quid Risk Context",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_patient_facing_message",
+      "label": "Patient-Facing Early Screening Message",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_early_detection_rationale",
+      "label": "Early Detection Improves Outcomes Rationale",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_multilingual_asset_variant",
+      "label": "Multilingual Asset Variant Set",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_rural_low_literacy_outreach",
+      "label": "Rural / Low-Literacy Outreach Audience",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_icmr_screening_program",
+      "label": "ICMR Oral Cancer Screening Program Context",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_landing_page_hero_asset",
+      "label": "Landing Page Hero / Marketing Asset Role",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_oral_cancer_detection",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_hindi_localization",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_ai_image_analysis",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_image_upload_or_camera_capture",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_realtime_diagnosis",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_data_privacy_and_security",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_upload_card_ui_mockup",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_upload_card_ui_mockup",
+      "target": "src_assets_images_oralcancer_hinidi_upload_photo_cta",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_upload_card_ui_mockup",
+      "target": "src_assets_images_oralcancer_hinidi_intraoral_clinical_photograph",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_feature_icon_list",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_feature_icon_list",
+      "target": "src_assets_images_oralcancer_hinidi_ai_image_analysis",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_feature_icon_list",
+      "target": "src_assets_images_oralcancer_hinidi_image_upload_or_camera_capture",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_feature_icon_list",
+      "target": "src_assets_images_oralcancer_hinidi_realtime_diagnosis",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_feature_icon_list",
+      "target": "src_assets_images_oralcancer_hinidi_data_privacy_and_security",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_intraoral_clinical_photograph",
+      "target": "src_assets_images_oralcancer_hinidi_soft_palate_uvular_lesion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_soft_palate_uvular_lesion",
+      "target": "src_assets_images_oralcancer_hinidi_white_keratotic_patch",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_soft_palate_uvular_lesion",
+      "target": "src_assets_images_oralcancer_hinidi_oral_cancer_detection",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_intraoral_clinical_photograph",
+      "target": "src_assets_images_oralcancer_hinidi_ai_image_analysis",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_upload_photo_cta",
+      "target": "src_assets_images_oralcancer_hinidi_image_upload_or_camera_capture",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_image_upload_or_camera_capture",
+      "target": "src_assets_images_oralcancer_hinidi_realtime_diagnosis",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_patient_facing_message",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_patient_facing_message",
+      "target": "src_assets_images_oralcancer_hinidi_early_detection_rationale",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_early_detection_rationale",
+      "target": "src_assets_images_oralcancer_hinidi_oral_cancer_detection",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_localization",
+      "target": "src_assets_images_oralcancer_hinidi_multilingual_asset_variant",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_multilingual_asset_variant",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_localization",
+      "target": "src_assets_images_oralcancer_hinidi_rural_low_literacy_outreach",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_feature_icon_list",
+      "target": "src_assets_images_oralcancer_hinidi_rural_low_literacy_outreach",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_landing_page_hero_asset",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_white_keratotic_patch",
+      "target": "src_assets_images_oralcancer_hinidi_leukoplakia_differential",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_soft_palate_uvular_lesion",
+      "target": "src_assets_images_oralcancer_hinidi_tobacco_betel_risk_context",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "target": "src_assets_images_oralcancer_hinidi_icmr_screening_program",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_tobacco_betel_risk_context",
+      "target": "src_assets_images_oralcancer_hinidi_rural_low_literacy_outreach",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.2,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_data_privacy_and_security",
+      "target": "src_assets_images_oralcancer_hinidi_intraoral_clinical_photograph",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_icmr_screening_program",
+      "target": "src_assets_images_oralcancer_hinidi_oral_cancer_detection",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_oralcancer_hinidi_leukoplakia_differential",
+      "target": "src_assets_images_oralcancer_hinidi_oral_cancer_detection",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.55,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\oralcancer_hinidi.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

@@ -1,0 +1,507 @@
+{
+  "nodes": [
+    {
+      "id": "src_assets_images_cdac_cdac_logo_asset",
+      "label": "C-DAC Logo Image Asset",
+      "file_type": "image",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_cdac",
+      "label": "C-DAC (Centre for Development of Advanced Computing)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_devanagari_wordmark",
+      "label": "Devanagari Wordmark (सीडैक)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_latin_wordmark",
+      "label": "Latin Wordmark (CDAC)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_bilingual_branding",
+      "label": "Bilingual (Hindi/English) Branding Convention",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_navy_brand_color",
+      "label": "Navy Blue Monochrome Brand Color",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_transparent_png_format",
+      "label": "Transparent-Background PNG Delivery Format",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_meity",
+      "label": "Ministry of Electronics and Information Technology (MeitY)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_government_of_india",
+      "label": "Government of India",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_icmr",
+      "label": "ICMR (Indian Council of Medical Research)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_icmr_project_application",
+      "label": "ICMR Project Application (host product)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_technology_partner_attribution",
+      "label": "Rationale: C-DAC as Technology Development Partner",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_institutional_trust_signal",
+      "label": "Rationale: Institutional Trust / Government Provenance Signal",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_header_footer_placement",
+      "label": "Header/Footer Partner Logo Placement",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_static_asset_pipeline",
+      "label": "Static Image Asset Pipeline (src/assets/images)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_partner_logo_set",
+      "label": "Co-Branded Partner Logo Set",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_accessibility_alt_text",
+      "label": "Logo Alt-Text / Accessibility Requirement",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_cdac_brand_usage_constraint",
+      "label": "Rationale: Brand Usage Constraint (logo must not be recolored or redrawn)",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_assets_images_cdac_cdac_logo_asset",
+      "target": "src_assets_images_cdac_cdac",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_cdac_logo_asset",
+      "target": "src_assets_images_cdac_devanagari_wordmark",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_cdac_logo_asset",
+      "target": "src_assets_images_cdac_latin_wordmark",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_devanagari_wordmark",
+      "target": "src_assets_images_cdac_latin_wordmark",
+      "relation": "semantically_similar_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_cdac_logo_asset",
+      "target": "src_assets_images_cdac_navy_brand_color",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_cdac_logo_asset",
+      "target": "src_assets_images_cdac_transparent_png_format",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_bilingual_branding",
+      "target": "src_assets_images_cdac_devanagari_wordmark",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_bilingual_branding",
+      "target": "src_assets_images_cdac_latin_wordmark",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_cdac",
+      "target": "src_assets_images_cdac_meity",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_meity",
+      "target": "src_assets_images_cdac_government_of_india",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_icmr",
+      "target": "src_assets_images_cdac_government_of_india",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_cdac_logo_asset",
+      "target": "src_assets_images_cdac_icmr_project_application",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_technology_partner_attribution",
+      "target": "src_assets_images_cdac_cdac_logo_asset",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_cdac",
+      "target": "src_assets_images_cdac_icmr_project_application",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_cdac",
+      "target": "src_assets_images_cdac_icmr",
+      "relation": "shares_data_with",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_institutional_trust_signal",
+      "target": "src_assets_images_cdac_header_footer_placement",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_cdac_logo_asset",
+      "target": "src_assets_images_cdac_header_footer_placement",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_cdac_logo_asset",
+      "target": "src_assets_images_cdac_static_asset_pipeline",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_cdac_logo_asset",
+      "target": "src_assets_images_cdac_partner_logo_set",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_partner_logo_set",
+      "target": "src_assets_images_cdac_icmr",
+      "relation": "references",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_transparent_png_format",
+      "target": "src_assets_images_cdac_header_footer_placement",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_navy_brand_color",
+      "target": "src_assets_images_cdac_icmr_project_application",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_brand_usage_constraint",
+      "target": "src_assets_images_cdac_navy_brand_color",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_brand_usage_constraint",
+      "target": "src_assets_images_cdac_cdac_logo_asset",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_accessibility_alt_text",
+      "target": "src_assets_images_cdac_cdac_logo_asset",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_accessibility_alt_text",
+      "target": "src_assets_images_cdac_bilingual_branding",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_bilingual_branding",
+      "target": "src_assets_images_cdac_icmr_project_application",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.55,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_institutional_trust_signal",
+      "target": "src_assets_images_cdac_government_of_india",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_technology_partner_attribution",
+      "target": "src_assets_images_cdac_cdac",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_cdac_static_asset_pipeline",
+      "target": "src_assets_images_cdac_partner_logo_set",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\CDAC.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

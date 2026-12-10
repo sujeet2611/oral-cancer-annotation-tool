@@ -1,0 +1,18 @@
+[
+  {
+    "reportId": "R501",
+    "patientId": "P001",
+    "type": "Pathology",
+    "createdAt": "2025-02-03",
+    "author": "Dr. A Kumar",
+    "summary": "Stage II Oral Cancer"
+  },
+  {
+    "reportId": "R502",
+    "patientId": "P002",
+    "type": "Radiology",
+    "createdAt": "2025-02-05",
+    "author": "Dr. B Singh",
+    "summary": "No abnormalities"
+  }
+]

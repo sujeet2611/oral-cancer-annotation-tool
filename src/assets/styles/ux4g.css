@@ -1,0 +1,755 @@
+/* ==========================================================================
+   UX4G DESIGN SYSTEM 3.0 - OFFICIAL GOVERNMENT OF INDIA DESIGN FRAMEWORK
+   Adhering to GIGW 3.0 (Guidelines for Indian Government Websites) & WCAG 2.1 AA
+   National e-Governance Division (NeGD) & Ministry of Electronics and IT (MeitY)
+   ========================================================================== */
+
+/* ─── GOOGLE FONTS ─── */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Noto+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+
+/* ─── DESIGN TOKENS (CSS VARIABLES) ─── */
+:root {
+  /* Gov Brand Primary Colors */
+  --ux4g-primary: #0b4f8a;              /* Official Gov India Deep Blue */
+  --ux4g-primary-hover: #083c6b;
+  --ux4g-primary-light: #e8f1f9;
+  --ux4g-primary-subtle: #d0e4f5;
+  --ux4g-primary-dark: #052646;
+
+  /* National Tricolor Accents */
+  --ux4g-saffron: #f47920;              /* India Saffron / Bhagwa */
+  --ux4g-saffron-hover: #dc6612;
+  --ux4g-saffron-light: #fff4ec;
+  --ux4g-green: #0f7b42;                /* India Green / Tiranga Green */
+  --ux4g-green-hover: #0a5c31;
+  --ux4g-green-light: #eaf7f0;
+  --ux4g-ashoka-blue: #000080;          /* Ashoka Chakra Blue */
+
+  /* Neutral & Grayscale Palette */
+  --ux4g-neutral-50: #f8fafc;
+  --ux4g-neutral-100: #f1f5f9;
+  --ux4g-neutral-200: #e2e8f0;
+  --ux4g-neutral-300: #cbd5e1;
+  --ux4g-neutral-400: #94a3b8;
+  --ux4g-neutral-500: #64748b;
+  --ux4g-neutral-600: #475569;
+  --ux4g-neutral-700: #334155;
+  --ux4g-neutral-800: #1e293b;
+  --ux4g-neutral-900: #0f172a;
+  --ux4g-white: #ffffff;
+  --ux4g-black: #000000;
+
+  /* Semantic Feedback Colors */
+  --ux4g-success: #0f7b42;
+  --ux4g-success-bg: #eaf7f0;
+  --ux4g-success-border: #a3e6be;
+  
+  --ux4g-warning: #b45309;
+  --ux4g-warning-bg: #fef3c7;
+  --ux4g-warning-border: #fcd34d;
+
+  --ux4g-danger: #c22525;
+  --ux4g-danger-bg: #fee2e2;
+  --ux4g-danger-border: #fca5a5;
+
+  --ux4g-info: #0b4f8a;
+  --ux4g-info-bg: #e8f1f9;
+  --ux4g-info-border: #bae6fd;
+
+  /* Typography System */
+  --ux4g-font-sans: 'Noto Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --ux4g-font-heading: 'Montserrat', 'Noto Sans', sans-serif;
+  --ux4g-font-hindi: 'Noto Sans Devanagari', 'Noto Sans', sans-serif;
+
+  /* Global Scaling (Controlled by Accessibility Context) */
+  --ux4g-font-scale: 1;
+
+  /* Shadows */
+  --ux4g-shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --ux4g-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --ux4g-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --ux4g-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --ux4g-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --ux4g-shadow-gov: 0 4px 20px rgba(11, 79, 138, 0.08);
+
+  /* Border Radii */
+  --ux4g-radius-sm: 4px;
+  --ux4g-radius-md: 8px;
+  --ux4g-radius-lg: 12px;
+  --ux4g-radius-xl: 16px;
+  --ux4g-radius-full: 9999px;
+
+  /* Layout Widths */
+  --ux4g-container-max: 1280px;
+  --ux4g-container-padding: 1.5rem;
+
+  /* Transitions */
+  --ux4g-transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --ux4g-transition-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Accessibility Focus Outline */
+  --ux4g-focus-ring: 0 0 0 3px rgba(11, 79, 138, 0.4);
+}
+
+/* ─── FONT SIZE SCALING CLASSES ─── */
+html[data-font-size="small"] {
+  --ux4g-font-scale: 0.9;
+  font-size: 14.4px;
+}
+
+html[data-font-size="normal"], html {
+  --ux4g-font-scale: 1;
+  font-size: 16px;
+}
+
+html[data-font-size="large"] {
+  --ux4g-font-scale: 1.15;
+  font-size: 18.4px;
+}
+
+html[data-font-size="xlarge"] {
+  --ux4g-font-scale: 1.3;
+  font-size: 20.8px;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   DAY / NIGHT THEME
+   WCAG 2.1 AA Compliant dark theme
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ─── Standard Dark Theme (GitHub-dark-style neutral palette) ─── */
+html[data-theme="night"], body.night-mode {
+  --ux4g-primary:         #2f81f7 !important;
+  --ux4g-primary-hover:   #58a6ff !important;
+  --ux4g-primary-light:   #132a44 !important;
+  --ux4g-primary-subtle:  #1c3a5e !important;
+  --ux4g-primary-dark:    #1f6feb !important;
+  --ux4g-saffron:         #d08b2e !important;
+  --ux4g-green:           #3fb950 !important;
+  --ux4g-neutral-50:  #0d1117 !important;
+  --ux4g-neutral-100: #161b22 !important;
+  --ux4g-neutral-200: #30363d !important;
+  --ux4g-neutral-300: #484f58 !important;
+  --ux4g-neutral-400: #8b949e !important;
+  --ux4g-neutral-500: #b1bac4 !important;
+  --ux4g-neutral-600: #c9d1d9 !important;
+  --ux4g-neutral-700: #e6edf3 !important;
+  --ux4g-neutral-800: #f0f6fc !important;
+  --ux4g-neutral-900: #ffffff !important;
+  --ux4g-white: #161b22 !important;
+  --ux4g-black: #f0f6fc !important;
+  background-color: #0d1117 !important;
+  color: #c9d1d9 !important;
+}
+
+/* Chrome bands (header, top bar, footer, sidebar) are a fixed dark
+   surface in both themes — force them so they don't flip white when
+   the neutral scale inverts. */
+html[data-theme="night"] .ux4g-header-wrapper,
+html[data-theme="night"] .ux4g-top-access-bar,
+html[data-theme="night"] .ux4g-brand-bar,
+html[data-theme="night"] .ux4g-app-header,
+html[data-theme="night"] .ux4g-sidebar,
+html[data-theme="night"] .ux4g-footer,
+html[data-theme="night"] .footer-policy-strip,
+html[data-theme="night"] .footer-bottom-strip {
+  background-color: #0d1117 !important;
+  background: #0d1117 !important;
+  color: #c9d1d9 !important;
+  border-color: #30363d !important;
+}
+
+html[data-theme="night"] .ux4g-navbar-main {
+  background-color: #161b22 !important;
+  border-bottom: 1px solid #30363d !important;
+}
+
+html[data-theme="night"] .ux4g-nav-link {
+  color: #c9d1d9 !important;
+  background: transparent !important;
+}
+
+html[data-theme="night"] .ux4g-nav-link:hover,
+html[data-theme="night"] .ux4g-nav-link.active {
+  background-color: rgba(47, 129, 247, 0.18) !important;
+  color: #58a6ff !important;
+  font-weight: 700 !important;
+}
+
+html[data-theme="night"] .ux4g-btn,
+html[data-theme="night"] .ux4g-btn-primary,
+html[data-theme="night"] .nav-login-btn,
+html[data-theme="night"] .nav-register-btn,
+html[data-theme="night"] .app-user-btn {
+  background-color: #2f81f7 !important;
+  color: #ffffff !important;
+  border: 1px solid #2f81f7 !important;
+  font-weight: 600 !important;
+}
+
+html[data-theme="night"] .app-user-btn .user-icon,
+html[data-theme="night"] .app-user-btn .user-name,
+html[data-theme="night"] .app-user-btn .user-role-badge {
+  color: #ffffff !important;
+}
+
+html[data-theme="night"] .ux4g-btn:hover,
+html[data-theme="night"] .nav-login-btn:hover,
+html[data-theme="night"] .nav-register-btn:hover {
+  background-color: #58a6ff !important;
+  border-color: #58a6ff !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="night"] .ux4g-btn-secondary,
+html[data-theme="night"] .ux4g-btn-outline,
+html[data-theme="night"] .access-tool-btn,
+html[data-theme="night"] .font-btn,
+html[data-theme="night"] .lang-select-btn,
+html[data-theme="night"] .app-font-btn,
+html[data-theme="night"] .app-contrast-btn,
+html[data-theme="night"] .app-lang-btn {
+  background-color: #161b22 !important;
+  color: #c9d1d9 !important;
+  border: 1px solid #30363d !important;
+  font-weight: 600 !important;
+}
+
+html[data-theme="night"] .access-tool-btn:hover, html[data-theme="night"] .access-tool-btn.active,
+html[data-theme="night"] .font-btn:hover, html[data-theme="night"] .font-btn.active,
+html[data-theme="night"] .app-font-btn:hover, html[data-theme="night"] .app-font-btn.active,
+html[data-theme="night"] .app-contrast-btn:hover, html[data-theme="night"] .app-contrast-btn.active {
+  background-color: #2f81f7 !important;
+  color: #ffffff !important;
+  border-color: #2f81f7 !important;
+}
+
+html[data-theme="night"] .ux4g-card,
+html[data-theme="night"] .ux4g-hero-section,
+html[data-theme="night"] .ux4g-announcement-ribbon,
+html[data-theme="night"] .ux4g-about-section,
+html[data-theme="night"] .ux4g-how-section,
+html[data-theme="night"] .ux4g-contact-section,
+html[data-theme="night"] .ux4g-step-card,
+html[data-theme="night"] .metric-pill,
+html[data-theme="night"] .hero-floating-card,
+html[data-theme="night"] .about-image-card,
+html[data-theme="night"] .about-feature-item,
+html[data-theme="night"] .how-visual-banner,
+html[data-theme="night"] .contact-info-card,
+html[data-theme="night"] .contact-form-card,
+html[data-theme="night"] .ux4g-modal-card,
+html[data-theme="night"] .ux4g-lang-menu,
+html[data-theme="night"] .app-lang-dropdown,
+html[data-theme="night"] .app-user-dropdown,
+html[data-theme="night"] .kpi-card,
+html[data-theme="night"] .upload-card,
+html[data-theme="night"] .ux4g-table-wrapper {
+  background-color: #161b22 !important;
+  background: #161b22 !important;
+  color: #c9d1d9 !important;
+  border: 1px solid #30363d !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="night"] .feature-icon-box,
+html[data-theme="night"] .ux4g-step-number,
+html[data-theme="night"] .step-icon-badge,
+html[data-theme="night"] .ribbon-badge,
+html[data-theme="night"] .ux4g-badge,
+html[data-theme="night"] .partner-badge {
+  background-color: #2f81f7 !important;
+  color: #ffffff !important;
+  border: 1px solid #2f81f7 !important;
+  font-weight: 700 !important;
+}
+
+html[data-theme="night"] .feature-icon-box *,
+html[data-theme="night"] .step-icon-badge *,
+html[data-theme="night"] .ribbon-badge *,
+html[data-theme="night"] .partner-badge * {
+  color: #ffffff !important;
+}
+
+html[data-theme="night"] input,
+html[data-theme="night"] select,
+html[data-theme="night"] textarea {
+  background-color: #0d1117 !important;
+  color: #e6edf3 !important;
+  border: 1px solid #30363d !important;
+}
+
+html[data-theme="night"] input:focus,
+html[data-theme="night"] select:focus,
+html[data-theme="night"] textarea:focus {
+  border-color: #2f81f7 !important;
+}
+
+html[data-theme="night"] input::placeholder,
+html[data-theme="night"] textarea::placeholder {
+  color: #8b949e !important;
+}
+
+html[data-theme="night"] table th {
+  background-color: #161b22 !important;
+  color: #e6edf3 !important;
+}
+html[data-theme="night"] table td {
+  background-color: #0d1117 !important;
+  color: #c9d1d9 !important;
+  border-bottom: 1px solid #30363d !important;
+}
+
+/* ─── LOGOS: keep dark-line logos legible on the night background ─── */
+html[data-theme="night"] .app-logo-icmr,
+html[data-theme="night"] .partner-icon,
+html[data-theme="night"] .logo-icmr,
+html[data-theme="night"] .logo-partner {
+  background-color: #ffffff !important;
+  border-radius: 6px !important;
+  padding: 4px !important;
+  box-sizing: border-box !important;
+}
+
+/* ─── BASE STYLES & RESET ─── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--ux4g-font-sans);
+  background-color: var(--ux4g-neutral-50);
+  color: var(--ux4g-neutral-800);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--ux4g-font-heading);
+  color: var(--ux4g-neutral-900);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+a {
+  color: var(--ux4g-primary);
+  text-decoration: none;
+  transition: color var(--ux4g-transition-fast);
+}
+
+a:hover {
+  color: var(--ux4g-primary-hover);
+}
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--ux4g-primary);
+  outline-offset: 2px;
+}
+
+/* ─── SKIP TO MAIN CONTENT (ACCESSIBILITY REQUIREMENT) ─── */
+.ux4g-skip-link {
+  position: absolute;
+  top: -100px;
+  left: 20px;
+  background: var(--ux4g-primary);
+  color: #ffffff !important;
+  padding: 10px 18px;
+  z-index: 100000;
+  font-weight: 700;
+  border-radius: 0 0 6px 6px;
+  box-shadow: var(--ux4g-shadow-lg);
+  transition: top 0.2s ease-in-out;
+  text-decoration: none;
+}
+
+.ux4g-skip-link:focus {
+  top: 0;
+  outline: 3px solid var(--ux4g-saffron);
+}
+
+/* ─── SCREEN READER HIGHLIGHT STYLE ─── */
+.ux4g-sr-highlight {
+  outline: 3px solid #ffb700 !important;
+  outline-offset: 3px !important;
+  background-color: rgba(255, 183, 0, 0.15) !important;
+  transition: all 0.15s ease-in-out !important;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+/* ─── TRICOLOR ACCENT LINE ─── */
+.ux4g-tricolor-strip {
+  height: 4px;
+  width: 100%;
+  background: linear-gradient(90deg, #f47920 0%, #f47920 33.33%, #ffffff 33.33%, #ffffff 66.66%, #0f7b42 66.66%, #0f7b42 100%);
+  display: block;
+}
+
+/* ─── UX4G BUTTONS ─── */
+.ux4g-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--ux4g-font-sans);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--ux4g-radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all var(--ux4g-transition-fast);
+  text-decoration: none;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.ux4g-btn-primary {
+  background-color: var(--ux4g-primary);
+  color: #ffffff;
+  border-color: var(--ux4g-primary);
+  box-shadow: 0 2px 6px rgba(11, 79, 138, 0.25);
+}
+
+.ux4g-btn-primary:hover {
+  background-color: var(--ux4g-primary-hover);
+  border-color: var(--ux4g-primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(11, 79, 138, 0.35);
+  color: #ffffff;
+}
+
+.ux4g-btn-secondary {
+  background-color: var(--ux4g-saffron);
+  color: #ffffff;
+  border-color: var(--ux4g-saffron);
+  box-shadow: 0 2px 6px rgba(244, 121, 32, 0.25);
+}
+
+.ux4g-btn-secondary:hover {
+  background-color: var(--ux4g-saffron-hover);
+  border-color: var(--ux4g-saffron-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(244, 121, 32, 0.35);
+  color: #ffffff;
+}
+
+.ux4g-btn-outline {
+  background-color: transparent;
+  color: var(--ux4g-primary);
+  border-color: var(--ux4g-primary);
+}
+
+.ux4g-btn-outline:hover {
+  background-color: var(--ux4g-primary-light);
+  color: var(--ux4g-primary-dark);
+}
+
+.ux4g-btn-ghost {
+  background-color: transparent;
+  color: var(--ux4g-neutral-700);
+  border-color: var(--ux4g-neutral-300);
+}
+
+.ux4g-btn-ghost:hover {
+  background-color: var(--ux4g-neutral-100);
+  color: var(--ux4g-neutral-900);
+}
+
+.ux4g-btn-sm {
+  padding: 0.375rem 0.75rem;
+  font-size: 0.8125rem;
+  border-radius: var(--ux4g-radius-sm);
+}
+
+.ux4g-btn-lg {
+  padding: 0.875rem 1.75rem;
+  font-size: 1.0625rem;
+  border-radius: var(--ux4g-radius-lg);
+}
+
+/* ─── UX4G BADGES & CHIPS ─── */
+.ux4g-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--ux4g-radius-full);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.ux4g-badge-primary {
+  background-color: var(--ux4g-primary-light);
+  color: var(--ux4g-primary);
+  border: 1px solid var(--ux4g-primary-subtle);
+}
+
+.ux4g-badge-saffron {
+  background-color: var(--ux4g-saffron-light);
+  color: #c25400;
+  border: 1px solid #fed7aa;
+}
+
+.ux4g-badge-success {
+  background-color: var(--ux4g-success-bg);
+  color: var(--ux4g-success);
+  border: 1px solid var(--ux4g-success-border);
+}
+
+.ux4g-badge-danger {
+  background-color: var(--ux4g-danger-bg);
+  color: var(--ux4g-danger);
+  border: 1px solid var(--ux4g-danger-border);
+}
+
+.ux4g-badge-warning {
+  background-color: var(--ux4g-warning-bg);
+  color: var(--ux4g-warning);
+  border: 1px solid var(--ux4g-warning-border);
+}
+
+/* ─── UX4G CARDS ─── */
+.ux4g-card {
+  background-color: var(--ux4g-white);
+  border-radius: var(--ux4g-radius-lg);
+  border: 1px solid var(--ux4g-neutral-200);
+  box-shadow: var(--ux4g-shadow-sm);
+  padding: 1.5rem;
+  transition: all var(--ux4g-transition-normal);
+}
+
+.ux4g-card:hover {
+  box-shadow: var(--ux4g-shadow-md);
+}
+
+.ux4g-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--ux4g-neutral-200);
+}
+
+.ux4g-card-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--ux4g-neutral-900);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* ─── UX4G FORM CONTROLS ─── */
+.ux4g-form-group {
+  margin-bottom: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.ux4g-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ux4g-neutral-700);
+}
+
+.ux4g-label .required {
+  color: var(--ux4g-danger);
+  margin-left: 2px;
+}
+
+.ux4g-input, .ux4g-select, .ux4g-textarea {
+  width: 100%;
+  padding: 0.625rem 0.875rem;
+  font-size: 0.9375rem;
+  font-family: var(--ux4g-font-sans);
+  color: var(--ux4g-neutral-900);
+  background-color: var(--ux4g-white);
+  border: 1px solid var(--ux4g-neutral-300);
+  border-radius: var(--ux4g-radius-md);
+  transition: all var(--ux4g-transition-fast);
+}
+
+.ux4g-input:focus, .ux4g-select:focus, .ux4g-textarea:focus {
+  border-color: var(--ux4g-primary);
+  box-shadow: var(--ux4g-focus-ring);
+  outline: none;
+}
+
+.ux4g-input::placeholder, .ux4g-textarea::placeholder {
+  color: var(--ux4g-neutral-400);
+}
+
+.ux4g-form-hint {
+  font-size: 0.8125rem;
+  color: var(--ux4g-neutral-500);
+}
+
+.ux4g-form-error {
+  font-size: 0.8125rem;
+  color: var(--ux4g-danger);
+  font-weight: 500;
+}
+
+/* ─── UX4G ALERTS ─── */
+.ux4g-alert {
+  padding: 1rem 1.25rem;
+  border-radius: var(--ux4g-radius-md);
+  font-size: 0.9375rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  line-height: 1.5;
+}
+
+.ux4g-alert-info {
+  background-color: var(--ux4g-info-bg);
+  border: 1px solid var(--ux4g-info-border);
+  color: var(--ux4g-primary-dark);
+}
+
+.ux4g-alert-success {
+  background-color: var(--ux4g-success-bg);
+  border: 1px solid var(--ux4g-success-border);
+  color: var(--ux4g-success);
+}
+
+.ux4g-alert-warning {
+  background-color: var(--ux4g-warning-bg);
+  border: 1px solid var(--ux4g-warning-border);
+  color: var(--ux4g-warning);
+}
+
+.ux4g-alert-danger {
+  background-color: var(--ux4g-danger-bg);
+  border: 1px solid var(--ux4g-danger-border);
+  color: var(--ux4g-danger);
+}
+
+/* ─── UX4G WORKFLOW STEPPER ─── */
+.ux4g-stepper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.ux4g-step-card {
+  background-color: var(--ux4g-white);
+  border: 1px solid var(--ux4g-neutral-200);
+  border-radius: var(--ux4g-radius-lg);
+  padding: 1.5rem;
+  position: relative;
+  transition: all var(--ux4g-transition-normal);
+  display: flex;
+  flex-direction: column;
+}
+
+.ux4g-step-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--ux4g-shadow-lg);
+  border-color: var(--ux4g-primary);
+}
+
+.ux4g-step-number {
+  width: 38px;
+  height: 38px;
+  border-radius: var(--ux4g-radius-full);
+  background-color: var(--ux4g-primary);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 10px rgba(11, 79, 138, 0.3);
+}
+
+.ux4g-step-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--ux4g-neutral-900);
+  margin-bottom: 0.5rem;
+}
+
+.ux4g-step-desc {
+  font-size: 0.875rem;
+  color: var(--ux4g-neutral-600);
+  line-height: 1.5;
+}
+
+/* ─── UX4G DATA TABLES ─── */
+.ux4g-table-wrapper {
+  background: var(--ux4g-white);
+  border-radius: var(--ux4g-radius-lg);
+  border: 1px solid var(--ux4g-neutral-200);
+  box-shadow: var(--ux4g-shadow-sm);
+  overflow-x: auto;
+}
+
+.ux4g-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.ux4g-table th {
+  background-color: var(--ux4g-neutral-100);
+  color: var(--ux4g-neutral-800);
+  font-weight: 700;
+  padding: 0.875rem 1rem;
+  border-bottom: 2px solid var(--ux4g-neutral-200);
+  white-space: nowrap;
+}
+
+.ux4g-table td {
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid var(--ux4g-neutral-200);
+  color: var(--ux4g-neutral-700);
+}
+
+.ux4g-table tr:last-child td {
+  border-bottom: none;
+}
+
+.ux4g-table tr:hover td {
+  background-color: var(--ux4g-neutral-50);
+}
+
+/* ─── RESPONSIVE CONTAINER ─── */
+.ux4g-container {
+  width: 100%;
+  max-width: var(--ux4g-container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--ux4g-container-padding);
+  padding-right: var(--ux4g-container-padding);
+}
+
+/* ─── UTILITIES ─── */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-left { text-align: left; }
+.font-bold { font-weight: 700; }
+.font-semibold { font-weight: 600; }
+.text-primary { color: var(--ux4g-primary); }
+.text-saffron { color: var(--ux4g-saffron); }
+.text-green { color: var(--ux4g-green); }
+.bg-primary { background-color: var(--ux4g-primary); }
+.bg-light { background-color: var(--ux4g-neutral-50); }

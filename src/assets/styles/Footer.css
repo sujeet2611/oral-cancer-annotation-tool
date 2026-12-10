@@ -1,0 +1,189 @@
+/* ==========================================================================
+   UX4G GOVERNMENT FOOTER STYLES (GIGW 3.0 COMPLIANT)
+   ========================================================================== */
+
+.ux4g-footer {
+  background-color: var(--ux4g-neutral-900);
+  color: rgba(255, 255, 255, 0.72);
+  font-family: var(--ux4g-font-sans);
+  position: relative;
+}
+
+.footer-main-content {
+  padding: 60px 1.5rem 40px 1.5rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.2fr 1fr;
+  gap: 2.5rem;
+}
+
+.footer-heading {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--ux4g-primary);
+  display: inline-block;
+}
+
+.footer-desc {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--ux4g-neutral-400);
+  margin-bottom: 1.25rem;
+}
+
+.footer-gov-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: rgba(244, 121, 32, 0.15);
+  color: #ffb700;
+  border: 1px solid rgba(244, 121, 32, 0.3);
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--ux4g-radius-md);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.footer-link-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.footer-link-list a {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  transition: color var(--ux4g-transition-fast);
+}
+
+.footer-link-list a:hover {
+  color: #ffb700;
+  text-decoration: underline;
+}
+
+.ext-icon {
+  font-size: 0.6875rem;
+  color: var(--ux4g-neutral-500);
+}
+
+.footer-contact-items, .reach-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.footer-contact-item, .reach-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.footer-icon {
+  color: #ffb700;
+  font-size: 0.9375rem;
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+/* Policy Strip */
+.footer-policy-strip {
+  background-color: #080d14;
+  padding: 14px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.policy-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.policy-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.policy-links a {
+  color: var(--ux4g-neutral-400);
+  font-size: 0.8125rem;
+  transition: color var(--ux4g-transition-fast);
+}
+
+.policy-links a:hover {
+  color: #ffffff;
+}
+
+.policy-links .sep {
+  color: var(--ux4g-neutral-700);
+}
+
+.compliance-tag {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ux4g-green);
+  background-color: rgba(15, 123, 66, 0.15);
+  border: 1px solid rgba(15, 123, 66, 0.3);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* Bottom Strip */
+.footer-bottom-strip {
+  background-color: #05080c;
+  padding: 16px 0;
+  font-size: 0.78125rem;
+  color: var(--ux4g-neutral-500);
+}
+
+.bottom-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.copyright-text, .credit-text {
+  margin: 0;
+}
+
+.credit-text strong {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .policy-container, .bottom-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}

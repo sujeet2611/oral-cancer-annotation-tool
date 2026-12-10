@@ -1,0 +1,963 @@
+/* ==========================================================================
+   UX4G CLINICAL PLATFORM MASTER STYLESHEET
+   Oral Cancer Screening & Lesion Identification Platform
+   ICMR • GMCH Chandigarh • C-DAC Mohali
+   ========================================================================== */
+
+/* ─── APP LAYOUT CONTAINER ─── */
+.ux4g-app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--ux4g-neutral-100);
+}
+
+/* ─── TOP CLINICAL APP HEADER ─── */
+.ux4g-app-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px;
+  background-color: var(--ux4g-white);
+  border-bottom: 1px solid var(--ux4g-neutral-200);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.ux4g-app-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.5rem;
+  height: 61px;
+}
+
+.app-header-left {
+  display: flex;
+  align-items: center;
+}
+
+.app-header-brand-link {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  text-decoration: none;
+}
+
+.app-logo-icmr {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+.app-brand-title-wrap h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--ux4g-primary);
+  margin: 0;
+  line-height: 1.2;
+}
+
+.app-brand-subtitle {
+  font-size: 0.72rem;
+  color: var(--ux4g-neutral-500);
+  font-weight: 600;
+}
+
+/* Header Right: Accessibility, Language, Partners, User Menu */
+.app-header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.app-font-controls {
+  display: flex;
+  align-items: center;
+  background: var(--ux4g-neutral-100);
+  border: 1px solid var(--ux4g-neutral-300);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.app-font-btn {
+  background: transparent;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--ux4g-neutral-700);
+  padding: 2px 7px;
+  cursor: pointer;
+  transition: all var(--ux4g-transition-fast);
+}
+
+.app-font-btn:not(:last-child) {
+  border-right: 1px solid var(--ux4g-neutral-300);
+}
+
+.app-font-btn:hover, .app-font-btn.active {
+  background: var(--ux4g-primary);
+  color: #ffffff;
+}
+
+.app-contrast-btn {
+  background: var(--ux4g-neutral-100);
+  border: 1px solid var(--ux4g-neutral-300);
+  color: var(--ux4g-neutral-700);
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8125rem;
+  display: flex;
+  align-items: center;
+}
+
+.app-contrast-btn.active, .app-contrast-btn:hover {
+  background: var(--ux4g-primary);
+  color: #ffffff;
+}
+
+.app-lang-selector {
+  position: relative;
+}
+
+.app-lang-btn {
+  background: var(--ux4g-neutral-100);
+  border: 1px solid var(--ux4g-neutral-300);
+  color: var(--ux4g-neutral-800);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.app-lang-dropdown {
+  position: absolute;
+  top: 120%;
+  right: 0;
+  background: var(--ux4g-white);
+  border: 1px solid var(--ux4g-neutral-300);
+  border-radius: 6px;
+  box-shadow: var(--ux4g-shadow-lg);
+  min-width: 120px;
+  z-index: 10000;
+  overflow: hidden;
+}
+
+.app-lang-dropdown button {
+  background: transparent;
+  border: none;
+  text-align: left;
+  padding: 8px 12px;
+  font-size: 0.8125rem;
+  width: 100%;
+  cursor: pointer;
+}
+
+.app-lang-dropdown button:hover, .app-lang-dropdown button.active {
+  background-color: var(--ux4g-primary-light);
+  color: var(--ux4g-primary);
+  font-weight: 700;
+}
+
+.app-header-partners {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-left: 0.5rem;
+  border-left: 1px solid var(--ux4g-neutral-200);
+}
+
+.partner-icon {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+}
+
+.app-user-menu-wrapper {
+  position: relative;
+  padding-left: 0.5rem;
+  border-left: 1px solid var(--ux4g-neutral-200);
+}
+
+.app-user-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: var(--ux4g-radius-md);
+  transition: background var(--ux4g-transition-fast);
+}
+
+.app-user-btn:hover {
+  background-color: var(--ux4g-neutral-100);
+}
+
+.user-icon {
+  font-size: 1.75rem;
+  color: var(--ux4g-primary);
+}
+
+.user-text-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.user-name {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--ux4g-neutral-900);
+}
+
+.user-role-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--ux4g-saffron);
+  text-transform: uppercase;
+}
+
+.app-user-dropdown {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: var(--ux4g-white);
+  border: 1px solid var(--ux4g-neutral-200);
+  border-radius: var(--ux4g-radius-md);
+  box-shadow: var(--ux4g-shadow-lg);
+  min-width: 160px;
+  overflow: hidden;
+  z-index: 10000;
+}
+
+.app-user-dropdown button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 10px 14px;
+  background: transparent;
+  border: none;
+  font-size: 0.875rem;
+  color: var(--ux4g-neutral-700);
+  cursor: pointer;
+  text-align: left;
+}
+
+.app-user-dropdown button:hover {
+  background-color: var(--ux4g-neutral-100);
+  color: var(--ux4g-neutral-900);
+}
+
+.app-user-dropdown button.logout-option {
+  color: var(--ux4g-danger);
+  border-top: 1px solid var(--ux4g-neutral-200);
+}
+
+.app-user-dropdown button.logout-option:hover {
+  background-color: var(--ux4g-danger-bg);
+}
+
+/* ─── APP BODY & SIDEBAR ─── */
+.ux4g-app-body {
+  display: flex;
+  margin-top: 64px;
+  min-height: calc(100vh - 64px);
+}
+
+/* UX4G Modernized Sidebar */
+.ux4g-sidebar {
+  background-color: #0b2d52;
+  color: #ffffff;
+  width: 250px;
+  min-height: calc(100vh - 64px);
+  position: fixed;
+  top: 64px;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 900;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.08);
+}
+
+.ux4g-sidebar.collapsed {
+  width: 70px;
+}
+
+.sidebar-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1rem 0.5rem 1rem;
+}
+
+.sidebar-brand-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.6875rem;
+  font-weight: 800;
+  color: #ffb700;
+  letter-spacing: 0.05em;
+}
+
+.brand-shield {
+  font-size: 0.875rem;
+}
+
+.sidebar-toggle-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: #ffffff;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease;
+  margin-left: auto;
+}
+
+.sidebar-toggle-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Sidebar User Card */
+.sidebar-user-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  margin: 0.5rem 0.75rem 0.75rem 0.75rem;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-user-card.compact {
+  justify-content: center;
+  padding: 0.65rem 0;
+}
+
+.user-avatar-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--ux4g-saffron);
+  color: #ffffff;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+}
+
+.user-card-details {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.user-card-name {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+
+.user-card-role {
+  font-size: 0.6875rem;
+  color: #a3e6be;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+/* Sidebar Navigation Menu */
+.sidebar-nav-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 0.5rem;
+}
+
+.sidebar-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.sidebar-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.85rem;
+  color: rgba(255, 255, 255, 0.85);
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  position: relative;
+  transition: all var(--ux4g-transition-fast);
+}
+
+.sidebar-nav-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.sidebar-nav-link.active {
+  background: #1d4ed8;
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.nav-icon {
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nav-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.active-pill {
+  position: absolute;
+  right: 0;
+  top: 15%;
+  height: 70%;
+  width: 4px;
+  background-color: var(--ux4g-saffron);
+  border-radius: 4px 0 0 4px;
+}
+
+/* Sidebar Bottom Actions */
+.sidebar-bottom-actions {
+  padding: 0.75rem 0.75rem 1rem 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar-logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.6rem 0.85rem;
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fca5a5;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--ux4g-transition-fast);
+}
+
+.sidebar-logout-btn:hover {
+  background: rgba(239, 68, 68, 0.3);
+  color: #ffffff;
+}
+
+.sidebar-credits {
+  text-align: center;
+  font-size: 0.65rem;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* ─── MAIN VIEWPORT ─── */
+.ux4g-main-viewport {
+  flex: 1;
+  margin-left: 250px;
+  transition: margin-left 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  min-height: calc(100vh - 64px);
+  background-color: var(--ux4g-neutral-100);
+}
+
+.ux4g-sidebar.collapsed ~ .ux4g-main-viewport {
+  margin-left: 70px;
+}
+
+.ux4g-page-content-wrapper {
+  padding: 1.5rem 2rem 3rem 2rem;
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+/* ─── PAGE HEADERS ─── */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--ux4g-neutral-200);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.page-header-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--ux4g-neutral-900);
+  margin: 0;
+}
+
+.page-header-subtitle {
+  font-size: 0.875rem;
+  color: var(--ux4g-neutral-500);
+  margin-top: 4px;
+}
+
+.page-header-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--ux4g-primary);
+  color: #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: var(--ux4g-radius-md);
+  border: none;
+  font-weight: 600;
+  font-size: 0.875rem;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(11, 79, 138, 0.2);
+  transition: all var(--ux4g-transition-fast);
+}
+
+.page-header-btn:hover {
+  background-color: var(--ux4g-primary-hover);
+  transform: translateY(-1px);
+}
+
+/* ─── KPI CARDS GRID (DASHBOARD) ─── */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2rem;
+}
+
+.kpi-card {
+  background: var(--ux4g-white);
+  border: 1px solid var(--ux4g-neutral-200);
+  border-radius: var(--ux4g-radius-lg);
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--ux4g-shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border-left: 4px solid var(--ux4g-primary);
+  transition: all var(--ux4g-transition-fast);
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--ux4g-shadow-md);
+}
+
+.kpi-card p {
+  font-size: 0.875rem;
+  color: var(--ux4g-neutral-600);
+  font-weight: 600;
+  margin: 0;
+}
+
+.kpi-card h3 {
+  font-size: 1.875rem;
+  font-weight: 800;
+  color: var(--ux4g-primary);
+  margin: 0;
+}
+
+.chart-card {
+  background: var(--ux4g-white);
+  border: 1px solid var(--ux4g-neutral-200);
+  border-radius: var(--ux4g-radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--ux4g-shadow-sm);
+  margin-bottom: 2rem;
+}
+
+.chart-card h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--ux4g-neutral-900);
+  margin-bottom: 1.25rem;
+}
+
+/* ─── TABS COMPONENT ─── */
+.tab-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid var(--ux4g-neutral-200);
+  padding-bottom: 0.25rem;
+}
+
+.tab {
+  padding: 0.625rem 1.25rem;
+  background: transparent;
+  border: none;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--ux4g-neutral-600);
+  cursor: pointer;
+  border-radius: var(--ux4g-radius-md) var(--ux4g-radius-md) 0 0;
+  transition: all var(--ux4g-transition-fast);
+}
+
+.tab:hover {
+  color: var(--ux4g-primary);
+  background: var(--ux4g-primary-light);
+}
+
+.tab.active {
+  background: var(--ux4g-primary);
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(11, 79, 138, 0.25);
+}
+
+.tab[disabled] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ─── CLINICAL FORM CARD (ORAL SCREENING & PATIENT REGISTRATION) ─── */
+.generate-quiz-container {
+  display: flex;
+  justify-content: center;
+}
+
+.generate-quiz-card {
+  width: 100%;
+  max-width: 900px;
+  background: var(--ux4g-white);
+  padding: 2rem 2.5rem;
+  border-radius: var(--ux4g-radius-xl);
+  border: 1px solid var(--ux4g-neutral-200);
+  box-shadow: var(--ux4g-shadow-md);
+}
+
+.generate-quiz-card h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ux4g-neutral-900);
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--ux4g-neutral-200);
+}
+
+.form-row-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.form-row-two .half {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-row-two .half label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ux4g-neutral-700);
+}
+
+.generate-input,
+.generate-select,
+.generate-number {
+  padding: 0.625rem 0.875rem;
+  border-radius: var(--ux4g-radius-md);
+  border: 1px solid var(--ux4g-neutral-300);
+  background: var(--ux4g-white);
+  font-size: 0.9375rem;
+  color: var(--ux4g-neutral-900);
+  outline: none;
+  transition: all var(--ux4g-transition-fast);
+}
+
+.generate-input:focus,
+.generate-select:focus,
+.generate-number:focus {
+  border-color: var(--ux4g-primary);
+  box-shadow: var(--ux4g-focus-ring);
+}
+
+.generate-btn, .upload-btn {
+  background: var(--ux4g-primary);
+  color: #ffffff;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--ux4g-radius-md);
+  font-weight: 700;
+  font-size: 0.9375rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(11, 79, 138, 0.25);
+  transition: all var(--ux4g-transition-fast);
+}
+
+.generate-btn:hover, .upload-btn:hover {
+  background: var(--ux4g-primary-hover);
+  transform: translateY(-1px);
+}
+
+.reset-btn {
+  background: var(--ux4g-white);
+  color: var(--ux4g-neutral-700);
+  border: 1px solid var(--ux4g-neutral-300);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--ux4g-radius-md);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  cursor: pointer;
+  transition: all var(--ux4g-transition-fast);
+}
+
+.reset-btn:hover {
+  background: var(--ux4g-neutral-100);
+  color: var(--ux4g-neutral-900);
+}
+
+/* ─── UPLOAD & DIAGNOSIS WORKSPACE ─── */
+.upload-card {
+  background: var(--ux4g-white);
+  border-radius: var(--ux4g-radius-xl);
+  border: 1px solid var(--ux4g-neutral-200);
+  padding: 2rem;
+  box-shadow: var(--ux4g-shadow-sm);
+}
+
+.upload-diagnosis-wrapper {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.upload-diagnosis-wrapper.two-column {
+  grid-template-columns: 1fr 1fr;
+}
+
+.upload-diagnosis-wrapper.single-column {
+  grid-template-columns: 1fr;
+}
+
+.left-upload-panel {
+  background: var(--ux4g-neutral-50);
+  border: 1px solid var(--ux4g-neutral-200);
+  border-radius: var(--ux4g-radius-lg);
+  padding: 1.5rem;
+}
+
+.right-diagnosis-panel {
+  background: var(--ux4g-neutral-50);
+  border: 1px solid var(--ux4g-neutral-200);
+  border-radius: var(--ux4g-radius-lg);
+  padding: 1.5rem;
+  position: relative;
+  min-height: 400px;
+}
+
+.detected-image-box img {
+  width: 100%;
+  max-height: 320px;
+  object-fit: cover;
+  border-radius: var(--ux4g-radius-md);
+  border: 1px solid var(--ux4g-neutral-300);
+}
+
+.report-box {
+  background: var(--ux4g-white);
+  border-left: 4px solid var(--ux4g-primary);
+  border-radius: 4px;
+  padding: 1rem 1.25rem;
+  margin-top: 1rem;
+}
+
+.report-box h3 {
+  font-size: 0.9375rem;
+  color: var(--ux4g-primary);
+  margin-bottom: 0.5rem;
+}
+
+.report-box p {
+  font-size: 0.875rem;
+  color: var(--ux4g-neutral-700);
+  line-height: 1.5;
+}
+
+/* ─── DATA TABLE & PATIENT LISTING ─── */
+.patientTableContainer {
+  background: var(--ux4g-white);
+  border: 1px solid var(--ux4g-neutral-200);
+  border-radius: var(--ux4g-radius-lg);
+  box-shadow: var(--ux4g-shadow-sm);
+  overflow-x: auto;
+}
+
+.patientTable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.patientTable th {
+  background-color: var(--ux4g-neutral-100);
+  color: var(--ux4g-neutral-800);
+  font-weight: 700;
+  padding: 0.875rem 1rem;
+  border-bottom: 2px solid var(--ux4g-neutral-200);
+  white-space: nowrap;
+}
+
+.patientTable td {
+  padding: 0.875rem 1rem;
+  border-bottom: 1px solid var(--ux4g-neutral-200);
+  color: var(--ux4g-neutral-700);
+}
+
+.patientTable tr:hover td {
+  background-color: var(--ux4g-neutral-50);
+}
+
+.tableButtons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.btnOpen {
+  background-color: var(--ux4g-primary);
+  color: #ffffff;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btnDelete {
+  background-color: var(--ux4g-danger);
+  color: #ffffff;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.riskHigh {
+  background-color: var(--ux4g-danger-bg);
+  color: var(--ux4g-danger);
+  border: 1px solid var(--ux4g-danger-border);
+  padding: 2px 8px;
+  border-radius: var(--ux4g-radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.riskLow {
+  background-color: var(--ux4g-success-bg);
+  color: var(--ux4g-success);
+  border: 1px solid var(--ux4g-success-border);
+  padding: 2px 8px;
+  border-radius: var(--ux4g-radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.statusVerified {
+  background-color: var(--ux4g-primary-light);
+  color: var(--ux4g-primary);
+  border: 1px solid var(--ux4g-primary-subtle);
+  padding: 2px 8px;
+  border-radius: var(--ux4g-radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.statusDraft {
+  background-color: var(--ux4g-warning-bg);
+  color: var(--ux4g-warning);
+  border: 1px solid var(--ux4g-warning-border);
+  padding: 2px 8px;
+  border-radius: var(--ux4g-radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+/* Spinner Overlay */
+.spinner-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(2px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  border-radius: var(--ux4g-radius-lg);
+}
+
+.loader {
+  width: 44px;
+  height: 44px;
+  border: 4px solid var(--ux4g-neutral-200);
+  border-top-color: var(--ux4g-primary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 0.75rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+  .ux4g-main-viewport {
+    margin-left: 0 !important;
+  }
+  .ux4g-sidebar {
+    transform: translateX(-100%);
+  }
+  .ux4g-sidebar.open {
+    transform: translateX(0);
+  }
+  .form-row-two {
+    grid-template-columns: 1fr;
+  }
+  .upload-diagnosis-wrapper.two-column {
+    grid-template-columns: 1fr;
+  }
+}

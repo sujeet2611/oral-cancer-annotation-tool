@@ -1,0 +1,508 @@
+{
+  "nodes": [
+    {
+      "id": "public_samples_oral_sample1",
+      "label": "Oral Sample 1 Clinical Intraoral Photograph",
+      "file_type": "image",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_leukoplakia_lesion",
+      "label": "White Verrucous Leukoplakia-Like Lesion",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_lateral_tongue_site",
+      "label": "Lateral Border of Tongue (Anatomical Site)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_oral_potentially_malignant_disorder",
+      "label": "Oral Potentially Malignant Disorder (OPMD)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_metric_ruler_scale",
+      "label": "Metric Ruler Scale Reference Card",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_lesion_size_measurement",
+      "label": "Lesion Size Measurement",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_cheek_retractor",
+      "label": "Transparent Plastic Cheek Retractor",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_manual_tissue_retraction",
+      "label": "Gloved-Finger Manual Tissue Retraction",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_dentition_landmark",
+      "label": "Dentition and Gingiva Visual Landmarks",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_clinical_photography_protocol",
+      "label": "Standardized Intraoral Photography Protocol",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_screening_demo_asset",
+      "label": "Bundled Demo Asset for Oral Screening UI",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_lesion_classification_input",
+      "label": "Lesion Classification Model Input",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_public_static_asset_path",
+      "label": "public/samples Static Asset Directory",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_patient_identifiability_risk",
+      "label": "Patient Identifiability and Consent Risk",
+      "file_type": "rationale",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_samples_oral_sample1_illumination_specular_highlight",
+      "label": "Flash Illumination and Specular Saliva Highlights",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "public_samples_oral_sample1",
+      "target": "public_samples_oral_sample1_leukoplakia_lesion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1",
+      "target": "public_samples_oral_sample1_lateral_tongue_site",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1",
+      "target": "public_samples_oral_sample1_metric_ruler_scale",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1",
+      "target": "public_samples_oral_sample1_cheek_retractor",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1",
+      "target": "public_samples_oral_sample1_manual_tissue_retraction",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1",
+      "target": "public_samples_oral_sample1_dentition_landmark",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1",
+      "target": "public_samples_oral_sample1_illumination_specular_highlight",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_leukoplakia_lesion",
+      "target": "public_samples_oral_sample1_lateral_tongue_site",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_leukoplakia_lesion",
+      "target": "public_samples_oral_sample1_oral_potentially_malignant_disorder",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_lateral_tongue_site",
+      "target": "public_samples_oral_sample1_oral_potentially_malignant_disorder",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_metric_ruler_scale",
+      "target": "public_samples_oral_sample1_lesion_size_measurement",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_lesion_size_measurement",
+      "target": "public_samples_oral_sample1_leukoplakia_lesion",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_cheek_retractor",
+      "target": "public_samples_oral_sample1_clinical_photography_protocol",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_metric_ruler_scale",
+      "target": "public_samples_oral_sample1_clinical_photography_protocol",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_manual_tissue_retraction",
+      "target": "public_samples_oral_sample1_clinical_photography_protocol",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_clinical_photography_protocol",
+      "target": "public_samples_oral_sample1",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_cheek_retractor",
+      "target": "public_samples_oral_sample1_manual_tissue_retraction",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_dentition_landmark",
+      "target": "public_samples_oral_sample1_lesion_size_measurement",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1",
+      "target": "public_samples_oral_sample1_screening_demo_asset",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1",
+      "target": "public_samples_oral_sample1_public_static_asset_path",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_public_static_asset_path",
+      "target": "public_samples_oral_sample1_screening_demo_asset",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1",
+      "target": "public_samples_oral_sample1_lesion_classification_input",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_lesion_classification_input",
+      "target": "public_samples_oral_sample1_oral_potentially_malignant_disorder",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_screening_demo_asset",
+      "target": "public_samples_oral_sample1_lesion_classification_input",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_illumination_specular_highlight",
+      "target": "public_samples_oral_sample1_lesion_classification_input",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_public_static_asset_path",
+      "target": "public_samples_oral_sample1_patient_identifiability_risk",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_patient_identifiability_risk",
+      "target": "public_samples_oral_sample1",
+      "relation": "references",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.3,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_leukoplakia_lesion",
+      "target": "public_samples_oral_sample1_illumination_specular_highlight",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_samples_oral_sample1_dentition_landmark",
+      "target": "public_samples_oral_sample1_leukoplakia_lesion",
+      "relation": "conceptually_related_to",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.2,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "standardized_intraoral_capture_setup",
+      "label": "Standardized Intraoral Capture Setup (retractor, ruler, finger retraction, flash)",
+      "nodes": [
+        "public_samples_oral_sample1_cheek_retractor",
+        "public_samples_oral_sample1_metric_ruler_scale",
+        "public_samples_oral_sample1_manual_tissue_retraction",
+        "public_samples_oral_sample1_illumination_specular_highlight",
+        "public_samples_oral_sample1_clinical_photography_protocol"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg"
+    },
+    {
+      "id": "opmd_visual_findings_bundle",
+      "label": "OPMD Visual Finding: white patch on lateral tongue with size reference",
+      "nodes": [
+        "public_samples_oral_sample1_leukoplakia_lesion",
+        "public_samples_oral_sample1_lateral_tongue_site",
+        "public_samples_oral_sample1_lesion_size_measurement",
+        "public_samples_oral_sample1_oral_potentially_malignant_disorder"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg"
+    },
+    {
+      "id": "screening_demo_pipeline",
+      "label": "Screening Demo Pipeline: static sample asset feeding lesion classification UI",
+      "nodes": [
+        "public_samples_oral_sample1",
+        "public_samples_oral_sample1_public_static_asset_path",
+        "public_samples_oral_sample1_screening_demo_asset",
+        "public_samples_oral_sample1_lesion_classification_input"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\public\\samples\\oral_sample1.jpg"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "testId": "T101",
+    "patientId": "P001",
+    "testName": "Biopsy",
+    "sampleDate": "2025-02-01",
+    "status": "Completed",
+    "resultSummary": "Cancerous cells detected"
+  },
+  {
+    "testId": "T102",
+    "patientId": "P002",
+    "testName": "Blood Test",
+    "sampleDate": "2025-02-02",
+    "status": "Pending",
+    "resultSummary": ""
+  }
+]

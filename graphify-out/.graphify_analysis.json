@@ -1,0 +1,898 @@
+{
+  "communities": {
+    "0": [
+      "src_components_annotation_annotationcanvas",
+      "src_components_annotation_canvastoolbar",
+      "src_components_annotation_canvastoolbar_canvastoolbar",
+      "src_components_annotation_deepnettrainingmodal",
+      "src_components_annotation_deepnettrainingmodal_deepnettrainingmodal",
+      "src_components_annotation_patientbar",
+      "src_components_annotation_patientbar_patientbar",
+      "src_components_layout",
+      "src_components_layout_layout",
+      "src_components_sidebar",
+      "src_components_sidebar_sidebar",
+      "src_pages_billing",
+      "src_pages_billing_billing",
+      "src_pages_dashboard",
+      "src_pages_dashboard_dashboard",
+      "src_pages_dashboard_data",
+      "src_pages_dataannotation",
+      "src_pages_dataannotation_cancer_types_map",
+      "src_pages_dataannotation_dataannotation",
+      "src_pages_oralscreening",
+      "src_pages_oralscreening_cancer_types_map",
+      "src_pages_oralscreening_oralscreening",
+      "src_pages_patientdetailhistory",
+      "src_pages_patientdetailhistory_patientdetailhistory",
+      "src_pages_patientregistration",
+      "src_pages_patientregistration_patientregistration",
+      "src_pages_patients",
+      "src_pages_patients_patients",
+      "src_pages_prescription",
+      "src_pages_prescription_prescription",
+      "src_utils_deepnetdatasettrainer",
+      "src_utils_deepnetdatasettrainer_builddatasetrows",
+      "src_utils_deepnetdatasettrainer_convertrowstocsv",
+      "src_utils_deepnetdatasettrainer_saveandexportexceldataset",
+      "src_utils_patientstorage",
+      "src_utils_patientstorage_createsharedfile",
+      "src_utils_patientstorage_default_patients",
+      "src_utils_patientstorage_deletepatient",
+      "src_utils_patientstorage_downloadpatientsjson",
+      "src_utils_patientstorage_fetchpatientsfromapi",
+      "src_utils_patientstorage_getallpatients",
+      "src_utils_patientstorage_getfilehandle",
+      "src_utils_patientstorage_getpatientbyid",
+      "src_utils_patientstorage_getrawlocalpatients",
+      "src_utils_patientstorage_getselectedpatientid",
+      "src_utils_patientstorage_importpatientsfromfile",
+      "src_utils_patientstorage_initpatientstorage",
+      "src_utils_patientstorage_isfilesystemsupported",
+      "src_utils_patientstorage_picksharedfile",
+      "src_utils_patientstorage_savepatient",
+      "src_utils_patientstorage_setfilehandle",
+      "src_utils_patientstorage_setselectedpatientid",
+      "src_utils_patientstorage_syncfromfile",
+      "src_utils_patientstorage_writetofile"
+    ],
+    "1": [
+      "src_app",
+      "src_app_app",
+      "src_app_test",
+      "src_context_authcontext",
+      "src_context_authcontext_authcontext",
+      "src_context_authcontext_authprovider",
+      "src_context_authcontext_useauth",
+      "src_index",
+      "src_index_root",
+      "src_layouts_dashboardlayout",
+      "src_layouts_dashboardlayout_all_items",
+      "src_layouts_dashboardlayout_dashboardlayout",
+      "src_pages_dataupload",
+      "src_pages_dataupload_dataupload",
+      "src_pages_doctorconsultation",
+      "src_pages_doctorconsultation_doctorconsultation",
+      "src_pages_laboratorytests",
+      "src_pages_laboratorytests_laboratorytests",
+      "src_pages_login",
+      "src_pages_login_login",
+      "src_pages_profile",
+      "src_pages_profile_buildfields",
+      "src_pages_profile_getinitials",
+      "src_pages_profile_profile",
+      "src_pages_profile_role_colors",
+      "src_pages_profile_role_labels",
+      "src_pages_register",
+      "src_pages_register_register",
+      "src_pages_reports",
+      "src_pages_reports_reports",
+      "src_scripts_about",
+      "src_scripts_about_about",
+      "src_scripts_contactform",
+      "src_scripts_contactform_contactform",
+      "src_scripts_footer",
+      "src_scripts_footer_footer",
+      "src_scripts_home",
+      "src_scripts_home_home",
+      "src_scripts_howitworks",
+      "src_scripts_howitworks_howitworks",
+      "src_scripts_ribbon",
+      "src_scripts_ribbon_ribbon",
+      "src_services_api",
+      "src_services_api_api",
+      "src_services_api_authapi",
+      "src_services_api_getauthtoken",
+      "src_services_api_getheaders",
+      "src_services_api_patientsapi",
+      "src_services_api_request",
+      "src_services_api_setauthtoken",
+      "src_utils_protectedroute",
+      "src_utils_protectedroute_protectedroute"
+    ],
+    "2": [
+      "backend_requirements_accelerate",
+      "backend_requirements_cpu_first_install_policy",
+      "backend_requirements_fastapi",
+      "backend_requirements_medgemma_optional_gpu_gate",
+      "backend_requirements_medsam_dependency_group",
+      "backend_requirements_numpy",
+      "backend_requirements_opencv_python_headless",
+      "backend_requirements_pillow",
+      "backend_requirements_pydantic",
+      "backend_requirements_python_multipart",
+      "backend_requirements_segment_anything",
+      "backend_requirements_sentencepiece",
+      "backend_requirements_torch",
+      "backend_requirements_torchvision",
+      "backend_requirements_transformers",
+      "backend_requirements_uvicorn",
+      "public_index_app_shell",
+      "public_index_devanagari_language_support",
+      "public_index_gigw3_ux4g_compliance",
+      "public_index_government_theme_color",
+      "public_index_noscript_fallback",
+      "public_index_oral_cancer_screening_solution",
+      "public_index_pwa_manifest",
+      "public_index_root",
+      "public_index_ux4g_typography_stack",
+      "public_robots_open_crawl_policy",
+      "readme_icmr_summer_internship_project",
+      "src_pages_oral_class_names",
+      "src_pages_oral_classification_conditioned_prompt",
+      "src_pages_oral_device",
+      "src_pages_oral_full_image_box_prompt",
+      "src_pages_oral_load_image",
+      "src_pages_oral_main",
+      "src_pages_oral_medgemma_report",
+      "src_pages_oral_medsam_segmentation",
+      "src_pages_oral_model_checkpoints",
+      "src_pages_oral_three_stage_pipeline",
+      "src_pages_oral_transform",
+      "src_pages_oral_vit_classification"
+    ],
+    "3": [
+      "src_assets_images_gmch_logo",
+      "src_assets_images_gmch_logo_chandigarh",
+      "src_assets_images_gmch_logo_gmch",
+      "src_assets_images_gmch_logo_government_public_healthcare",
+      "src_assets_images_gmch_logo_icmr_project_sponsor",
+      "src_assets_images_gmch_logo_institutional_seal",
+      "src_assets_images_gmch_logo_laurel_wreath",
+      "src_assets_images_gmch_logo_medical_college_hospital",
+      "src_assets_images_gmch_logo_motto_in_service_of_humanity",
+      "src_assets_images_gmch_logo_open_hand_monument",
+      "src_assets_images_gmch_logo_product_branding",
+      "src_assets_images_gmch_logo_rod_of_asclepius",
+      "src_assets_images_gmch_logo_torch_flame",
+      "src_assets_images_gmch_logo_ui_header_branding_asset",
+      "src_components_header",
+      "src_components_header_header",
+      "src_context_accessibilitycontext",
+      "src_context_accessibilitycontext_accessibilitycontext",
+      "src_context_accessibilitycontext_accessibilityprovider",
+      "src_context_accessibilitycontext_contrast_labels",
+      "src_context_accessibilitycontext_contrast_themes",
+      "src_context_accessibilitycontext_useaccessibility",
+      "src_i18n_i18n",
+      "src_i18n_i18n_resources",
+      "src_scripts_loginmodal",
+      "src_scripts_loginmodal_loginmodal",
+      "src_scripts_navbar",
+      "src_scripts_navbar_navbar"
+    ],
+    "4": [
+      "src_assets_images_noseandthroat_adenoids",
+      "src_assets_images_noseandthroat_airway_swallowing_pathway",
+      "src_assets_images_noseandthroat_diagram",
+      "src_assets_images_noseandthroat_ent_examination_context",
+      "src_assets_images_noseandthroat_epiglottis",
+      "src_assets_images_noseandthroat_eustachian_tube_opening",
+      "src_assets_images_noseandthroat_frontal_sinus",
+      "src_assets_images_noseandthroat_head_and_neck_cancer_site",
+      "src_assets_images_noseandthroat_hypopharynx",
+      "src_assets_images_noseandthroat_icmr_screening_module",
+      "src_assets_images_noseandthroat_larynx",
+      "src_assets_images_noseandthroat_nasal_cavity",
+      "src_assets_images_noseandthroat_nasopharynx",
+      "src_assets_images_noseandthroat_nostril",
+      "src_assets_images_noseandthroat_oropharynx",
+      "src_assets_images_noseandthroat_paranasal_sinuses",
+      "src_assets_images_noseandthroat_patient_education_asset",
+      "src_assets_images_noseandthroat_pharyngeal_subsite_labeling",
+      "src_assets_images_noseandthroat_pharynx",
+      "src_assets_images_noseandthroat_sagittal_cross_section_view",
+      "src_assets_images_noseandthroat_sphenoid_sinus",
+      "src_assets_images_noseandthroat_tobacco_related_risk_site",
+      "src_assets_images_noseandthroat_tonsil",
+      "src_assets_images_noseandthroat_turbinate",
+      "src_assets_images_noseandthroat_upper_aerodigestive_tract",
+      "src_assets_images_noseandthroat_uvula"
+    ],
+    "5": [
+      "package",
+      "package_browserslist",
+      "package_browserslist_development",
+      "package_browserslist_production",
+      "package_eslintconfig",
+      "package_eslintconfig_extends",
+      "package_name",
+      "package_private",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_eject",
+      "package_scripts_start",
+      "package_scripts_test",
+      "package_version",
+      "ref_0_2",
+      "ref_last_1_chrome_version",
+      "ref_last_1_firefox_version",
+      "ref_last_1_safari_version",
+      "ref_not_dead",
+      "ref_not_op_mini_all",
+      "ref_react_app",
+      "ref_react_app_jest"
+    ],
+    "6": [
+      "backend_app",
+      "backend_app_build_clinical_report",
+      "backend_app_decode_image",
+      "backend_app_demo_medsam_segment",
+      "backend_app_health",
+      "backend_app_load_medgemma",
+      "backend_app_load_medsam",
+      "backend_app_medgemma_report",
+      "backend_app_medgemmarequest",
+      "backend_app_medsam_segment",
+      "backend_app_medsamrequest",
+      "backend_app_on_startup",
+      "backend_app_rationale_161",
+      "backend_app_rationale_186",
+      "backend_app_rationale_324",
+      "backend_app_rationale_394",
+      "basemodel",
+      "get",
+      "image",
+      "on_event",
+      "post"
+    ],
+    "7": [
+      "src_assets_images_oralcancer_hinidi_ai_image_analysis",
+      "src_assets_images_oralcancer_hinidi_data_privacy_and_security",
+      "src_assets_images_oralcancer_hinidi_early_detection_rationale",
+      "src_assets_images_oralcancer_hinidi_feature_icon_list",
+      "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "src_assets_images_oralcancer_hinidi_hindi_localization",
+      "src_assets_images_oralcancer_hinidi_icmr_screening_program",
+      "src_assets_images_oralcancer_hinidi_image_upload_or_camera_capture",
+      "src_assets_images_oralcancer_hinidi_intraoral_clinical_photograph",
+      "src_assets_images_oralcancer_hinidi_landing_page_hero_asset",
+      "src_assets_images_oralcancer_hinidi_leukoplakia_differential",
+      "src_assets_images_oralcancer_hinidi_multilingual_asset_variant",
+      "src_assets_images_oralcancer_hinidi_oral_cancer_detection",
+      "src_assets_images_oralcancer_hinidi_patient_facing_message",
+      "src_assets_images_oralcancer_hinidi_realtime_diagnosis",
+      "src_assets_images_oralcancer_hinidi_rural_low_literacy_outreach",
+      "src_assets_images_oralcancer_hinidi_soft_palate_uvular_lesion",
+      "src_assets_images_oralcancer_hinidi_tobacco_betel_risk_context",
+      "src_assets_images_oralcancer_hinidi_upload_card_ui_mockup",
+      "src_assets_images_oralcancer_hinidi_upload_photo_cta",
+      "src_assets_images_oralcancer_hinidi_white_keratotic_patch"
+    ],
+    "8": [
+      "src_assets_images_background_3d_render_technique",
+      "src_assets_images_background_4k_widescreen_canvas",
+      "src_assets_images_background_asset",
+      "src_assets_images_background_clinical_trust_tone",
+      "src_assets_images_background_css_background_image_binding",
+      "src_assets_images_background_dark_text_legibility_rationale",
+      "src_assets_images_background_diagonal_visual_flow",
+      "src_assets_images_background_flowing_silk_ribbon",
+      "src_assets_images_background_hero_backdrop_usage",
+      "src_assets_images_background_icmr_health_portal_branding",
+      "src_assets_images_background_light_theme_palette",
+      "src_assets_images_background_login_screen_backdrop",
+      "src_assets_images_background_minimalist_aesthetic",
+      "src_assets_images_background_negative_space_overlay_zone",
+      "src_assets_images_background_page_weight_concern",
+      "src_assets_images_background_pale_blue_gradient",
+      "src_assets_images_background_stock_wallpaper_provenance",
+      "src_assets_images_background_unobtrusive_motif_rationale"
+    ],
+    "9": [
+      "src_assets_images_cdac_accessibility_alt_text",
+      "src_assets_images_cdac_bilingual_branding",
+      "src_assets_images_cdac_brand_usage_constraint",
+      "src_assets_images_cdac_cdac",
+      "src_assets_images_cdac_cdac_logo_asset",
+      "src_assets_images_cdac_devanagari_wordmark",
+      "src_assets_images_cdac_government_of_india",
+      "src_assets_images_cdac_header_footer_placement",
+      "src_assets_images_cdac_icmr",
+      "src_assets_images_cdac_icmr_project_application",
+      "src_assets_images_cdac_institutional_trust_signal",
+      "src_assets_images_cdac_latin_wordmark",
+      "src_assets_images_cdac_meity",
+      "src_assets_images_cdac_navy_brand_color",
+      "src_assets_images_cdac_partner_logo_set",
+      "src_assets_images_cdac_static_asset_pipeline",
+      "src_assets_images_cdac_technology_partner_attribution",
+      "src_assets_images_cdac_transparent_png_format"
+    ],
+    "10": [
+      "src_assets_images_doctors_bedside_tablet_capture",
+      "src_assets_images_doctors_blue_violet_fluorescence_light",
+      "src_assets_images_doctors_bundled_asset_import",
+      "src_assets_images_doctors_clinical_examination_room",
+      "src_assets_images_doctors_clinician_team",
+      "src_assets_images_doctors_credibility_design_intent",
+      "src_assets_images_doctors_examination_chair",
+      "src_assets_images_doctors_field_documentation_photography",
+      "src_assets_images_doctors_handheld_imaging_device",
+      "src_assets_images_doctors_icmr_research_program",
+      "src_assets_images_doctors_indian_healthcare_setting",
+      "src_assets_images_doctors_oral_cancer_early_detection",
+      "src_assets_images_doctors_oral_cavity_screening",
+      "src_assets_images_doctors_patient_under_examination",
+      "src_assets_images_doctors_photo",
+      "src_assets_images_doctors_screening_camp_workflow",
+      "src_assets_images_doctors_teaching_supervision_moment",
+      "src_assets_images_doctors_ui_hero_or_about_imagery"
+    ],
+    "11": [
+      "src_assets_images_oral_cancer_logo_app_header_splash_usage",
+      "src_assets_images_oral_cancer_logo_asset",
+      "src_assets_images_oral_cancer_logo_brand_mark",
+      "src_assets_images_oral_cancer_logo_dark_background_composition",
+      "src_assets_images_oral_cancer_logo_dark_theme_ui",
+      "src_assets_images_oral_cancer_logo_head_profile_glyph",
+      "src_assets_images_oral_cancer_logo_horizontal_lockup",
+      "src_assets_images_oral_cancer_logo_icmr_project_branding",
+      "src_assets_images_oral_cancer_logo_indigo_blue_palette",
+      "src_assets_images_oral_cancer_logo_line_art_outline_style",
+      "src_assets_images_oral_cancer_logo_medical_screening_identity",
+      "src_assets_images_oral_cancer_logo_neon_glow_treatment",
+      "src_assets_images_oral_cancer_logo_oral_cancer_domain",
+      "src_assets_images_oral_cancer_logo_oral_cavity_anatomy",
+      "src_assets_images_oral_cancer_logo_patient_facing_reassurance_rationale",
+      "src_assets_images_oral_cancer_logo_static_asset_bundle",
+      "src_assets_images_oral_cancer_logo_wordmark"
+    ],
+    "12": [
+      "src_assets_images_gmch_logo_png_app_header_branding",
+      "src_assets_images_gmch_logo_png_asset",
+      "src_assets_images_gmch_logo_png_caduceus",
+      "src_assets_images_gmch_logo_png_chandigarh",
+      "src_assets_images_gmch_logo_png_clinical_site",
+      "src_assets_images_gmch_logo_png_gmch",
+      "src_assets_images_gmch_logo_png_institutional_seal",
+      "src_assets_images_gmch_logo_png_jpg_variant",
+      "src_assets_images_gmch_logo_png_laurel_wreath",
+      "src_assets_images_gmch_logo_png_medical_cross",
+      "src_assets_images_gmch_logo_png_monochrome_lineart",
+      "src_assets_images_gmch_logo_png_motto",
+      "src_assets_images_gmch_logo_png_open_hand",
+      "src_assets_images_gmch_logo_png_partner_logo_set",
+      "src_assets_images_gmch_logo_png_teaching_hospital",
+      "src_assets_images_gmch_logo_png_torch_flame"
+    ],
+    "13": [
+      "src_assets_images_icmr_ashoka_pillar_motif",
+      "src_assets_images_icmr_government_sponsorship_rationale",
+      "src_assets_images_icmr_hindi_bilingual_naming",
+      "src_assets_images_icmr_icmr",
+      "src_assets_images_icmr_indian_council_of_medical_research",
+      "src_assets_images_icmr_logo_asset",
+      "src_assets_images_icmr_medical_research_domain",
+      "src_assets_images_icmr_navy_orange_palette",
+      "src_assets_images_icmr_new_delhi",
+      "src_assets_images_icmr_official_seal",
+      "src_assets_images_icmr_product_brand_identity",
+      "src_assets_images_icmr_project_root_context",
+      "src_assets_images_icmr_sanskrit_motto",
+      "src_assets_images_icmr_static_asset_pipeline",
+      "src_assets_images_icmr_tagline_serving_the_nation_since_1911",
+      "src_assets_images_icmr_wordmark"
+    ],
+    "14": [
+      "public_samples_oral_sample1",
+      "public_samples_oral_sample1_cheek_retractor",
+      "public_samples_oral_sample1_clinical_photography_protocol",
+      "public_samples_oral_sample1_dentition_landmark",
+      "public_samples_oral_sample1_illumination_specular_highlight",
+      "public_samples_oral_sample1_lateral_tongue_site",
+      "public_samples_oral_sample1_lesion_classification_input",
+      "public_samples_oral_sample1_lesion_size_measurement",
+      "public_samples_oral_sample1_leukoplakia_lesion",
+      "public_samples_oral_sample1_manual_tissue_retraction",
+      "public_samples_oral_sample1_metric_ruler_scale",
+      "public_samples_oral_sample1_oral_potentially_malignant_disorder",
+      "public_samples_oral_sample1_patient_identifiability_risk",
+      "public_samples_oral_sample1_public_static_asset_path",
+      "public_samples_oral_sample1_screening_demo_asset"
+    ],
+    "15": [
+      "public_samples_oral_sample2",
+      "public_samples_oral_sample2_color_texture_feature_cue",
+      "public_samples_oral_sample2_demo_inference_input",
+      "public_samples_oral_sample2_erythroplakic_patch",
+      "public_samples_oral_sample2_fibrinous_slough",
+      "public_samples_oral_sample2_intraoral_capture_protocol",
+      "public_samples_oral_sample2_irregular_rolled_margin",
+      "public_samples_oral_sample2_lateral_ventral_tongue_site",
+      "public_samples_oral_sample2_oral_potentially_malignant_disorder",
+      "public_samples_oral_sample2_oral_squamous_cell_carcinoma",
+      "public_samples_oral_sample2_positive_case_exemplar",
+      "public_samples_oral_sample2_public_static_asset",
+      "public_samples_oral_sample2_referral_biopsy_pathway",
+      "public_samples_oral_sample2_specular_highlight_artifact",
+      "public_samples_oral_sample2_ulcerated_lesion"
+    ],
+    "16": [
+      "src_assets_images_truncated_oral_img_asset",
+      "src_assets_images_truncated_oral_img_buccal_mucosa",
+      "src_assets_images_truncated_oral_img_capture_guidance_ui",
+      "src_assets_images_truncated_oral_img_cheek_retractor",
+      "src_assets_images_truncated_oral_img_dentition",
+      "src_assets_images_truncated_oral_img_fluorescence_imaging",
+      "src_assets_images_truncated_oral_img_frontend_asset_bundle",
+      "src_assets_images_truncated_oral_img_green_channel_dominance",
+      "src_assets_images_truncated_oral_img_icmr_oral_screening",
+      "src_assets_images_truncated_oral_img_image_quality_validation",
+      "src_assets_images_truncated_oral_img_intraoral_view",
+      "src_assets_images_truncated_oral_img_low_light_capture",
+      "src_assets_images_truncated_oral_img_negative_example_rationale",
+      "src_assets_images_truncated_oral_img_oral_lesion_detection",
+      "src_assets_images_truncated_oral_img_truncated_capture"
+    ],
+    "17": [
+      "src_assets_images_oral_cancer_logo_img_app_branding_identity",
+      "src_assets_images_oral_cancer_logo_img_asset",
+      "src_assets_images_oral_cancer_logo_img_awareness_ribbon",
+      "src_assets_images_oral_cancer_logo_img_horizontal_lockup",
+      "src_assets_images_oral_cancer_logo_img_icmr_health_campaign",
+      "src_assets_images_oral_cancer_logo_img_indigo_brand_color",
+      "src_assets_images_oral_cancer_logo_img_open_mouth_pictogram",
+      "src_assets_images_oral_cancer_logo_img_oral_cancer_domain",
+      "src_assets_images_oral_cancer_logo_img_patient_facing_ui_header",
+      "src_assets_images_oral_cancer_logo_img_product_mark_variant",
+      "src_assets_images_oral_cancer_logo_img_sibling_logo_asset",
+      "src_assets_images_oral_cancer_logo_img_transparent_background_raster",
+      "src_assets_images_oral_cancer_logo_img_unreferenced_asset_status",
+      "src_assets_images_oral_cancer_logo_img_wordmark_oral_cancer"
+    ],
+    "18": [
+      "src_assets_images_ministryofhealthindia",
+      "src_assets_images_ministryofhealthindia_ashoka_chakra",
+      "src_assets_images_ministryofhealthindia_bilingual_devanagari_latin_branding",
+      "src_assets_images_ministryofhealthindia_frontend_asset_pipeline",
+      "src_assets_images_ministryofhealthindia_government_endorsement_rationale",
+      "src_assets_images_ministryofhealthindia_government_of_india",
+      "src_assets_images_ministryofhealthindia_icmr",
+      "src_assets_images_ministryofhealthindia_institutional_branding_role",
+      "src_assets_images_ministryofhealthindia_mohfw",
+      "src_assets_images_ministryofhealthindia_monochrome_vector_lockup",
+      "src_assets_images_ministryofhealthindia_public_health_domain",
+      "src_assets_images_ministryofhealthindia_satyameva_jayate",
+      "src_assets_images_ministryofhealthindia_state_emblem"
+    ],
+    "19": [
+      "src_assets_images_oral_image_detection_annotation_training_data",
+      "src_assets_images_oral_image_detection_autofluorescence_modality",
+      "src_assets_images_oral_image_detection_buccal_mucosa_region",
+      "src_assets_images_oral_image_detection_clinician_result_review",
+      "src_assets_images_oral_image_detection_fluorescence_oral_image",
+      "src_assets_images_oral_image_detection_high_contrast_overlay_design",
+      "src_assets_images_oral_image_detection_intraoral_retractor_capture",
+      "src_assets_images_oral_image_detection_loss_of_fluorescence_region",
+      "src_assets_images_oral_image_detection_model_detection_output",
+      "src_assets_images_oral_image_detection_oral_cancer_screening_workflow",
+      "src_assets_images_oral_image_detection_polygon_segmentation_overlay",
+      "src_assets_images_oral_image_detection_scc_class_label",
+      "src_assets_images_oral_image_detection_scc_lesion_annotation"
+    ],
+    "20": [
+      "src_assets_images_doctors_old_clinical_credibility_imagery",
+      "src_assets_images_doctors_old_diagnostic_instrument",
+      "src_assets_images_doctors_old_freenome_lab_coat_branding",
+      "src_assets_images_doctors_old_icmr_oral_cancer_screening_context",
+      "src_assets_images_doctors_old_laboratory_scientists_scene",
+      "src_assets_images_doctors_old_landing_page_hero_slot",
+      "src_assets_images_doctors_old_legacy_clinician_photo",
+      "src_assets_images_doctors_old_ppe_biosafety_depiction",
+      "src_assets_images_doctors_old_square_crop_600px",
+      "src_assets_images_doctors_old_stock_photo_provenance",
+      "src_assets_images_doctors_old_superseded_by_doctors_jpg"
+    ],
+    "21": [
+      "src_assets_images_fitindia_fit_india_movement",
+      "src_assets_images_fitindia_government_endorsement_branding",
+      "src_assets_images_fitindia_government_of_india",
+      "src_assets_images_fitindia_icmr_health_initiative",
+      "src_assets_images_fitindia_logo_asset",
+      "src_assets_images_fitindia_ministry_of_youth_affairs_and_sports",
+      "src_assets_images_fitindia_partner_logo_strip",
+      "src_assets_images_fitindia_physical_fitness_public_health",
+      "src_assets_images_fitindia_satyameva_jayate_motto",
+      "src_assets_images_fitindia_state_emblem_of_india",
+      "src_assets_images_fitindia_tricolour_palette"
+    ],
+    "22": [
+      "src_components_annotation_medaipanel",
+      "src_components_annotation_medaipanel_medaipanel",
+      "src_components_annotation_settingspanel",
+      "src_components_annotation_settingspanel_settingspanel",
+      "src_utils_medaiclient",
+      "src_utils_medaiclient_callmedgemmareport",
+      "src_utils_medaiclient_callmedsamsegment",
+      "src_utils_medaiclient_checkbackendhealth",
+      "src_utils_medaiclient_demomedgemmareport",
+      "src_utils_medaiclient_demomedsampoints",
+      "src_utils_medaiclient_tobase64"
+    ],
+    "23": [
+      "public_manifest",
+      "public_manifest_background_color",
+      "public_manifest_display",
+      "public_manifest_icons",
+      "public_manifest_name",
+      "public_manifest_short_name",
+      "public_manifest_start_url",
+      "public_manifest_theme_color"
+    ],
+    "24": [
+      "bcryptjs",
+      "cors",
+      "package_dependencies",
+      "package_dependencies_bcryptjs",
+      "package_dependencies_cors",
+      "package_dependencies_react_router_dom",
+      "react_router_dom"
+    ],
+    "25": [
+      "temp_dataannotation",
+      "temp_dataannotation_cancer_types_map",
+      "temp_dataannotation_dataannotation",
+      "temp_dataannotation_default_demo_annotations"
+    ],
+    "26": [
+      "scripts_train_deepnet",
+      "scripts_train_deepnet_rationale_7",
+      "scripts_train_deepnet_train_models_from_excel"
+    ],
+    "27": [
+      "temp_dataannotation_latest",
+      "temp_dataannotation_latest_cancer_types_map",
+      "temp_dataannotation_latest_dataannotation"
+    ],
+    "28": [
+      "backend_download_medsam",
+      "backend_download_medsam_download_with_progress"
+    ],
+    "29": [
+      "dotenv",
+      "package_dependencies_dotenv"
+    ],
+    "30": [
+      "express",
+      "package_dependencies_express"
+    ],
+    "31": [
+      "fabric",
+      "package_dependencies_fabric"
+    ],
+    "32": [
+      "html2canvas",
+      "package_dependencies_html2canvas"
+    ],
+    "33": [
+      "i18next",
+      "package_dependencies_i18next"
+    ],
+    "34": [
+      "i18next_browser_languagedetector",
+      "package_dependencies_i18next_browser_languagedetector"
+    ],
+    "35": [
+      "jsonwebtoken",
+      "package_dependencies_jsonwebtoken"
+    ],
+    "36": [
+      "jspdf",
+      "package_dependencies_jspdf"
+    ],
+    "37": [
+      "konva",
+      "package_dependencies_konva"
+    ],
+    "38": [
+      "mongoose",
+      "package_dependencies_mongoose"
+    ],
+    "39": [
+      "package_dependencies_react",
+      "react"
+    ],
+    "40": [
+      "package_dependencies_react_dom",
+      "react_dom"
+    ],
+    "41": [
+      "package_dependencies_react_i18next",
+      "react_i18next"
+    ],
+    "42": [
+      "package_dependencies_react_icons",
+      "react_icons"
+    ],
+    "43": [
+      "package_dependencies_react_konva",
+      "react_konva"
+    ],
+    "44": [
+      "package_dependencies_react_native_picker_picker",
+      "react_native_picker_picker"
+    ],
+    "45": [
+      "package_dependencies_react_scripts",
+      "react_scripts"
+    ],
+    "46": [
+      "package_dependencies_recharts",
+      "recharts"
+    ],
+    "47": [
+      "package_dependencies_testing_library_dom",
+      "testing_library_dom"
+    ],
+    "48": [
+      "package_dependencies_testing_library_jest_dom",
+      "testing_library_jest_dom"
+    ],
+    "49": [
+      "package_dependencies_testing_library_react",
+      "testing_library_react"
+    ],
+    "50": [
+      "package_dependencies_testing_library_user_event",
+      "testing_library_user_event"
+    ],
+    "51": [
+      "package_dependencies_web_vitals",
+      "package_json_web_vitals"
+    ],
+    "52": [
+      "src_components_loader",
+      "src_components_loader_loader"
+    ],
+    "53": [
+      "src_components_toolbar",
+      "src_components_toolbar_toolbar"
+    ],
+    "54": [
+      "src_pages_forgotpassword",
+      "src_pages_forgotpassword_forgotpassword"
+    ],
+    "55": [
+      "src_pages_intro",
+      "src_pages_intro_intro"
+    ],
+    "56": [
+      "src_reportwebvitals",
+      "src_reportwebvitals_reportwebvitals"
+    ],
+    "57": [
+      "src_setuptests"
+    ],
+    "58": [
+      "web_vitals_web_vitals"
+    ]
+  },
+  "cohesion": {
+    "0": 0.08735150244584207,
+    "1": 0.06711915535444947,
+    "2": 0.08232118758434548,
+    "3": 0.11904761904761904,
+    "4": 0.16307692307692306,
+    "5": 0.09090909090909091,
+    "6": 0.14761904761904762,
+    "7": 0.16666666666666666,
+    "8": 0.1830065359477124,
+    "9": 0.19607843137254902,
+    "10": 0.20915032679738563,
+    "11": 0.20588235294117646,
+    "12": 0.225,
+    "13": 0.20833333333333334,
+    "14": 0.2761904761904762,
+    "15": 0.26666666666666666,
+    "16": 0.20952380952380953,
+    "17": 0.26373626373626374,
+    "18": 0.28205128205128205,
+    "19": 0.28205128205128205,
+    "20": 0.3090909090909091,
+    "21": 0.2727272727272727,
+    "22": 0.38181818181818183,
+    "23": 0.25,
+    "24": 0.2857142857142857,
+    "25": 0.5,
+    "26": 0.6666666666666666,
+    "27": 0.6666666666666666,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0,
+    "45": 1.0,
+    "46": 1.0,
+    "47": 1.0,
+    "48": 1.0,
+    "49": 1.0,
+    "50": 1.0,
+    "51": 1.0,
+    "52": 1.0,
+    "53": 1.0,
+    "54": 1.0,
+    "55": 1.0,
+    "56": 1.0,
+    "57": 1.0,
+    "58": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_assets_images_noseandthroat_diagram",
+      "label": "Nose and Throat Anatomy Diagram (noseandthroat.png)",
+      "degree": 21
+    },
+    {
+      "id": "src_utils_patientstorage_getallpatients",
+      "label": "getAllPatients()",
+      "degree": 15
+    },
+    {
+      "id": "src_assets_images_doctors_photo",
+      "label": "Doctors Screening Photograph (doctors.jpg)",
+      "degree": 15
+    },
+    {
+      "id": "src_components_layout_layout",
+      "label": "Layout()",
+      "degree": 13
+    },
+    {
+      "id": "src_assets_images_oral_cancer_logo_img_asset",
+      "label": "Oral Cancer Logo Image (Mouth + Ribbon Mark)",
+      "degree": 13
+    },
+    {
+      "id": "public_samples_oral_sample1",
+      "label": "Oral Sample 1 Clinical Intraoral Photograph",
+      "degree": 12
+    },
+    {
+      "id": "src_assets_images_cdac_cdac_logo_asset",
+      "label": "C-DAC Logo Image Asset",
+      "degree": 12
+    },
+    {
+      "id": "src_assets_images_gmch_logo",
+      "label": "GMCH Logo Image Asset",
+      "degree": 12
+    },
+    {
+      "id": "src_assets_images_gmch_logo_png_asset",
+      "label": "GMCH Logo (PNG asset)",
+      "degree": 12
+    },
+    {
+      "id": "src_assets_images_oralcancer_hinidi_hindi_awareness_graphic",
+      "label": "Oral Cancer AI Detection Hindi Awareness Graphic",
+      "degree": 12
+    }
+  ],
+  "surprises": [
+    {
+      "source": "ICMR Summer Internship Project",
+      "target": "Three-Stage Oral Cancer AI Pipeline",
+      "source_files": [
+        "README.md",
+        "src/pages/oral.txt"
+      ],
+      "confidence": "AMBIGUOUS",
+      "relation": "conceptually_related_to",
+      "why": "ambiguous connection - not explicitly stated in source; connects across different repos/directories; peripheral node `ICMR Summer Internship Project` unexpectedly reaches hub `Three-Stage Oral Cancer AI Pipeline`"
+    },
+    {
+      "source": "MedGemma Optional GPU Gate",
+      "target": "CUDA-or-CPU Device Selection",
+      "source_files": [
+        "backend/requirements.txt",
+        "src/pages/oral.txt"
+      ],
+      "confidence": "AMBIGUOUS",
+      "relation": "conceptually_related_to",
+      "why": "ambiguous connection - not explicitly stated in source; connects across different repos/directories; peripheral node `MedGemma Optional GPU Gate` unexpectedly reaches hub `CUDA-or-CPU Device Selection`"
+    },
+    {
+      "source": "CPU-First Install Policy",
+      "target": "CUDA-or-CPU Device Selection",
+      "source_files": [
+        "backend/requirements.txt",
+        "src/pages/oral.txt"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "React Root Mount Point",
+      "target": "Three-Stage Oral Cancer AI Pipeline",
+      "source_files": [
+        "public/index.html",
+        "src/pages/oral.txt"
+      ],
+      "confidence": "AMBIGUOUS",
+      "relation": "references",
+      "why": "ambiguous connection - not explicitly stated in source; connects across different repos/directories; peripheral node `React Root Mount Point` unexpectedly reaches hub `Three-Stage Oral Cancer AI Pipeline`"
+    },
+    {
+      "source": "ICMR Summer Internship Project",
+      "target": "Oral Cancer Screening and AI Lesion Identification Solution",
+      "source_files": [
+        "README.md",
+        "public/index.html"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `ICMR Summer Internship Project` unexpectedly reaches hub `Oral Cancer Screening and AI Lesion Identification Solution`"
+    }
+  ],
+  "questions": [
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `ICMR Summer Internship Project` and `Three-Stage Oral Cancer AI Pipeline`?",
+      "why": "Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low."
+    },
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `FastAPI Backend Framework` and `Three-Stage Oral Cancer AI Pipeline`?",
+      "why": "Edge tagged AMBIGUOUS (relation: references) - confidence is low."
+    },
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `FastAPI Backend Framework` and `Pipeline Entry Point`?",
+      "why": "Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low."
+    },
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `MedGemma Optional GPU Gate` and `CUDA-or-CPU Device Selection`?",
+      "why": "Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low."
+    },
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `React Root Mount Point` and `Three-Stage Oral Cancer AI Pipeline`?",
+      "why": "Edge tagged AMBIGUOUS (relation: references) - confidence is low."
+    },
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `Oral Sample 1 Clinical Intraoral Photograph` and `Patient Identifiability and Consent Risk`?",
+      "why": "Edge tagged AMBIGUOUS (relation: references) - confidence is low."
+    },
+    {
+      "type": "ambiguous_edge",
+      "question": "What is the exact relationship between `White Verrucous Leukoplakia-Like Lesion` and `Dentition and Gingiva Visual Landmarks`?",
+      "why": "Edge tagged AMBIGUOUS (relation: conceptually_related_to) - confidence is low."
+    }
+  ]
+}

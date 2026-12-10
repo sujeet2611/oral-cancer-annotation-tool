@@ -1,0 +1,3177 @@
+[
+  {
+    "id": "PAT-2026-3189",
+    "name": "Danish Verma",
+    "age": 48,
+    "gender": "Male",
+    "ageSex": "48M",
+    "contact": "9875422533",
+    "email": "danish123@gmail.com",
+    "tobacco": "No",
+    "symptoms": "Pain or difficulty chewing",
+    "symptom": "Pain or difficulty chewing",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796614925788",
+        "type": "polygon",
+        "cancerType": "OSCC",
+        "probability": 97,
+        "severity": "Invasive Carcinoma Stage I-II",
+        "location": "Lateral Border of Tongue (UV)",
+        "notes": "DeepNet v2.4 UV-LED Branch: Erythroplakia detected via Fluorescence Visualization Loss (FVL) with 89% confidence | FVL Area: 4.7%. 16-point FVL boundary contour — FVL Grade II — Severe Dysplasia (Carcinoma In-Situ) at Lateral Border of Tongue (UV).",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "imagingModality": "uvled",
+        "geometry": {
+          "points": [
+            {
+              "x": 383,
+              "y": 545
+            },
+            {
+              "x": 338,
+              "y": 546
+            },
+            {
+              "x": 373,
+              "y": 557
+            },
+            {
+              "x": 417,
+              "y": 551
+            },
+            {
+              "x": 459,
+              "y": 532
+            },
+            {
+              "x": 486,
+              "y": 502
+            },
+            {
+              "x": 502,
+              "y": 466
+            },
+            {
+              "x": 510,
+              "y": 418
+            },
+            {
+              "x": 497,
+              "y": 382
+            },
+            {
+              "x": 470,
+              "y": 342
+            },
+            {
+              "x": 437,
+              "y": 317
+            },
+            {
+              "x": 405,
+              "y": 299
+            },
+            {
+              "x": 338,
+              "y": 312
+            },
+            {
+              "x": 287,
+              "y": 339
+            },
+            {
+              "x": 338,
+              "y": 391
+            },
+            {
+              "x": 376,
+              "y": 450
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796614925789",
+        "type": "rectangle",
+        "cancerType": "Erythroplakia",
+        "probability": 89,
+        "severity": "FVL Grade II — Severe Dysplasia (Carcinoma In-Situ)",
+        "location": "Lateral Border of Tongue (UV)",
+        "notes": "DeepNet v2.4 UV-LED: FVL Region of Interest — Erythroplakia quenched zone at Lateral Border of Tongue (UV) | FVL Area: 4.7%.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "imagingModality": "uvled",
+        "geometry": {
+          "x": 249,
+          "y": 280,
+          "width": 273,
+          "height": 280
+        },
+        "doctorObservation": "Needs to come for observation regularly for next 2 weeks"
+      }
+    ],
+    "createdAt": 1796812281149
+  },
+  {
+    "id": "PAT-2026-7725",
+    "name": "Jhanvi Kapoor",
+    "age": 31,
+    "gender": "Female",
+    "ageSex": "31F",
+    "contact": "8946453123",
+    "email": "kapoor@gmail.com",
+    "tobacco": "No",
+    "symptoms": "Swelling or thickening",
+    "symptom": "Swelling or thickening",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796296461729",
+        "type": "polygon",
+        "cancerType": "Erythroplakia",
+        "probability": 96,
+        "severity": "Severe Dysplasia",
+        "location": "Lateral Border of Tongue",
+        "notes": "DeepNet v2.4 [Active Learning: Fine-Tuned on Doctor Annotation (97.6% Accuracy | Dice: 0.988)]: Erythroplakia detected with 96% confidence. 16-point anatomical boundary — Severe Dysplasia at Lateral Border of Tongue.",
+        "color": "#a855f7",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 345,
+              "y": 574
+            },
+            {
+              "x": 307,
+              "y": 559
+            },
+            {
+              "x": 335,
+              "y": 575
+            },
+            {
+              "x": 376,
+              "y": 588
+            },
+            {
+              "x": 411,
+              "y": 584
+            },
+            {
+              "x": 428,
+              "y": 571
+            },
+            {
+              "x": 443,
+              "y": 551
+            },
+            {
+              "x": 451,
+              "y": 521
+            },
+            {
+              "x": 440,
+              "y": 491
+            },
+            {
+              "x": 417,
+              "y": 460
+            },
+            {
+              "x": 385,
+              "y": 436
+            },
+            {
+              "x": 349,
+              "y": 413
+            },
+            {
+              "x": 303,
+              "y": 397
+            },
+            {
+              "x": 260,
+              "y": 400
+            },
+            {
+              "x": 235,
+              "y": 425
+            },
+            {
+              "x": 238,
+              "y": 471
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796296461730",
+        "type": "rectangle",
+        "cancerType": "Erythroplakia",
+        "probability": 96,
+        "severity": "Severe Dysplasia",
+        "location": "Lateral Border of Tongue",
+        "notes": "DeepNet v2.4 [Active Learning: Fine-Tuned on Doctor Annotation (97.6% Accuracy | Dice: 0.988)]: Bounding Box ROI — Erythroplakia region of interest at Lateral Border of Tongue.",
+        "color": "#f97316",
+        "visible": false,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 235,
+          "y": 397,
+          "width": 216,
+          "height": 191
+        }
+      }
+    ],
+    "createdAt": 1796812275711
+  },
+  {
+    "id": "PAT-2026-1683",
+    "name": "Ayush Gupta",
+    "age": 22,
+    "gender": "Male",
+    "ageSex": "22M",
+    "contact": "7879838793",
+    "email": "ayushgupta15325@gmail.com",
+    "tobacco": "Yes",
+    "symptoms": "Pain or difficulty chewing",
+    "symptom": "Pain or difficulty chewing",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796722605336",
+        "type": "polygon",
+        "cancerType": "OSCC",
+        "probability": 93,
+        "severity": "Fluorescence Visualization Loss — Invasive Carcinoma",
+        "location": "Dorsum of Tongue (UV)",
+        "notes": "DeepNet v2.4 UV-LED Branch: OSCC detected via Fluorescence Visualization Loss (FVL) with 93% confidence | FVL Area: 27.0%. 16-point FVL boundary contour — Fluorescence Visualization Loss — Invasive Carcinoma at Dorsum of Tongue (UV).",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "imagingModality": "uvled",
+        "geometry": {
+          "points": [
+            {
+              "x": 261,
+              "y": 451
+            },
+            {
+              "x": 268,
+              "y": 460
+            },
+            {
+              "x": 355,
+              "y": 469
+            },
+            {
+              "x": 377,
+              "y": 475
+            },
+            {
+              "x": 402,
+              "y": 474
+            },
+            {
+              "x": 421,
+              "y": 466
+            },
+            {
+              "x": 435,
+              "y": 451
+            },
+            {
+              "x": 447,
+              "y": 429
+            },
+            {
+              "x": 447,
+              "y": 408
+            },
+            {
+              "x": 440,
+              "y": 384
+            },
+            {
+              "x": 425,
+              "y": 368
+            },
+            {
+              "x": 406,
+              "y": 355
+            },
+            {
+              "x": 381,
+              "y": 343
+            },
+            {
+              "x": 351,
+              "y": 345
+            },
+            {
+              "x": 278,
+              "y": 358
+            },
+            {
+              "x": 259,
+              "y": 400
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796722605337",
+        "type": "rectangle",
+        "cancerType": "OSCC",
+        "probability": 93,
+        "severity": "Fluorescence Visualization Loss — Invasive Carcinoma",
+        "location": "Dorsum of Tongue (UV)",
+        "notes": "DeepNet v2.4 UV-LED: FVL Region of Interest — OSCC quenched zone at Dorsum of Tongue (UV) | FVL Area: 27.0%.",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "imagingModality": "uvled",
+        "geometry": {
+          "x": 242,
+          "y": 340,
+          "width": 250,
+          "height": 156
+        }
+      }
+    ],
+    "createdAt": 1796812254158,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-8472",
+    "name": "Avvy",
+    "age": 25,
+    "gender": "Male",
+    "ageSex": "25M",
+    "contact": "4884776911",
+    "email": "avvybalagan@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "Red patch (Erythroplakia)",
+    "symptom": "Red patch (Erythroplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796728215589",
+        "type": "polygon",
+        "cancerType": "Erythroplakia",
+        "probability": 96,
+        "severity": "Severe Dysplasia",
+        "location": "Hard Palate",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Erythroplakia detected with 96% confidence. 16-point anatomical boundary — Severe Dysplasia at Hard Palate.",
+        "color": "#a855f7",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 335,
+              "y": 382
+            },
+            {
+              "x": 345,
+              "y": 416
+            },
+            {
+              "x": 403,
+              "y": 439
+            },
+            {
+              "x": 451,
+              "y": 454
+            },
+            {
+              "x": 503,
+              "y": 449
+            },
+            {
+              "x": 531,
+              "y": 392
+            },
+            {
+              "x": 502,
+              "y": 375
+            },
+            {
+              "x": 511,
+              "y": 348
+            },
+            {
+              "x": 506,
+              "y": 323
+            },
+            {
+              "x": 491,
+              "y": 300
+            },
+            {
+              "x": 469,
+              "y": 285
+            },
+            {
+              "x": 444,
+              "y": 272
+            },
+            {
+              "x": 410,
+              "y": 267
+            },
+            {
+              "x": 376,
+              "y": 278
+            },
+            {
+              "x": 353,
+              "y": 306
+            },
+            {
+              "x": 351,
+              "y": 346
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796728215590",
+        "type": "rectangle",
+        "cancerType": "Erythroplakia",
+        "probability": 96,
+        "severity": "Severe Dysplasia",
+        "location": "Hard Palate",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Bounding Box ROI — Erythroplakia region of interest at Hard Palate.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 314,
+          "y": 192,
+          "width": 254,
+          "height": 256
+        }
+      }
+    ],
+    "createdAt": 1796816269403,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-9176",
+    "name": "Ram Kumar",
+    "age": 34,
+    "gender": "Male",
+    "ageSex": "34M",
+    "contact": "4755700177",
+    "email": "ramkumAR098@gmail.com",
+    "tobacco": "No",
+    "symptoms": "Red patch (Erythroplakia)",
+    "symptom": "Red patch (Erythroplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796817205844",
+        "type": "polygon",
+        "cancerType": "Erythroplakia",
+        "probability": 96,
+        "severity": "High-Grade Dysplasia",
+        "location": "Floor of Mouth",
+        "notes": "Erythroplakia detected with 96% confidence. 16-point anatomical boundary — High-Grade Dysplasia at Floor of Mouth.",
+        "color": "#a855f7",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 413,
+              "y": 504
+            },
+            {
+              "x": 372,
+              "y": 506
+            },
+            {
+              "x": 403,
+              "y": 512
+            },
+            {
+              "x": 446,
+              "y": 506
+            },
+            {
+              "x": 480,
+              "y": 482
+            },
+            {
+              "x": 496,
+              "y": 455
+            },
+            {
+              "x": 508,
+              "y": 421
+            },
+            {
+              "x": 512,
+              "y": 380
+            },
+            {
+              "x": 496,
+              "y": 348
+            },
+            {
+              "x": 468,
+              "y": 321
+            },
+            {
+              "x": 432,
+              "y": 308
+            },
+            {
+              "x": 392,
+              "y": 299
+            },
+            {
+              "x": 343,
+              "y": 303
+            },
+            {
+              "x": 300,
+              "y": 330
+            },
+            {
+              "x": 278,
+              "y": 376
+            },
+            {
+              "x": 289,
+              "y": 432
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796817205845",
+        "type": "rectangle",
+        "cancerType": "Erythroplakia",
+        "probability": 96,
+        "severity": "High-Grade Dysplasia",
+        "location": "Floor of Mouth",
+        "notes": "Erythroplakia detected with 96% confidence. 16-point anatomical boundary — High-Grade Dysplasia at Floor of Mouth.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 283,
+          "y": 300,
+          "width": 234,
+          "height": 213
+        }
+      }
+    ],
+    "createdAt": 1796817219186,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-4343",
+    "name": "Balvinder Singh",
+    "age": 45,
+    "gender": "Male",
+    "ageSex": "45M",
+    "contact": "9456510711",
+    "email": "balvindersharma@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "White patch (Leukoplakia)",
+    "symptom": "White patch (Leukoplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796818226022,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-3007",
+    "name": "priyansh",
+    "age": 39,
+    "gender": "Male",
+    "ageSex": "39M",
+    "contact": "9158955791",
+    "email": "priyanshvrma@gmail.com",
+    "tobacco": "Yes",
+    "symptoms": "Red patch (Erythroplakia)",
+    "symptom": "Red patch (Erythroplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796728016385
+  },
+  {
+    "id": "PAT-2026-3567",
+    "name": "daman",
+    "age": 35,
+    "gender": "Other",
+    "ageSex": "35O",
+    "contact": "9894500711",
+    "email": "damanbhardwaj@gmail.com",
+    "tobacco": "Yes",
+    "symptoms": "Non-healing ulcer",
+    "symptom": "Non-healing ulcer",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796727576606
+  },
+  {
+    "id": "PAT-2026-4200",
+    "name": "vansh",
+    "age": 41,
+    "gender": "Male",
+    "ageSex": "41M",
+    "contact": "9658000711",
+    "email": "vanxh676@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "White patch (Leukoplakia)",
+    "symptom": "White patch (Leukoplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796727456185
+  },
+  {
+    "id": "PAT-2026-7240",
+    "name": "pritam kumar",
+    "age": 59,
+    "gender": "Male",
+    "ageSex": "59M",
+    "contact": "4545785001",
+    "email": "pritamkumar@gmail.com",
+    "tobacco": "Yes",
+    "symptoms": "Swelling or thickening",
+    "symptom": "Swelling or thickening",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796727312216
+  },
+  {
+    "id": "PAT-2026-6171",
+    "name": "sohaib",
+    "age": 22,
+    "gender": "Male",
+    "ageSex": "22M",
+    "contact": "4787549177",
+    "email": "sohaibhussain@gmail.com",
+    "tobacco": "Yes",
+    "symptoms": "White patch (Leukoplakia)",
+    "symptom": "White patch (Leukoplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796727129212
+  },
+  {
+    "id": "PAT-2026-7216",
+    "name": "Zoya",
+    "age": 55,
+    "gender": "Female",
+    "ageSex": "55F",
+    "contact": "9545854771",
+    "email": "zoya_6454@gmail.com",
+    "tobacco": "No",
+    "symptoms": "Red patch (Erythroplakia)",
+    "symptom": "Red patch (Erythroplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796726996273",
+        "type": "polygon",
+        "cancerType": "Erythroplakia",
+        "probability": 95,
+        "severity": "High-Grade Dysplasia",
+        "location": "Floor of Mouth",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Erythroplakia detected with 95% confidence. 16-point anatomical boundary — High-Grade Dysplasia at Floor of Mouth.",
+        "color": "#a855f7",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 528,
+              "y": 638
+            },
+            {
+              "x": 487,
+              "y": 640
+            },
+            {
+              "x": 518,
+              "y": 646
+            },
+            {
+              "x": 561,
+              "y": 640
+            },
+            {
+              "x": 595,
+              "y": 616
+            },
+            {
+              "x": 611,
+              "y": 589
+            },
+            {
+              "x": 623,
+              "y": 555
+            },
+            {
+              "x": 627,
+              "y": 514
+            },
+            {
+              "x": 611,
+              "y": 482
+            },
+            {
+              "x": 583,
+              "y": 455
+            },
+            {
+              "x": 547,
+              "y": 442
+            },
+            {
+              "x": 507,
+              "y": 433
+            },
+            {
+              "x": 458,
+              "y": 437
+            },
+            {
+              "x": 415,
+              "y": 464
+            },
+            {
+              "x": 393,
+              "y": 510
+            },
+            {
+              "x": 404,
+              "y": 566
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796726996274",
+        "type": "rectangle",
+        "cancerType": "Erythroplakia",
+        "probability": 95,
+        "severity": "High-Grade Dysplasia",
+        "location": "Floor of Mouth",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Bounding Box ROI — Erythroplakia region of interest at Floor of Mouth.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 342,
+          "y": 391,
+          "width": 371,
+          "height": 278
+        }
+      }
+    ],
+    "createdAt": 1796812214043,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-8539",
+    "name": "Jaya",
+    "age": 65,
+    "gender": "Other",
+    "ageSex": "65O",
+    "contact": "9877145771",
+    "email": "jayakumari@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "Non-healing ulcer",
+    "symptom": "Non-healing ulcer",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796726833081",
+        "type": "polygon",
+        "cancerType": "OSCC",
+        "probability": 94,
+        "severity": "Invasive Carcinoma Stage II",
+        "location": "Lower Labial Mucosa",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: OSCC detected with 94% confidence. 16-point anatomical boundary — Invasive Carcinoma Stage II at Lower Labial Mucosa.",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 356,
+              "y": 550
+            },
+            {
+              "x": 418,
+              "y": 552
+            },
+            {
+              "x": 402,
+              "y": 558
+            },
+            {
+              "x": 420,
+              "y": 525
+            },
+            {
+              "x": 425,
+              "y": 496
+            },
+            {
+              "x": 429,
+              "y": 454
+            },
+            {
+              "x": 415,
+              "y": 420
+            },
+            {
+              "x": 404,
+              "y": 421
+            },
+            {
+              "x": 412,
+              "y": 425
+            },
+            {
+              "x": 402,
+              "y": 403
+            },
+            {
+              "x": 373,
+              "y": 360
+            },
+            {
+              "x": 349,
+              "y": 348
+            },
+            {
+              "x": 319,
+              "y": 363
+            },
+            {
+              "x": 282,
+              "y": 335
+            },
+            {
+              "x": 272,
+              "y": 391
+            },
+            {
+              "x": 300,
+              "y": 448
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796726833082",
+        "type": "rectangle",
+        "cancerType": "OSCC",
+        "probability": 94,
+        "severity": "Invasive Carcinoma Stage II",
+        "location": "Lower Labial Mucosa",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Bounding Box ROI — OSCC region of interest at Lower Labial Mucosa.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 266,
+          "y": 316,
+          "width": 187,
+          "height": 274
+        }
+      }
+    ],
+    "createdAt": 1796818218461,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-5921",
+    "name": "kiara",
+    "age": 28,
+    "gender": "Female",
+    "ageSex": "28F",
+    "contact": "9604540711",
+    "email": "kiarakumari89@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "Red patch (Erythroplakia)",
+    "symptom": "Red patch (Erythroplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796726739699",
+        "type": "polygon",
+        "cancerType": "Erythroplakia",
+        "probability": 95,
+        "severity": "High-Grade Dysplasia",
+        "location": "Lower Labial Mucosa",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Erythroplakia detected with 95% confidence. 16-point anatomical boundary — High-Grade Dysplasia at Lower Labial Mucosa.",
+        "color": "#a855f7",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 459,
+              "y": 505
+            },
+            {
+              "x": 458,
+              "y": 530
+            },
+            {
+              "x": 483,
+              "y": 507
+            },
+            {
+              "x": 496,
+              "y": 472
+            },
+            {
+              "x": 524,
+              "y": 440
+            },
+            {
+              "x": 532,
+              "y": 410
+            },
+            {
+              "x": 535,
+              "y": 374
+            },
+            {
+              "x": 527,
+              "y": 333
+            },
+            {
+              "x": 504,
+              "y": 307
+            },
+            {
+              "x": 469,
+              "y": 287
+            },
+            {
+              "x": 431,
+              "y": 284
+            },
+            {
+              "x": 391,
+              "y": 286
+            },
+            {
+              "x": 344,
+              "y": 303
+            },
+            {
+              "x": 310,
+              "y": 340
+            },
+            {
+              "x": 301,
+              "y": 390
+            },
+            {
+              "x": 325,
+              "y": 442
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796726739700",
+        "type": "rectangle",
+        "cancerType": "Erythroplakia",
+        "probability": 95,
+        "severity": "High-Grade Dysplasia",
+        "location": "Lower Labial Mucosa",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Bounding Box ROI — Erythroplakia region of interest at Lower Labial Mucosa.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 289,
+          "y": 262,
+          "width": 277,
+          "height": 279
+        }
+      }
+    ],
+    "createdAt": 1796726757136,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-9625",
+    "name": "Reyansh",
+    "age": 44,
+    "gender": "Male",
+    "ageSex": "44M",
+    "contact": "9152587631",
+    "email": "Reyanshgupta54@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "White patch (Leukoplakia)",
+    "symptom": "White patch (Leukoplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796726593159",
+        "type": "polygon",
+        "cancerType": "Leukoplakia",
+        "probability": 93,
+        "severity": "Moderate Dysplasia",
+        "location": "Floor of Mouth",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Leukoplakia detected with 93% confidence. 16-point anatomical boundary — Moderate Dysplasia at Floor of Mouth.",
+        "color": "#f59e0b",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 415,
+              "y": 488
+            },
+            {
+              "x": 367,
+              "y": 496
+            },
+            {
+              "x": 405,
+              "y": 497
+            },
+            {
+              "x": 454,
+              "y": 484
+            },
+            {
+              "x": 490,
+              "y": 452
+            },
+            {
+              "x": 503,
+              "y": 421
+            },
+            {
+              "x": 511,
+              "y": 381
+            },
+            {
+              "x": 506,
+              "y": 334
+            },
+            {
+              "x": 481,
+              "y": 302
+            },
+            {
+              "x": 449,
+              "y": 259
+            },
+            {
+              "x": 397,
+              "y": 268
+            },
+            {
+              "x": 349,
+              "y": 264
+            },
+            {
+              "x": 291,
+              "y": 277
+            },
+            {
+              "x": 246,
+              "y": 313
+            },
+            {
+              "x": 230,
+              "y": 367
+            },
+            {
+              "x": 254,
+              "y": 428
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796726593160",
+        "type": "rectangle",
+        "cancerType": "Leukoplakia",
+        "probability": 93,
+        "severity": "Moderate Dysplasia",
+        "location": "Floor of Mouth",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Bounding Box ROI — Leukoplakia region of interest at Floor of Mouth.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 230,
+          "y": 264,
+          "width": 281,
+          "height": 233
+        }
+      }
+    ],
+    "createdAt": 1796726598738,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-3828",
+    "name": "preet kaur",
+    "age": 55,
+    "gender": "Female",
+    "ageSex": "55F",
+    "contact": "9241000711",
+    "email": "preet_kaur521@gmail.com",
+    "tobacco": "No",
+    "symptoms": "Swelling or thickening",
+    "symptom": "Swelling or thickening",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796726451666
+  },
+  {
+    "id": "PAT-2026-1912",
+    "name": "Kalash Thakur",
+    "age": 32,
+    "gender": "Female",
+    "ageSex": "32F",
+    "contact": "9214500011",
+    "email": "kalash_Thakur87@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "Swelling or thickening",
+    "symptom": "Swelling or thickening",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796726277820",
+        "type": "polygon",
+        "cancerType": "Leukoplakia",
+        "probability": 93,
+        "severity": "Homogeneous Leukoplakia",
+        "location": "Buccal Mucosa",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Leukoplakia detected with 93% confidence. 16-point anatomical boundary — Homogeneous Leukoplakia at Buccal Mucosa.",
+        "color": "#f59e0b",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 317,
+              "y": 420
+            },
+            {
+              "x": 374,
+              "y": 434
+            },
+            {
+              "x": 421,
+              "y": 438
+            },
+            {
+              "x": 456,
+              "y": 465
+            },
+            {
+              "x": 489,
+              "y": 451
+            },
+            {
+              "x": 504,
+              "y": 433
+            },
+            {
+              "x": 517,
+              "y": 408
+            },
+            {
+              "x": 522,
+              "y": 375
+            },
+            {
+              "x": 508,
+              "y": 347
+            },
+            {
+              "x": 484,
+              "y": 321
+            },
+            {
+              "x": 487,
+              "y": 273
+            },
+            {
+              "x": 404,
+              "y": 273
+            },
+            {
+              "x": 371,
+              "y": 286
+            },
+            {
+              "x": 330,
+              "y": 300
+            },
+            {
+              "x": 308,
+              "y": 333
+            },
+            {
+              "x": 315,
+              "y": 380
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796726277821",
+        "type": "rectangle",
+        "cancerType": "Leukoplakia",
+        "probability": 93,
+        "severity": "Homogeneous Leukoplakia",
+        "location": "Buccal Mucosa",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Bounding Box ROI — Leukoplakia region of interest at Buccal Mucosa.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 297,
+          "y": 259,
+          "width": 248,
+          "height": 226
+        }
+      }
+    ],
+    "createdAt": 1796726314283,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-8195",
+    "name": "Neel Verma",
+    "age": 48,
+    "gender": "Other",
+    "ageSex": "48O",
+    "contact": "9217656861",
+    "email": "vermaneel76@gmail.com",
+    "tobacco": "Yes",
+    "symptoms": "Non-healing ulcer",
+    "symptom": "Non-healing ulcer",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796726068191",
+        "type": "polygon",
+        "cancerType": "OSCC",
+        "probability": 93,
+        "severity": "Invasive Carcinoma Stage II",
+        "location": "Dorsum of Tongue",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: OSCC detected with 93% confidence. 16-point anatomical boundary — Invasive Carcinoma Stage II at Dorsum of Tongue.",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 341,
+              "y": 689
+            },
+            {
+              "x": 392,
+              "y": 684
+            },
+            {
+              "x": 477,
+              "y": 641
+            },
+            {
+              "x": 530,
+              "y": 668
+            },
+            {
+              "x": 543,
+              "y": 614
+            },
+            {
+              "x": 578,
+              "y": 577
+            },
+            {
+              "x": 597,
+              "y": 549
+            },
+            {
+              "x": 617,
+              "y": 511
+            },
+            {
+              "x": 631,
+              "y": 486
+            },
+            {
+              "x": 647,
+              "y": 460
+            },
+            {
+              "x": 603,
+              "y": 422
+            },
+            {
+              "x": 535,
+              "y": 384
+            },
+            {
+              "x": 474,
+              "y": 431
+            },
+            {
+              "x": 434,
+              "y": 466
+            },
+            {
+              "x": 396,
+              "y": 488
+            },
+            {
+              "x": 312,
+              "y": 652
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796726068192",
+        "type": "rectangle",
+        "cancerType": "OSCC",
+        "probability": 93,
+        "severity": "Invasive Carcinoma Stage II",
+        "location": "Dorsum of Tongue",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Bounding Box ROI — OSCC region of interest at Dorsum of Tongue.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 308,
+          "y": 380,
+          "width": 364,
+          "height": 323
+        }
+      }
+    ],
+    "createdAt": 1796812221379,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-3950",
+    "name": "Rudra",
+    "age": 41,
+    "gender": "Other",
+    "ageSex": "41O",
+    "contact": "9217656468",
+    "email": "Rudrakapoor76@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "Non-healing ulcer",
+    "symptom": "Non-healing ulcer",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796725872670
+  },
+  {
+    "id": "PAT-2026-3195",
+    "name": "dinesh mahajan",
+    "age": 48,
+    "gender": "Male",
+    "ageSex": "48M",
+    "contact": "9217656711",
+    "email": "dineshmahajan@gmail.com",
+    "tobacco": "Yes",
+    "symptoms": "Non-healing ulcer",
+    "symptom": "Non-healing ulcer",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796725508603",
+        "type": "polygon",
+        "cancerType": "OSCC",
+        "probability": 98,
+        "severity": "Invasive Carcinoma Stage I",
+        "location": "Hard Palate",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: OSCC detected with 98% confidence. 16-point anatomical boundary — Invasive Carcinoma Stage I at Hard Palate.",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 332,
+              "y": 365
+            },
+            {
+              "x": 321,
+              "y": 393
+            },
+            {
+              "x": 313,
+              "y": 406
+            },
+            {
+              "x": 364,
+              "y": 438
+            },
+            {
+              "x": 396,
+              "y": 458
+            },
+            {
+              "x": 484,
+              "y": 461
+            },
+            {
+              "x": 502,
+              "y": 444
+            },
+            {
+              "x": 512,
+              "y": 407
+            },
+            {
+              "x": 566,
+              "y": 350
+            },
+            {
+              "x": 521,
+              "y": 358
+            },
+            {
+              "x": 519,
+              "y": 310
+            },
+            {
+              "x": 444,
+              "y": 237
+            },
+            {
+              "x": 392,
+              "y": 245
+            },
+            {
+              "x": 341,
+              "y": 283
+            },
+            {
+              "x": 351,
+              "y": 324
+            },
+            {
+              "x": 322,
+              "y": 329
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796725508604",
+        "type": "rectangle",
+        "cancerType": "OSCC",
+        "probability": 98,
+        "severity": "Invasive Carcinoma Stage I",
+        "location": "Hard Palate",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Bounding Box ROI — OSCC region of interest at Hard Palate.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 286,
+          "y": 221,
+          "width": 305,
+          "height": 256
+        }
+      }
+    ],
+    "createdAt": 1796725682436,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-7028",
+    "name": "samarth",
+    "age": 34,
+    "gender": "Male",
+    "ageSex": "34M",
+    "contact": "9217642040",
+    "email": "samarth09@gmail.com",
+    "tobacco": "No",
+    "symptoms": "Red patch (Erythroplakia)",
+    "symptom": "Red patch (Erythroplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796725440132
+  },
+  {
+    "id": "PAT-2026-2723",
+    "name": "Avika",
+    "age": 22,
+    "gender": "Female",
+    "ageSex": "22F",
+    "contact": "7856413266",
+    "email": "Avvvvika06@gmail.com",
+    "tobacco": "No",
+    "symptoms": "Other",
+    "symptom": "Other",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796724597821
+  },
+  {
+    "id": "PAT-2026-3954",
+    "name": "omprakash",
+    "age": 52,
+    "gender": "Male",
+    "ageSex": "52M",
+    "contact": "9217656040",
+    "email": "OmPrakash787@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "Swelling or thickening",
+    "symptom": "Swelling or thickening",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796724333389
+  },
+  {
+    "id": "PAT-2026-9514",
+    "name": "Ayush Gupta",
+    "age": "22",
+    "gender": "Male",
+    "ageSex": "22M",
+    "contact": "7856413266",
+    "email": "Ayush564@gmail.com",
+    "tobacco": "Yes (Chewing / Bidi / Cigarette)",
+    "symptoms": "Pain / difficulty swallowing",
+    "symptom": "Pain / difficulty swallowing",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796724763059
+  },
+  {
+    "id": "PAT-2026-8975",
+    "name": "Raghav",
+    "age": 32,
+    "gender": "Male",
+    "ageSex": "32M",
+    "contact": "7832045612",
+    "email": "Raghavsharma@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "Swelling or thickening",
+    "symptom": "Swelling or thickening",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796812224582,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-7144",
+    "name": "Avyaan",
+    "age": 23,
+    "gender": "Male",
+    "ageSex": "23M",
+    "contact": "9217642040",
+    "email": "avvvyan076@gmai.com",
+    "tobacco": "Yes",
+    "symptoms": "Pain or difficulty chewing",
+    "symptom": "Pain or difficulty chewing",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [],
+    "createdAt": 1796812237947,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-1672",
+    "name": "Advik",
+    "age": 25,
+    "gender": "Other",
+    "ageSex": "25O",
+    "contact": "7876458220",
+    "email": "advikGupta@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "White patch (Leukoplakia)",
+    "symptom": "White patch (Leukoplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796724014995",
+        "type": "polygon",
+        "cancerType": "Leukoplakia",
+        "probability": 90,
+        "severity": "Mild Dysplasia",
+        "location": "Lateral Border of Tongue",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Leukoplakia detected with 90% confidence. 16-point anatomical boundary — Mild Dysplasia at Lateral Border of Tongue.",
+        "color": "#f59e0b",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 364,
+              "y": 486
+            },
+            {
+              "x": 369,
+              "y": 496
+            },
+            {
+              "x": 407,
+              "y": 497
+            },
+            {
+              "x": 456,
+              "y": 482
+            },
+            {
+              "x": 463,
+              "y": 454
+            },
+            {
+              "x": 465,
+              "y": 415
+            },
+            {
+              "x": 463,
+              "y": 388
+            },
+            {
+              "x": 451,
+              "y": 358
+            },
+            {
+              "x": 437,
+              "y": 313
+            },
+            {
+              "x": 421,
+              "y": 277
+            },
+            {
+              "x": 395,
+              "y": 267
+            },
+            {
+              "x": 347,
+              "y": 264
+            },
+            {
+              "x": 290,
+              "y": 278
+            },
+            {
+              "x": 273,
+              "y": 327
+            },
+            {
+              "x": 255,
+              "y": 378
+            },
+            {
+              "x": 289,
+              "y": 436
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796724014996",
+        "type": "rectangle",
+        "cancerType": "Leukoplakia",
+        "probability": 90,
+        "severity": "Mild Dysplasia",
+        "location": "Lateral Border of Tongue",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Bounding Box ROI — Leukoplakia region of interest at Lateral Border of Tongue.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 238,
+          "y": 242,
+          "width": 281,
+          "height": 278
+        }
+      }
+    ],
+    "createdAt": 1796724087108,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-6287",
+    "name": "Vihaan sharma",
+    "age": 26,
+    "gender": "Male",
+    "ageSex": "26M",
+    "contact": "7877642046",
+    "email": "vihan_sh01@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "Red patch (Erythroplakia)",
+    "symptom": "Red patch (Erythroplakia)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796723745711",
+        "type": "polygon",
+        "cancerType": "Erythroplakia",
+        "probability": 95,
+        "severity": "High-Grade Dysplasia",
+        "location": "Lower Labial Mucosa",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Erythroplakia detected with 95% confidence. 16-point anatomical boundary — High-Grade Dysplasia at Lower Labial Mucosa.",
+        "color": "#a855f7",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 292,
+              "y": 511
+            },
+            {
+              "x": 300,
+              "y": 559
+            },
+            {
+              "x": 416,
+              "y": 563
+            },
+            {
+              "x": 482,
+              "y": 558
+            },
+            {
+              "x": 557,
+              "y": 563
+            },
+            {
+              "x": 588,
+              "y": 529
+            },
+            {
+              "x": 587,
+              "y": 467
+            },
+            {
+              "x": 600,
+              "y": 395
+            },
+            {
+              "x": 530,
+              "y": 354
+            },
+            {
+              "x": 510,
+              "y": 330
+            },
+            {
+              "x": 484,
+              "y": 326
+            },
+            {
+              "x": 436,
+              "y": 329
+            },
+            {
+              "x": 369,
+              "y": 324
+            },
+            {
+              "x": 331,
+              "y": 326
+            },
+            {
+              "x": 305,
+              "y": 354
+            },
+            {
+              "x": 312,
+              "y": 411
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796723745712",
+        "type": "rectangle",
+        "cancerType": "Erythroplakia",
+        "probability": 95,
+        "severity": "High-Grade Dysplasia",
+        "location": "Lower Labial Mucosa",
+        "notes": "DeepNet v2.4 [Trained Model: 97.6% Accuracy | Dice: 0.988]: Bounding Box ROI — Erythroplakia region of interest at Lower Labial Mucosa.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 241,
+          "y": 307,
+          "width": 375,
+          "height": 273
+        }
+      }
+    ],
+    "createdAt": 1796723786797,
+    "address": null
+  },
+  {
+    "id": "PAT-2026-2129",
+    "name": "Vihaan",
+    "age": 28,
+    "gender": "Male",
+    "ageSex": "28M",
+    "contact": "7877642040",
+    "email": "vihan_01@gmail.com",
+    "tobacco": "Former User",
+    "symptoms": "Pain or difficulty chewing",
+    "symptom": "Pain or difficulty chewing",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796723084728",
+        "type": "polygon",
+        "cancerType": "OSCC",
+        "probability": 94,
+        "severity": "Invasive Carcinoma Stage II",
+        "location": "Floor of Mouth",
+        "notes": "DeepNet v2.4 [Trained Model: 96.6% Accuracy | Dice: 0.985]: OSCC detected with 94% confidence. 16-point anatomical boundary — Invasive Carcinoma Stage II at Floor of Mouth.",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 344,
+              "y": 589
+            },
+            {
+              "x": 429,
+              "y": 586
+            },
+            {
+              "x": 602,
+              "y": 576
+            },
+            {
+              "x": 596,
+              "y": 460
+            },
+            {
+              "x": 612,
+              "y": 363
+            },
+            {
+              "x": 583,
+              "y": 268
+            },
+            {
+              "x": 538,
+              "y": 280
+            },
+            {
+              "x": 520,
+              "y": 321
+            },
+            {
+              "x": 511,
+              "y": 269
+            },
+            {
+              "x": 453,
+              "y": 274
+            },
+            {
+              "x": 411,
+              "y": 272
+            },
+            {
+              "x": 367,
+              "y": 276
+            },
+            {
+              "x": 243,
+              "y": 282
+            },
+            {
+              "x": 238,
+              "y": 397
+            },
+            {
+              "x": 307,
+              "y": 482
+            },
+            {
+              "x": 257,
+              "y": 594
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796723084729",
+        "type": "rectangle",
+        "cancerType": "OSCC",
+        "probability": 94,
+        "severity": "Invasive Carcinoma Stage II",
+        "location": "Floor of Mouth",
+        "notes": "DeepNet v2.4 [Trained Model: 96.6% Accuracy | Dice: 0.985]: Bounding Box ROI — OSCC region of interest at Floor of Mouth.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 191,
+          "y": 241,
+          "width": 486,
+          "height": 376
+        }
+      }
+    ],
+    "createdAt": 1796723252653,
+    "address": null
+  },
+  {
+    "id": "PAT-GMCH-NORM-002",
+    "name": "Vikram Joshi",
+    "age": "38",
+    "gender": "Male",
+    "ageSex": "38M",
+    "contact": "9889012347",
+    "email": "vikram.joshi@gmch.edu.in",
+    "tobacco": "None / Non-smoker",
+    "symptoms": "None - healthy oral check",
+    "symptom": "None - healthy oral check",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "examDate": "16 Nov 2026",
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "address": "Panchkula, Haryana",
+    "createdAt": 1796812283696,
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796296497922",
+        "type": "polygon",
+        "cancerType": "OSCC",
+        "probability": 96,
+        "severity": "FVL Grade III — Full Quench (High-Grade Malignancy)",
+        "location": "Soft Palate (UV)",
+        "notes": "DeepNet v2.4 UV-LED Branch: OSCC detected via Fluorescence Visualization Loss (FVL) with 96% confidence | FVL Area: 39.3%. 16-point FVL boundary contour — FVL Grade III — Full Quench (High-Grade Malignancy) at Soft Palate (UV).",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "imagingModality": "uvled",
+        "geometry": {
+          "points": [
+            {
+              "x": 283,
+              "y": 353
+            },
+            {
+              "x": 290,
+              "y": 368
+            },
+            {
+              "x": 316,
+              "y": 366
+            },
+            {
+              "x": 349,
+              "y": 332
+            },
+            {
+              "x": 366,
+              "y": 325
+            },
+            {
+              "x": 385,
+              "y": 302
+            },
+            {
+              "x": 390,
+              "y": 272
+            },
+            {
+              "x": 362,
+              "y": 242
+            },
+            {
+              "x": 349,
+              "y": 221
+            },
+            {
+              "x": 331,
+              "y": 237
+            },
+            {
+              "x": 313,
+              "y": 231
+            },
+            {
+              "x": 293,
+              "y": 241
+            },
+            {
+              "x": 271,
+              "y": 255
+            },
+            {
+              "x": 251,
+              "y": 280
+            },
+            {
+              "x": 237,
+              "y": 296
+            },
+            {
+              "x": 232,
+              "y": 327
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796296497923",
+        "type": "rectangle",
+        "cancerType": "OSCC",
+        "probability": 96,
+        "severity": "FVL Grade III — Full Quench (High-Grade Malignancy)",
+        "location": "Soft Palate (UV)",
+        "notes": "DeepNet v2.4 UV-LED: FVL Region of Interest — OSCC quenched zone at Soft Palate (UV) | FVL Area: 39.3%.",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "imagingModality": "uvled",
+        "geometry": {
+          "x": 193,
+          "y": 207,
+          "width": 209,
+          "height": 165
+        }
+      }
+    ]
+  },
+  {
+    "id": "PAT-GMCH-NORM-001",
+    "name": "Anjali Devi",
+    "age": "32",
+    "gender": "Female",
+    "ageSex": "32F",
+    "contact": "9878901236",
+    "email": "anjali.devi@gmch.edu.in",
+    "tobacco": "None / Non-smoker",
+    "symptoms": "None - healthy oral check",
+    "symptom": "None - healthy oral check",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "examDate": "16 Nov 2026",
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "address": "Chandigarh, India",
+    "createdAt": 1796812305189,
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796296386530",
+        "type": "polygon",
+        "cancerType": "Erythroplakia",
+        "probability": 95,
+        "severity": "Carcinoma In-Situ",
+        "location": "Buccal Mucosa",
+        "notes": "DeepNet v2.4 [Active Learning: Fine-Tuned on Doctor Annotation (97.6% Accuracy | Dice: 0.988)]: Erythroplakia detected with 95% confidence. 16-point anatomical boundary — Carcinoma In-Situ at Buccal Mucosa.",
+        "color": "#a855f7",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 300,
+              "y": 300
+            },
+            {
+              "x": 273,
+              "y": 297
+            },
+            {
+              "x": 295,
+              "y": 302
+            },
+            {
+              "x": 322,
+              "y": 302
+            },
+            {
+              "x": 343,
+              "y": 294
+            },
+            {
+              "x": 350,
+              "y": 283
+            },
+            {
+              "x": 355,
+              "y": 268
+            },
+            {
+              "x": 353,
+              "y": 250
+            },
+            {
+              "x": 344,
+              "y": 233
+            },
+            {
+              "x": 343,
+              "y": 209
+            },
+            {
+              "x": 293,
+              "y": 213
+            },
+            {
+              "x": 266,
+              "y": 206
+            },
+            {
+              "x": 234,
+              "y": 205
+            },
+            {
+              "x": 208,
+              "y": 214
+            },
+            {
+              "x": 198,
+              "y": 233
+            },
+            {
+              "x": 214,
+              "y": 286
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796296386531",
+        "type": "rectangle",
+        "cancerType": "Erythroplakia",
+        "probability": 95,
+        "severity": "Carcinoma In-Situ",
+        "location": "Buccal Mucosa",
+        "notes": "DeepNet v2.4 [Active Learning: Fine-Tuned on Doctor Annotation (97.6% Accuracy | Dice: 0.988)]: Bounding Box ROI — Erythroplakia region of interest at Buccal Mucosa.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 198,
+          "y": 205,
+          "width": 157,
+          "height": 97
+        }
+      }
+    ]
+  },
+  {
+    "id": "PAT-GMCH-UV-021",
+    "name": "Kuldeep Verma",
+    "age": "46",
+    "gender": "Male",
+    "ageSex": "46M",
+    "contact": "9867890125",
+    "email": "kuldeep.verma@gmch.edu.in",
+    "tobacco": "Smoking / Areca Nut",
+    "symptoms": "Lateral tongue autofluorescence alteration (FVL Grade II)",
+    "symptom": "Lateral tongue autofluorescence alteration (FVL Grade II)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "examDate": "18 Nov 2026",
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "address": "Mohali, Punjab",
+    "createdAt": 1796812309432,
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1795429904343",
+        "type": "polygon",
+        "cancerType": "OSCC",
+        "probability": 93,
+        "severity": "FVL Grade III — Full Quench (High-Grade Malignancy)",
+        "location": "Soft Palate (UV)",
+        "notes": "DeepNet v2.4 UV-LED Branch: OSCC detected via Fluorescence Visualization Loss (FVL) with 93% confidence | FVL Area: 14.9%. 16-point FVL boundary contour — FVL Grade III — Full Quench (High-Grade Malignancy) at Soft Palate (UV).",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "imagingModality": "uvled",
+        "geometry": {
+          "points": [
+            {
+              "x": 922,
+              "y": 570
+            },
+            {
+              "x": 842,
+              "y": 512
+            },
+            {
+              "x": 902,
+              "y": 575
+            },
+            {
+              "x": 982,
+              "y": 626
+            },
+            {
+              "x": 1062,
+              "y": 650
+            },
+            {
+              "x": 1118,
+              "y": 641
+            },
+            {
+              "x": 1155,
+              "y": 605
+            },
+            {
+              "x": 1181,
+              "y": 540
+            },
+            {
+              "x": 1166,
+              "y": 466
+            },
+            {
+              "x": 1125,
+              "y": 366
+            },
+            {
+              "x": 1061,
+              "y": 288
+            },
+            {
+              "x": 991,
+              "y": 216
+            },
+            {
+              "x": 895,
+              "y": 142
+            },
+            {
+              "x": 797,
+              "y": 115
+            },
+            {
+              "x": 727,
+              "y": 146
+            },
+            {
+              "x": 720,
+              "y": 255
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1795429904344",
+        "type": "rectangle",
+        "cancerType": "OSCC",
+        "probability": 93,
+        "severity": "FVL Grade III — Full Quench (High-Grade Malignancy)",
+        "location": "Soft Palate (UV)",
+        "notes": "DeepNet v2.4 UV-LED: FVL Region of Interest — OSCC quenched zone at Soft Palate (UV) | FVL Area: 14.9%.",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "imagingModality": "uvled",
+        "geometry": {
+          "x": 720,
+          "y": 115,
+          "width": 461,
+          "height": 535
+        }
+      }
+    ]
+  },
+  {
+    "id": "PAT-GMCH-UV-020",
+    "name": "Gurmeet Ram",
+    "age": "59",
+    "gender": "Male",
+    "ageSex": "59M",
+    "contact": "9787878878",
+    "email": "",
+    "tobacco": "Yes (Chewing / Bidi / Cigarette)",
+    "symptoms": "Floor of mouth induration, dark quenched fluorescence zone",
+    "symptom": "Swelling or nodular growth",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "examDate": "18 Nov 2026",
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "address": "Jalandhar, Punjab",
+    "createdAt": 1796812315866,
+    "annotations": [
+      {
+        "id": "ann-uv020-1",
+        "type": "polygon",
+        "label": "OSCC",
+        "cancerType": "OSCC",
+        "confidence": 73.8,
+        "probability": 73.8,
+        "severity": "Invasive Carcinoma Stage I",
+        "location": "Floor of Mouth",
+        "anatomicalSite": "Floor of Mouth",
+        "imagingModality": "uvled",
+        "aiGenerated": true,
+        "points": [
+          {
+            "x": 720,
+            "y": 450
+          },
+          {
+            "x": 820,
+            "y": 440
+          },
+          {
+            "x": 870,
+            "y": 500
+          },
+          {
+            "x": 850,
+            "y": 570
+          },
+          {
+            "x": 760,
+            "y": 580
+          },
+          {
+            "x": 710,
+            "y": 520
+          }
+        ],
+        "visible": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 720,
+              "y": 450
+            },
+            {
+              "x": 820,
+              "y": 440
+            },
+            {
+              "x": 870,
+              "y": 500
+            },
+            {
+              "x": 850,
+              "y": 570
+            },
+            {
+              "x": 760,
+              "y": 580
+            },
+            {
+              "x": 710,
+              "y": 520
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann-uv020-2",
+        "type": "rectangle",
+        "label": "ROI Bounding Box",
+        "cancerType": "OSCC",
+        "confidence": 73.8,
+        "probability": 73.8,
+        "severity": "Invasive Carcinoma Stage I",
+        "location": "Floor of Mouth",
+        "anatomicalSite": "Floor of Mouth",
+        "imagingModality": "uvled",
+        "aiGenerated": true,
+        "visible": true,
+        "x": 700,
+        "y": 430,
+        "width": 180,
+        "height": 160,
+        "geometry": {
+          "x": 700,
+          "y": 430,
+          "width": 180,
+          "height": 160
+        }
+      }
+    ]
+  },
+  {
+    "id": "PAT-GMCH-UV-019",
+    "name": "Harpreet Kaur",
+    "age": "51",
+    "gender": "Female",
+    "ageSex": "51F",
+    "contact": "9845678903",
+    "email": "harpreet.kaur@gmch.edu.in",
+    "tobacco": "Smoking / Areca Nut",
+    "symptoms": "Palate/alveolar mass under UV autofluorescence loss (FVL)",
+    "symptom": "Palate/alveolar mass under UV autofluorescence loss (FVL)",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "examDate": "18 Nov 2026",
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "address": "Ludhiana, Punjab",
+    "createdAt": 1796818216880,
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796812322612",
+        "type": "polygon",
+        "cancerType": "OSCC",
+        "probability": 94,
+        "severity": "Fluorescence Visualization Loss — Invasive Carcinoma",
+        "location": "Dorsum of Tongue (UV)",
+        "notes": "OSCC detected with 94% confidence. 16-point FVL boundary contour — Fluorescence Visualization Loss — Invasive Carcinoma at Dorsum of Tongue.",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "imagingModality": "uvled",
+        "geometry": {
+          "points": [
+            {
+              "x": 882,
+              "y": 673
+            },
+            {
+              "x": 784,
+              "y": 659
+            },
+            {
+              "x": 866,
+              "y": 687
+            },
+            {
+              "x": 962,
+              "y": 694
+            },
+            {
+              "x": 1043,
+              "y": 679
+            },
+            {
+              "x": 1088,
+              "y": 644
+            },
+            {
+              "x": 1104,
+              "y": 595
+            },
+            {
+              "x": 1096,
+              "y": 525
+            },
+            {
+              "x": 1048,
+              "y": 467
+            },
+            {
+              "x": 966,
+              "y": 398
+            },
+            {
+              "x": 873,
+              "y": 359
+            },
+            {
+              "x": 776,
+              "y": 328
+            },
+            {
+              "x": 657,
+              "y": 308
+            },
+            {
+              "x": 558,
+              "y": 330
+            },
+            {
+              "x": 511,
+              "y": 390
+            },
+            {
+              "x": 555,
+              "y": 490
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796812322613",
+        "type": "rectangle",
+        "cancerType": "OSCC",
+        "probability": 94,
+        "severity": "Fluorescence Visualization Loss — Invasive Carcinoma",
+        "location": "Dorsum of Tongue (UV)",
+        "notes": "OSCC detected with 94% confidence. 16-point FVL boundary contour — Fluorescence Visualization Loss — Invasive Carcinoma at Dorsum of Tongue.",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "imagingModality": "uvled",
+        "geometry": {
+          "x": 511,
+          "y": 308,
+          "width": 593,
+          "height": 386
+        }
+      }
+    ]
+  },
+  {
+    "id": "PAT-GMCH-RGB-003",
+    "name": "Sunita Sharma",
+    "age": 48,
+    "gender": "Female",
+    "ageSex": "48F",
+    "contact": "9834567892",
+    "email": "sunita.sharma@gmch.edu.in",
+    "tobacco": "Heavy Bidi / Gutkha (>15 yrs)",
+    "symptoms": "Fiery red velvety patch with mucosal tenderness",
+    "symptom": "Fiery red velvety patch with mucosal tenderness",
+    "cancerType": "Erythroplakia",
+    "imagingModality": "wle",
+    "aiConfidence": 97.8,
+    "examDate": "19 Nov 2026",
+    "imageSrc": "/samples/gmch/PAT-GMCH-RGB-003.jpg",
+    "verificationStatus": "Draft",
+    "address": "Ambala, Haryana",
+    "createdAt": 1721000000000,
+    "annotations": [
+      {
+        "id": "ann-rgb003-1",
+        "type": "polygon",
+        "label": "Erythroplakia",
+        "cancerType": "Erythroplakia",
+        "confidence": 97.8,
+        "probability": 97.8,
+        "severity": "High-Grade Dysplasia",
+        "location": "Soft Palate",
+        "anatomicalSite": "Soft Palate",
+        "imagingModality": "wle",
+        "aiGenerated": true,
+        "points": [
+          {
+            "x": 280,
+            "y": 530
+          },
+          {
+            "x": 350,
+            "y": 520
+          },
+          {
+            "x": 400,
+            "y": 570
+          },
+          {
+            "x": 390,
+            "y": 640
+          },
+          {
+            "x": 320,
+            "y": 660
+          },
+          {
+            "x": 270,
+            "y": 600
+          }
+        ]
+      },
+      {
+        "id": "ann-rgb003-2",
+        "type": "rectangle",
+        "label": "ROI Bounding Box",
+        "cancerType": "Erythroplakia",
+        "confidence": 97.8,
+        "probability": 97.8,
+        "severity": "High-Grade Dysplasia",
+        "location": "Soft Palate",
+        "anatomicalSite": "Soft Palate",
+        "imagingModality": "wle",
+        "aiGenerated": true,
+        "visible": true,
+        "x": 260,
+        "y": 510,
+        "width": 150,
+        "height": 160
+      }
+    ],
+    "riskCategory": "High Risk",
+    "date": "19 Nov 2026"
+  },
+  {
+    "id": "PAT-GMCH-RGB-002",
+    "name": "Baldev Singh",
+    "age": "62",
+    "gender": "Male",
+    "ageSex": "62M",
+    "contact": "9823456781",
+    "email": "baldev.singh@gmch.edu.in",
+    "tobacco": "Heavy Bidi / Gutkha (>15 yrs)",
+    "symptoms": "Non-healing ulcer with bleeding on buccal mucosa",
+    "symptom": "Non-healing ulcer with bleeding on buccal mucosa",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "examDate": "19 Nov 2026",
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "address": "Patiala, Punjab",
+    "createdAt": 1796812235644,
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796635224074",
+        "type": "polygon",
+        "cancerType": "OSCC",
+        "probability": 95,
+        "severity": "Invasive Carcinoma Stage II",
+        "location": "Dorsum of Tongue",
+        "notes": "DeepNet v2.4 [Active Learning: Fine-Tuned on Doctor Annotation (97.6% Accuracy | Dice: 0.988)]: OSCC detected with 95% confidence. 16-point anatomical boundary — Invasive Carcinoma Stage II at Dorsum of Tongue.",
+        "color": "#ef4444",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 358,
+              "y": 347
+            },
+            {
+              "x": 366,
+              "y": 369
+            },
+            {
+              "x": 390,
+              "y": 371
+            },
+            {
+              "x": 425,
+              "y": 360
+            },
+            {
+              "x": 454,
+              "y": 330
+            },
+            {
+              "x": 467,
+              "y": 301
+            },
+            {
+              "x": 479,
+              "y": 264
+            },
+            {
+              "x": 483,
+              "y": 220
+            },
+            {
+              "x": 471,
+              "y": 190
+            },
+            {
+              "x": 450,
+              "y": 165
+            },
+            {
+              "x": 425,
+              "y": 179
+            },
+            {
+              "x": 390,
+              "y": 153
+            },
+            {
+              "x": 350,
+              "y": 164
+            },
+            {
+              "x": 306,
+              "y": 166
+            },
+            {
+              "x": 311,
+              "y": 245
+            },
+            {
+              "x": 336,
+              "y": 298
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796635224075",
+        "type": "rectangle",
+        "cancerType": "OSCC",
+        "probability": 95,
+        "severity": "Invasive Carcinoma Stage II",
+        "location": "Dorsum of Tongue",
+        "notes": "DeepNet v2.4 [Active Learning: Fine-Tuned on Doctor Annotation (97.6% Accuracy | Dice: 0.988)]: Bounding Box ROI — OSCC region of interest at Dorsum of Tongue.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 301,
+          "y": 150,
+          "width": 188,
+          "height": 218
+        }
+      }
+    ]
+  },
+  {
+    "id": "PAT-GMCH-RGB-001",
+    "name": "Ramesh Kumar",
+    "age": 54,
+    "gender": "Male",
+    "ageSex": "54M",
+    "contact": "9812345670",
+    "email": "ramesh.kumar@gmch.edu.in",
+    "tobacco": "Heavy Bidi / Gutkha (>15 yrs)",
+    "symptoms": "Severe burning sensation, indurated ulcer on lower gingiva",
+    "symptom": "Severe burning sensation, indurated ulcer on lower gingiva",
+    "cancerType": "OSCC",
+    "imagingModality": "wle",
+    "aiConfidence": 99.8,
+    "examDate": "19 Nov 2026",
+    "imageSrc": "/samples/gmch/PAT-GMCH-RGB-001.jpg",
+    "verificationStatus": "Draft",
+    "address": "Chandigarh, India",
+    "createdAt": 1723000000000,
+    "annotations": [
+      {
+        "id": "ann-rgb001-1",
+        "type": "polygon",
+        "label": "OSCC",
+        "cancerType": "OSCC",
+        "confidence": 99.8,
+        "probability": 99.8,
+        "severity": "Invasive Carcinoma Stage II",
+        "location": "Lower Gingiva",
+        "anatomicalSite": "Lower Gingiva",
+        "imagingModality": "wle",
+        "aiGenerated": true,
+        "points": [
+          {
+            "x": 270,
+            "y": 540
+          },
+          {
+            "x": 340,
+            "y": 530
+          },
+          {
+            "x": 390,
+            "y": 580
+          },
+          {
+            "x": 380,
+            "y": 650
+          },
+          {
+            "x": 310,
+            "y": 670
+          },
+          {
+            "x": 260,
+            "y": 610
+          }
+        ]
+      },
+      {
+        "id": "ann-rgb001-2",
+        "type": "rectangle",
+        "label": "ROI Bounding Box",
+        "cancerType": "OSCC",
+        "confidence": 99.8,
+        "probability": 99.8,
+        "severity": "Invasive Carcinoma Stage II",
+        "location": "Lower Gingiva",
+        "anatomicalSite": "Lower Gingiva",
+        "imagingModality": "wle",
+        "aiGenerated": true,
+        "visible": true,
+        "x": 250,
+        "y": 520,
+        "width": 150,
+        "height": 160
+      }
+    ],
+    "riskCategory": "High Risk",
+    "date": "19 Nov 2026"
+  },
+  {
+    "id": "P001",
+    "name": "John Doe",
+    "age": 45,
+    "gender": "Male",
+    "ageSex": "45M",
+    "contact": "9876543210",
+    "email": null,
+    "tobacco": null,
+    "symptoms": "Oral ulcer, pain on chewing",
+    "symptom": "Oral ulcer, pain on chewing",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "examDate": "2025-01-15",
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "address": "Delhi, India",
+    "createdAt": 1796812244073,
+    "annotations": [
+      {
+        "id": "ann_ai_seg_1796296481188",
+        "type": "polygon",
+        "cancerType": "Erythroplakia",
+        "probability": 91,
+        "severity": "Severe Dysplasia",
+        "location": "Lateral Border of Tongue",
+        "notes": "DeepNet v2.4 [Active Learning: Fine-Tuned on Doctor Annotation (97.6% Accuracy | Dice: 0.988)]: Erythroplakia detected with 91% confidence. 16-point anatomical boundary — Severe Dysplasia at Lateral Border of Tongue.",
+        "color": "#a855f7",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "points": [
+            {
+              "x": 284,
+              "y": 324
+            },
+            {
+              "x": 266,
+              "y": 327
+            },
+            {
+              "x": 280,
+              "y": 329
+            },
+            {
+              "x": 299,
+              "y": 323
+            },
+            {
+              "x": 315,
+              "y": 308
+            },
+            {
+              "x": 323,
+              "y": 292
+            },
+            {
+              "x": 330,
+              "y": 273
+            },
+            {
+              "x": 333,
+              "y": 249
+            },
+            {
+              "x": 327,
+              "y": 233
+            },
+            {
+              "x": 316,
+              "y": 219
+            },
+            {
+              "x": 300,
+              "y": 214
+            },
+            {
+              "x": 284,
+              "y": 211
+            },
+            {
+              "x": 262,
+              "y": 216
+            },
+            {
+              "x": 242,
+              "y": 234
+            },
+            {
+              "x": 231,
+              "y": 260
+            },
+            {
+              "x": 233,
+              "y": 291
+            }
+          ]
+        }
+      },
+      {
+        "id": "ann_ai_bbox_1796296481189",
+        "type": "rectangle",
+        "cancerType": "Erythroplakia",
+        "probability": 91,
+        "severity": "Severe Dysplasia",
+        "location": "Lateral Border of Tongue",
+        "notes": "DeepNet v2.4 [Active Learning: Fine-Tuned on Doctor Annotation (97.6% Accuracy | Dice: 0.988)]: Bounding Box ROI — Erythroplakia region of interest at Lateral Border of Tongue.",
+        "color": "#f97316",
+        "visible": true,
+        "aiGenerated": true,
+        "geometry": {
+          "x": 231,
+          "y": 211,
+          "width": 102,
+          "height": 118
+        }
+      }
+    ]
+  },
+  {
+    "id": "PAT-2026-8679",
+    "name": "Ramesh tendulkar",
+    "age": 59,
+    "gender": "Male",
+    "ageSex": "59M",
+    "contact": "9876543210",
+    "email": "ramesh.tendulkar@example.com",
+    "tobacco": "Gutkha / Khaini (>10 yrs)",
+    "riskCategory": "Moderate Risk",
+    "symptoms": "White mucosal patch on right buccal mucosa, mild discomfort",
+    "symptom": "White mucosal patch on right buccal mucosa, mild discomfort",
+    "cancerType": "Leukoplakia",
+    "imagingModality": "wle",
+    "aiConfidence": 89.5,
+    "date": "31 Aug 2026",
+    "examDate": "31 Aug 2026",
+    "imageSrc": "/samples/gmch/PAT-GMCH-RGB-001.jpg",
+    "verificationStatus": "Draft",
+    "address": "Mumbai, Maharashtra",
+    "createdAt": 1725100000000,
+    "annotations": [
+      {
+        "id": "ann-8679-1",
+        "type": "polygon",
+        "label": "Leukoplakia",
+        "cancerType": "Leukoplakia",
+        "confidence": 89.5,
+        "probability": 89.5,
+        "severity": "Homogeneous Leukoplakia",
+        "location": "Buccal Mucosa",
+        "anatomicalSite": "Buccal Mucosa",
+        "imagingModality": "wle",
+        "aiGenerated": true,
+        "points": [
+          {
+            "x": 360,
+            "y": 500
+          },
+          {
+            "x": 420,
+            "y": 490
+          },
+          {
+            "x": 450,
+            "y": 530
+          },
+          {
+            "x": 440,
+            "y": 580
+          },
+          {
+            "x": 380,
+            "y": 590
+          },
+          {
+            "x": 345,
+            "y": 540
+          }
+        ]
+      },
+      {
+        "id": "ann-8679-2",
+        "type": "rectangle",
+        "label": "ROI Bounding Box",
+        "cancerType": "Leukoplakia",
+        "confidence": 89.5,
+        "probability": 89.5,
+        "severity": "Homogeneous Leukoplakia",
+        "location": "Buccal Mucosa",
+        "anatomicalSite": "Buccal Mucosa",
+        "imagingModality": "wle",
+        "aiGenerated": true,
+        "visible": true,
+        "x": 340,
+        "y": 480,
+        "width": 115,
+        "height": 115
+      }
+    ]
+  },
+  {
+    "id": "PAT-TEST-001",
+    "name": "Harish Sharma",
+    "age": 52,
+    "gender": "Male",
+    "ageSex": "52M",
+    "contact": "9876543210",
+    "tobacco": "Heavy Bidi / Gutkha (>15 yrs)",
+    "symptoms": "Ulcerative lesion on lower gingiva",
+    "symptom": "Ulcerative lesion on lower gingiva",
+    "cancerType": "",
+    "imagingModality": "wle",
+    "aiConfidence": null,
+    "imageSrc": "",
+    "verificationStatus": "Draft",
+    "annotations": [
+      {
+        "label": "OSCC",
+        "confidence": 99.2,
+        "id": "ann-1",
+        "type": "polygon",
+        "points": [
+          {
+            "y": 150,
+            "x": 100
+          },
+          {
+            "y": 250,
+            "x": 200
+          }
+        ]
+      }
+    ],
+    "createdAt": 1795410468137
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "prescriptionId": "RX01",
+    "patientId": "P001",
+    "doctor": "Dr. A Kumar",
+    "date": "2025-02-08",
+    "medications": "Drug A 2mg daily",
+    "notes": "Take after meals"
+  },
+  {
+    "prescriptionId": "RX02",
+    "patientId": "P002",
+    "doctor": "Dr. B Singh",
+    "date": "2025-02-09",
+    "medications": "Vitamin supplements",
+    "notes": "Take before sleep"
+  }
+]

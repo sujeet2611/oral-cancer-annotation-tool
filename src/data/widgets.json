@@ -1,0 +1,16 @@
+[
+  {
+    "widgetId": "W001",
+    "name": "Oral Screening Kit",
+    "category": "Diagnostic",
+    "stock": 50,
+    "price": 1200
+  },
+  {
+    "widgetId": "W002",
+    "name": "Protective Mask",
+    "category": "Safety",
+    "stock": 200,
+    "price": 50
+  }
+]

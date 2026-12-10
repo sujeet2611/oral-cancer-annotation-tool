@@ -1,0 +1,422 @@
+/* ==========================================================================
+   UX4G HEADER & NAVIGATION BAR STYLES
+   Adhering to GIGW 3.0 Guidelines for Indian Government Websites
+   ========================================================================== */
+
+.ux4g-header-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+  background-color: var(--ux4g-white);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  font-family: var(--ux4g-font-sans);
+}
+
+/* ─── 1. TOP ACCESSIBILITY BAR ─── */
+.ux4g-top-access-bar {
+  background-color: var(--ux4g-neutral-900);
+  color: var(--ux4g-neutral-200);
+  font-size: 0.75rem;
+  padding: 4px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ux4g-access-container {
+  max-width: var(--ux4g-container-max);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.ux4g-gov-identity {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.gov-emblem-text {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.gov-emblem-text strong {
+  font-weight: 700;
+  color: #ffb700;
+}
+
+.gov-ministry-text {
+  color: var(--ux4g-neutral-400);
+  border-left: 1px solid var(--ux4g-neutral-600);
+  padding-left: 0.75rem;
+}
+
+.ux4g-access-tools {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.access-tool-btn {
+  background: transparent;
+  border: 1px solid var(--ux4g-neutral-700);
+  color: var(--ux4g-neutral-200);
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  transition: all var(--ux4g-transition-fast);
+}
+
+.access-tool-btn:hover, .access-tool-btn.active {
+  background-color: var(--ux4g-primary);
+  color: #ffffff;
+  border-color: var(--ux4g-primary);
+}
+
+/* Font Size Buttons Group */
+.font-size-controls {
+  display: flex;
+  align-items: center;
+  background-color: var(--ux4g-neutral-800);
+  border-radius: 4px;
+  border: 1px solid var(--ux4g-neutral-700);
+  overflow: hidden;
+}
+
+.font-btn {
+  background: transparent;
+  border: none;
+  color: var(--ux4g-neutral-200);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  cursor: pointer;
+  transition: background-color var(--ux4g-transition-fast);
+}
+
+.font-btn:not(:last-child) {
+  border-right: 1px solid var(--ux4g-neutral-700);
+}
+
+.font-btn:hover, .font-btn.active {
+  background-color: var(--ux4g-primary);
+  color: #ffffff;
+}
+
+/* Language Selector Dropdown */
+.ux4g-lang-selector {
+  position: relative;
+}
+
+.lang-select-btn {
+  background: var(--ux4g-neutral-800);
+  border: 1px solid var(--ux4g-neutral-700);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.lang-select-btn:hover {
+  background-color: var(--ux4g-neutral-700);
+}
+
+.dropdown-arrow {
+  font-size: 0.65rem;
+}
+
+.ux4g-lang-menu {
+  position: absolute;
+  top: 120%;
+  right: 0;
+  background-color: var(--ux4g-white);
+  border: 1px solid var(--ux4g-neutral-300);
+  border-radius: 6px;
+  box-shadow: var(--ux4g-shadow-lg);
+  min-width: 140px;
+  z-index: 10000;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.lang-option {
+  background: transparent;
+  border: none;
+  text-align: left;
+  padding: 8px 14px;
+  font-size: 0.8125rem;
+  color: var(--ux4g-neutral-800);
+  cursor: pointer;
+  font-weight: 500;
+  width: 100%;
+}
+
+.lang-option:hover {
+  background-color: var(--ux4g-primary-light);
+  color: var(--ux4g-primary);
+}
+
+.lang-option.selected {
+  background-color: var(--ux4g-primary);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* ─── 2. INSTITUTIONAL BRANDING HEADER ─── */
+.ux4g-brand-bar {
+  background-color: #ffffff;
+  padding: 0.625rem 0;
+}
+
+.ux4g-brand-container {
+  max-width: var(--ux4g-container-max);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.brand-left {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex: 1;
+}
+
+.logo-icmr {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-divider {
+  width: 1px;
+  height: 44px;
+  background-color: var(--ux4g-neutral-300);
+}
+
+.small-divider {
+  height: 32px;
+}
+
+.brand-text-block {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.portal-title {
+  font-size: 1.125rem;
+  font-weight: 800;
+  color: var(--ux4g-primary);
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.portal-subtitle {
+  font-size: 0.78125rem;
+  color: var(--ux4g-neutral-600);
+  font-weight: 500;
+  margin: 0;
+}
+
+.brand-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.partner-logo-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-partner {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+.partner-tag {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--ux4g-neutral-700);
+}
+
+/* ─── 4. MAIN UX4G NAVBAR ─── */
+.ux4g-navbar-main {
+  background-color: var(--ux4g-primary);
+  border-bottom: 2px solid var(--ux4g-primary-dark);
+}
+
+.ux4g-nav-container {
+  max-width: var(--ux4g-container-max);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+}
+
+.ux4g-nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 100%;
+}
+
+.ux4g-nav-link {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 0 1rem;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  transition: all var(--ux4g-transition-fast);
+  text-transform: capitalize;
+}
+
+.ux4g-nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.ux4g-nav-link.active {
+  background-color: var(--ux4g-primary-dark);
+  color: #ffb700;
+}
+
+.ux4g-nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #ffb700;
+}
+
+.ux4g-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.nav-login-btn {
+  background-color: var(--ux4g-saffron);
+  color: #ffffff;
+  border-color: var(--ux4g-saffron);
+}
+
+.nav-login-btn:hover {
+  background-color: var(--ux4g-saffron-hover);
+  color: #ffffff;
+}
+
+.nav-register-btn {
+  background-color: var(--ux4g-green);
+  color: #ffffff;
+  border-color: var(--ux4g-green);
+}
+
+.nav-register-btn:hover {
+  background-color: var(--ux4g-green-hover);
+  color: #ffffff;
+}
+
+.ux4g-mobile-toggle {
+  display: none;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  padding: 6px 10px;
+  font-size: 1.125rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* ─── RESPONSIVE BREAKPOINTS ─── */
+@media (max-width: 1024px) {
+  .portal-title {
+    font-size: 0.975rem;
+  }
+  .portal-subtitle {
+    font-size: 0.72rem;
+  }
+  .partner-tag {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .gov-ministry-text {
+    display: none;
+  }
+  .ux4g-access-container {
+    justify-content: center;
+  }
+  .ux4g-gov-identity {
+    width: 100%;
+    justify-content: center;
+  }
+  .ux4g-brand-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 0.75rem;
+  }
+  .brand-left {
+    flex-direction: column;
+    text-align: center;
+  }
+  .brand-divider {
+    display: none;
+  }
+  .ux4g-mobile-toggle {
+    display: block;
+  }
+  .ux4g-nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: var(--ux4g-primary-dark);
+    flex-direction: column;
+    height: auto;
+    padding: 0.5rem 0;
+    box-shadow: var(--ux4g-shadow-xl);
+  }
+  .ux4g-nav-menu.is-open {
+    display: flex;
+  }
+  .ux4g-nav-link {
+    width: 100%;
+    padding: 0.875rem 1.5rem;
+    height: auto;
+  }
+}

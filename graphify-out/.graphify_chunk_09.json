@@ -1,0 +1,290 @@
+{
+  "nodes": [
+    {
+      "id": "src_assets_images_fitindia_logo_asset",
+      "label": "Fit India Logo Image Asset (fitindia.png)",
+      "file_type": "image",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_fitindia_fit_india_movement",
+      "label": "Fit India Movement",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_fitindia_state_emblem_of_india",
+      "label": "State Emblem of India (Lion Capital of Ashoka)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_fitindia_satyameva_jayate_motto",
+      "label": "Satyameva Jayate (National Motto Inscription)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_fitindia_government_of_india",
+      "label": "Government of India",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_fitindia_ministry_of_youth_affairs_and_sports",
+      "label": "Ministry of Youth Affairs and Sports",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_fitindia_tricolour_palette",
+      "label": "Indian Tricolour Brand Palette (Saffron, Navy, Green)",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_fitindia_physical_fitness_public_health",
+      "label": "Physical Fitness and Public Health Promotion",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_fitindia_government_endorsement_branding",
+      "label": "Government Endorsement Branding in Product Identity",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_fitindia_icmr_health_initiative",
+      "label": "ICMR Health Initiative Context",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "src_assets_images_fitindia_partner_logo_strip",
+      "label": "Partner / Affiliation Logo Strip UI Element",
+      "file_type": "concept",
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_assets_images_fitindia_logo_asset",
+      "target": "src_assets_images_fitindia_fit_india_movement",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_logo_asset",
+      "target": "src_assets_images_fitindia_state_emblem_of_india",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_state_emblem_of_india",
+      "target": "src_assets_images_fitindia_satyameva_jayate_motto",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_logo_asset",
+      "target": "src_assets_images_fitindia_tricolour_palette",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_state_emblem_of_india",
+      "target": "src_assets_images_fitindia_government_of_india",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_fit_india_movement",
+      "target": "src_assets_images_fitindia_government_of_india",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_fit_india_movement",
+      "target": "src_assets_images_fitindia_ministry_of_youth_affairs_and_sports",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_fit_india_movement",
+      "target": "src_assets_images_fitindia_physical_fitness_public_health",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_logo_asset",
+      "target": "src_assets_images_fitindia_government_endorsement_branding",
+      "relation": "implements",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_government_endorsement_branding",
+      "target": "src_assets_images_fitindia_logo_asset",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_logo_asset",
+      "target": "src_assets_images_fitindia_partner_logo_strip",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_fit_india_movement",
+      "target": "src_assets_images_fitindia_icmr_health_initiative",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_physical_fitness_public_health",
+      "target": "src_assets_images_fitindia_icmr_health_initiative",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_tricolour_palette",
+      "target": "src_assets_images_fitindia_government_endorsement_branding",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.65,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_ministry_of_youth_affairs_and_sports",
+      "target": "src_assets_images_fitindia_icmr_health_initiative",
+      "relation": "shares_data_with",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.15,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "src_assets_images_fitindia_logo_asset",
+      "target": "src_assets_images_fitindia_icmr_health_initiative",
+      "relation": "cites",
+      "confidence": "AMBIGUOUS",
+      "confidence_score": 0.25,
+      "source_file": "D:\\icmr_project\\src\\assets\\images\\fitindia.png",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

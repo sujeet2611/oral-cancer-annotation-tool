@@ -1,0 +1,63 @@
+/* ==========================================================================
+   UX4G ANNOUNCEMENT RIBBON STYLES
+   ========================================================================== */
+
+.ux4g-announcement-ribbon {
+  background: linear-gradient(90deg, #0b4f8a 0%, #052646 100%);
+  color: #ffffff;
+  padding: 12px 0;
+  border-top: 2px solid var(--ux4g-saffron);
+  border-bottom: 2px solid var(--ux4g-green);
+}
+
+.ribbon-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.ribbon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: var(--ux4g-saffron);
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: var(--ux4g-radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.ribbon-text {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: #ffffff;
+  margin: 0;
+  flex: 1;
+  text-align: center;
+}
+
+.ribbon-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #a3e6be;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .ribbon-inner {
+    justify-content: center;
+    text-align: center;
+  }
+  .ribbon-text {
+    width: 100%;
+  }
+}

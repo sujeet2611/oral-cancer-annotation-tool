@@ -1,0 +1,32 @@
+[
+  {
+    "id": 5,
+    "name": "Sonia Dosanjh",
+    "email": "soniad@cdac.in",
+    "role": "doctor",
+    "phone": "9787568758",
+    "bio": "",
+    "avatar": "",
+    "password_hash": "$2a$10$LxU5wDlDUKsDEFIN3U5jHOhQHYHaBUULboPPRpW5HsdS39xdla0FC"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Rakesh Gupta",
+    "email": "rakeshgupta@gmail.com",
+    "role": "doctor",
+    "phone": "9788976785",
+    "bio": "",
+    "avatar": "",
+    "password_hash": "$2a$10$RPXtfOAZPzDzjMBxnzQpg.V3goqLZCfr0V.Bb6MeKRoe6zWmy1G72"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Anand Kumar",
+    "email": "gmch_anandk@gmail.com",
+    "role": "doctor",
+    "phone": "9810720642",
+    "bio": "",
+    "avatar": "",
+    "password_hash": "$2a$10$VZhwtitEF03LQ7fe17oh..gmJC7qkpvQcSIA9G3ciRMeMElCZ3uMC"
+  }
+]

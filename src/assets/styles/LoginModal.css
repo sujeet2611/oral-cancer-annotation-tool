@@ -1,0 +1,171 @@
+/* ==========================================================================
+   UX4G MODAL DIALOG STYLES
+   ========================================================================== */
+
+.ux4g-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+  padding: 1rem;
+  animation: modalFadeIn 0.2s ease-out;
+}
+
+@keyframes modalFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.ux4g-modal-card {
+  background: var(--ux4g-white);
+  border-radius: var(--ux4g-radius-xl);
+  border: 1px solid var(--ux4g-neutral-200);
+  box-shadow: var(--ux4g-shadow-xl);
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  animation: modalSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes modalSlideUp {
+  from { transform: translateY(20px) scale(0.97); opacity: 0; }
+  to { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+.ux4g-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--ux4g-neutral-50);
+  border-bottom: 1px solid var(--ux4g-neutral-200);
+  flex-shrink: 0;
+}
+
+.ux4g-modal-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.ux4g-modal-icon {
+  font-size: 1.25rem;
+  color: var(--ux4g-primary);
+}
+
+.ux4g-modal-header h2 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--ux4g-neutral-900);
+  margin: 0;
+}
+
+.ux4g-modal-close-btn {
+  background: transparent;
+  border: none;
+  color: var(--ux4g-neutral-500);
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--ux4g-transition-fast);
+}
+
+.ux4g-modal-close-btn:hover {
+  background-color: var(--ux4g-neutral-200);
+  color: var(--ux4g-neutral-900);
+}
+
+.ux4g-modal-body {
+  padding: 1.5rem;
+  overflow-y: auto;
+  max-height: calc(90vh - 75px);
+  scrollbar-width: thin;
+  scrollbar-color: var(--ux4g-neutral-400, #94a3b8) transparent;
+}
+
+.ux4g-modal-body::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ux4g-modal-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.ux4g-modal-body::-webkit-scrollbar-thumb {
+  background-color: var(--ux4g-neutral-400, #94a3b8);
+  border-radius: 6px;
+}
+
+.ux4g-modal-body::-webkit-scrollbar-thumb:hover {
+  background-color: var(--ux4g-neutral-600, #475569);
+}
+
+.ux4g-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 12px;
+  color: var(--ux4g-neutral-400);
+  font-size: 0.9375rem;
+  pointer-events: none;
+}
+
+.ux4g-input.with-icon,
+.ux4g-select.with-icon {
+  padding-left: 36px;
+}
+
+.ux4g-modal-footer {
+  margin-top: 1.25rem;
+  text-align: center;
+  padding-top: 1rem;
+  border-top: 1px solid var(--ux4g-neutral-200);
+}
+
+.ux4g-modal-toggle-link {
+  background: transparent;
+  border: none;
+  color: var(--ux4g-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.ux4g-modal-toggle-link:hover {
+  color: var(--ux4g-primary-hover);
+}
+
+.ux4g-input.is-invalid,
+.ux4g-select.is-invalid {
+  border-color: #ef4444 !important;
+  background-color: #fef2f2 !important;
+}
+
+.ux4g-input.is-invalid:focus,
+.ux4g-select.is-invalid:focus {
+  border-color: #ef4444 !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2) !important;
+}
+
+.char-counter {
+  font-size: 0.75rem;
+  color: var(--ux4g-neutral-500);
+  text-align: right;
+  margin-top: 2px;
+}

@@ -1,0 +1,59 @@
+C0 (54): AnnotationCanvas.jsx | CanvasToolbar.jsx | CanvasToolbar() | DeepNetTrainingModal.jsx | DeepNetTrainingModal() | PatientBar.jsx | PatientBar() | Layout.jsx | Layout() | Sidebar.jsx | Sidebar() | Billing.jsx
+C1 (52): App.js | App() | App.test.js | AuthContext.jsx | AuthContext | AuthProvider() | useAuth() | index.js | root | DashboardLayout.jsx | ALL_ITEMS | DashboardLayout()
+C2 (39): Accelerate Device Mapping | CPU-First Install Policy | FastAPI Backend Framework | MedGemma Optional GPU Gate | MedSAM / SAM Dependency Group | NumPy Array Backend | OpenCV Headless Build | Pillow Image I/O | Pydantic v2 Schema Layer | python-multipart Upload Handling | Meta segment-anything (SAM) | SentencePiece Tokenizer
+C3 (28): GMCH Logo Image Asset | Chandigarh (City / Union Territory) | Government Medical College Chandigarh (GMCH) | Government / Public Healthcare Institution | ICMR Project Institutional Sponsor / Study Site | Circular Institutional Seal / Emblem | Laurel Wreath Heraldic Element | Medical College and Teaching Hospital | Motto: In Service of Humanity | Chandigarh Open Hand Monument Motif | Product Branding / Institutional Identity | Rod of Asclepius / Caduceus Medical Symbol
+C4 (26): Adenoids (Pharyngeal Tonsil) | Shared Airway and Swallowing Pathway | Nose and Throat Anatomy Diagram (noseandthroat.png) | ENT / Oral-Throat Screening Examination Context | Epiglottis | Eustachian Tube Opening | Frontal Sinus | Head and Neck Cancer Anatomical Site Reference | Hypopharynx | ICMR Screening Application Educational Module | Larynx (Voice Box) | Nasal Cavity
+C5 (22): package.json | browserslist | development | production | eslintConfig | extends | name | private | scripts | build | eject | start
+C6 (21): app.py | build_clinical_report() | decode_image() | demo_medsam_segment() | health() | load_medgemma() | load_medsam() | medgemma_report() | MedGemmaRequest | medsam_segment() | MedSAMRequest | on_startup()
+C7 (21): AI-Based Image Analysis (एआई-आधारित छवि विश्लेषण) | Data Privacy and Security (डेटा गोपनीयता और सुरक्षा) | Early Detection Improves Outcomes Rationale | Four-Feature Icon List (Brain, Camera, Clock, Lock) | Oral Cancer AI Detection Hindi Awareness Graphic | Hindi (Devanagari) Localization | ICMR Oral Cancer Screening Program Context | Image Upload or Camera Capture (छवि अपलोड या कैमरा कैप्चर) | Intraoral Clinical Photograph Sample | Landing Page Hero / Marketing Asset Role | Leukoplakia / Premalignant Lesion Differential | Multilingual Asset Variant Set
+C8 (18): 3D Cloth Simulation Render Technique | 3840x2160 16:9 Widescreen Canvas | Background Image Asset (background.jpg) | Clinical Calm and Institutional Trust Tone | CSS background-image / img src Binding Point | Rationale: Pale Field Requires Dark Foreground Text | Lower-Left to Upper-Right Diagonal Visual Flow | Flowing Translucent Silk Ribbon Motif | Full-Bleed Hero / Landing Backdrop Usage | ICMR Health Research Portal Branding Context | Light Theme Only Palette Constraint | Login / Auth Screen Backdrop Usage
+C9 (18): Logo Alt-Text / Accessibility Requirement | Bilingual (Hindi/English) Branding Convention | Rationale: Brand Usage Constraint (logo must not be recolored or redrawn) | C-DAC (Centre for Development of Advanced Computing) | C-DAC Logo Image Asset | Devanagari Wordmark (सीडैक) | Government of India | Header/Footer Partner Logo Placement | ICMR (Indian Council of Medical Research) | ICMR Project Application (host product) | Rationale: Institutional Trust / Government Provenance Signal | Latin Wordmark (CDAC)
+C10 (18): Tablet/Laptop Device for Image Capture and Data Entry | Blue-Violet Fluorescence Illumination | Bundler-Imported Asset (src/assets/images) | Hospital Clinical Examination Room | Clinician Team in White Coats | Design Intent: Real-World Clinical Credibility | Reclining Dental/Examination Chair | Authentic Field Documentation Photography | Handheld Gun-Style Optical Imaging Device | ICMR Medical Research Program Context | Indian Public Healthcare Facility Setting | Oral Cancer Early Detection
+C11 (17): App Header and Splash Screen Usage | Oral Cancer Logo Image Asset | Oral Cancer Product Brand Mark | Dark Background Composition | Dark Theme UI Context | Human Head Profile Glyph | Horizontal Icon-Plus-Text Lockup | ICMR Project Branding Association | Indigo Blue Brand Palette | Single-Weight Line Art Outline Style | Medical Screening Product Identity | Neon Glow Visual Treatment
+C12 (16): Application Header / Institutional Branding Slot | GMCH Logo (PNG asset) | Caduceus / Serpent-and-Staff Medical Emblem | Chandigarh (City / Union Territory) | GMCH as Clinical / Data-Collection Site | Govt. Medical College Chandigarh (GMCH) | Circular Institutional Seal / Crest Format | gmch_logo.jpg (sibling format variant) | Laurel Wreath Motif | Flanking Medical Cross Symbols | Monochrome Black-and-White Line Art Rendering | Motto: In Service of Humanity
+C13 (16): Pillar / Lotus Emblem Motif | Rationale: Government Sponsorship and Official Endorsement Signal | Hindi/Devanagari Bilingual Organization Name | ICMR | Indian Council of Medical Research | ICMR Logo Image Asset | Medical / Biomedical Research Domain | Navy Blue and Orange Brand Palette | New Delhi (Headquarters) | ICMR Circular Official Seal Emblem | Application Brand Identity / Header Branding | icmr_project Application Context
+C14 (15): Oral Sample 1 Clinical Intraoral Photograph | Transparent Plastic Cheek Retractor | Standardized Intraoral Photography Protocol | Dentition and Gingiva Visual Landmarks | Flash Illumination and Specular Saliva Highlights | Lateral Border of Tongue (Anatomical Site) | Lesion Classification Model Input | Lesion Size Measurement | White Verrucous Leukoplakia-Like Lesion | Gloved-Finger Manual Tissue Retraction | Metric Ruler Scale Reference Card | Oral Potentially Malignant Disorder (OPMD)
+C15 (15): Oral Sample 2 (Intraoral Clinical Photograph) | Red-White Color and Texture Feature Cue | Demo Inference Input for Screening UI | Erythroplakic (Red Velvety) Patch | Central Yellow Fibrinous Slough / Necrotic Crater | Retracted Intraoral Capture Protocol | Irregular Rolled Lesion Margin | Lateral / Ventral Tongue and Floor-of-Mouth Site | Oral Potentially Malignant Disorder (OPMD) Class | Suspected Oral Squamous Cell Carcinoma | Positive/High-Risk Case Exemplar Rationale | Public Static Sample Asset (public/samples)
+C16 (15): Truncated Oral Image Asset | Buccal Mucosa / Soft Tissue Surface | Capture Guidance / Retake Prompt UI | Cheek Retractor / Intraoral Instrument | Visible Dentition / Tooth Surfaces | Autofluorescence / Narrow-Band Imaging Modality | Frontend Static Image Asset Bundle | Green Channel Dominant Color Cast | ICMR Oral Cancer Screening Program | Image Quality Validation / Rejection Sample | Intraoral Close-Up View | Low-Light Underexposed Capture
+C17 (14): Application Branding Identity | Oral Cancer Logo Image (Mouth + Ribbon Mark) | Cancer Awareness Ribbon Symbol | Horizontal Logo Lockup (Icon Left, Type Right) | ICMR Public Health Campaign Context | Indigo / Navy Brand Color (Single-Ink Palette) | Open Mouth Pictogram (Lips, Teeth, Tongue) | Oral Cancer Screening / Awareness Domain | Patient-Facing UI Header / Splash Usage | Product Mark Variant (Flat Solid-Fill Logo) | Sibling Logo Asset oral_cancer_logo.png (Head-Profile Neon Variant) | Transparent-Background PNG Raster
+C18 (13): Ministry of Health India Logo Asset | Ashoka Chakra Dharma Wheel | Bilingual Hindi-English Wordmark | Frontend src/assets/images Static Asset Pipeline | Rationale: Signal Official Government Backing | Government of India | Indian Council of Medical Research (ICMR) | Institutional Branding Role in UI Header/Footer | Ministry of Health and Family Welfare (MoHFW) | Monochrome Transparent Logo Lockup | Indian Public Health / Family Welfare Domain | Satyameva Jayate National Motto
+C19 (13): Annotated Training / Ground-Truth Sample | Tissue Autofluorescence Imaging Modality | Buccal Mucosa / Retracted Lip Region | Clinician Result Review / Demo Asset | Fluorescence Oral Cavity Image (Detection Example) | High-Contrast Red-on-Green Overlay Design Choice | Intraoral Retractor-Assisted Capture Setup | Loss-of-Fluorescence Dark Region | Model Detection Output (Region + Label) | Oral Cancer Screening Workflow | Freeform Polygon Segmentation Overlay | SCC Class Label (Squamous Cell Carcinoma)
+C20 (11): Clinical Credibility and Trust Imagery Intent | Automated Diagnostic / Sequencing Instrument | Third-Party 'freenome' Lab Coat Branding | ICMR Oral Cancer Screening Project Context | Two Lab Scientists Operating Instrument | Landing Page Hero / About Section Slot | Legacy Clinician Photo (doctors_old.jpg) | PPE and Biosafety Depiction (Gloves, Goggles, Lab Coats) | Square 600x600 Crop Format | External Stock Photo Provenance | Superseded Variant of doctors.jpg
+C21 (11): Fit India Movement | Government Endorsement Branding in Product Identity | Government of India | ICMR Health Initiative Context | Fit India Logo Image Asset (fitindia.png) | Ministry of Youth Affairs and Sports | Partner / Affiliation Logo Strip UI Element | Physical Fitness and Public Health Promotion | Satyameva Jayate (National Motto Inscription) | State Emblem of India (Lion Capital of Ashoka) | Indian Tricolour Brand Palette (Saffron, Navy, Green)
+C22 (11): MedAIPanel.jsx | MedAIPanel() | SettingsPanel.jsx | SettingsPanel() | medAIClient.js | callMedGemmaReport() | callMedSAMSegment() | checkBackendHealth() | demoMedGemmaReport() | demoMedSAMPoints() | toBase64()
+C23 (8): manifest.json | background_color | display | icons | name | short_name | start_url | theme_color
+C24 (7): bcryptjs | cors | dependencies | bcryptjs | cors | react-router-dom | react-router-dom
+C25 (4): temp_DataAnnotation.jsx | CANCER_TYPES_MAP | DataAnnotation() | DEFAULT_DEMO_ANNOTATIONS
+C26 (3): train_deepnet.py | Python script to train DeepNet and MedSAM models on Excel/CSV dataset… | train_models_from_excel()
+C27 (3): temp_DataAnnotation_latest.jsx | CANCER_TYPES_MAP | DataAnnotation()
+C28 (2): download_medsam.py | download_with_progress()
+C29 (2): dotenv | dotenv
+C30 (2): express | express
+C31 (2): fabric | fabric
+C32 (2): html2canvas | html2canvas
+C33 (2): i18next | i18next
+C34 (2): i18next-browser-languagedetector | i18next-browser-languagedetector
+C35 (2): jsonwebtoken | jsonwebtoken
+C36 (2): jspdf | jspdf
+C37 (2): konva | konva
+C38 (2): mongoose | mongoose
+C39 (2): react | react
+C40 (2): react-dom | react-dom
+C41 (2): react-i18next | react-i18next
+C42 (2): react-icons | react-icons
+C43 (2): react-konva | react-konva
+C44 (2): @react-native-picker/picker | @react-native-picker/picker
+C45 (2): react-scripts | react-scripts
+C46 (2): recharts | recharts
+C47 (2): @testing-library/dom | @testing-library/dom
+C48 (2): @testing-library/jest-dom | @testing-library/jest-dom
+C49 (2): @testing-library/react | @testing-library/react
+C50 (2): @testing-library/user-event | @testing-library/user-event
+C51 (2): web-vitals | web-vitals
+C52 (2): Loader.js | Loader()
+C53 (2): Toolbar.jsx | Toolbar()
+C54 (2): ForgotPassword.jsx | ForgotPassword()
+C55 (2): Intro.jsx | Intro()
+C56 (2): reportWebVitals.js | reportWebVitals()
+C57 (1): setupTests.js
+C58 (1): web-vitals

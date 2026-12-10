@@ -1,0 +1,20 @@
+[
+  {
+    "id": "P001",
+    "name": "John Doe",
+    "age": 45,
+    "gender": "Male",
+    "phone": "9876543210",
+    "address": "Delhi, India",
+    "createdAt": "2025-01-15"
+  },
+  {
+    "id": "P002",
+    "name": "Mary Smith",
+    "age": 50,
+    "gender": "Female",
+    "phone": "9876501234",
+    "address": "Mumbai, India",
+    "createdAt": "2025-01-20"
+  }
+]

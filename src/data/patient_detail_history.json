@@ -1,0 +1,16 @@
+[
+  {
+    "patientId": "P001",
+    "visits": 5,
+    "diagnosis": "Oral Cancer",
+    "treatment": "Chemotherapy",
+    "allergies": "Penicillin"
+  },
+  {
+    "patientId": "P002",
+    "visits": 2,
+    "diagnosis": "Normal",
+    "treatment": "None",
+    "allergies": "None"
+  }
+]
