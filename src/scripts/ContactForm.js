@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import '../assets/styles/ContactForm.css';
 import { useTranslation } from 'react-i18next';
-import { FaPaperPlane, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt, FaCheckCircle, FaSpinner } from 'react-icons/fa';
+import { FaPaperPlane, FaPhoneAlt, FaFax, FaEnvelope, FaMapMarkerAlt, FaCheckCircle, FaSpinner } from 'react-icons/fa';
 
 const ContactForm = () => {
   const { t } = useTranslation();
@@ -77,7 +77,7 @@ const ContactForm = () => {
     if (!emailTrimmed) {
       err.email = 'Institutional email is required.';
     } else if (!emailRegex.test(emailTrimmed)) {
-      err.email = 'Please enter a valid email address (e.g. name@icmr.gov.in).';
+      err.email = 'Please enter a valid email address (e.g. name@cdac.in).';
     }
 
     // Message (optional, but enforce max length)
@@ -166,7 +166,15 @@ const ContactForm = () => {
                 <div className="point-icon"><FaPhoneAlt /></div>
                 <div>
                   <strong>{t('label_helpline')}</strong>
-                  <p>+91-11-26588895 / +91-11-26588980</p>
+                  <p>+91-172-2237052-55 / +91-172-6619000</p>
+                </div>
+              </div>
+
+              <div className="contact-point-item">
+                <div className="point-icon"><FaFax /></div>
+                <div>
+                  <strong>{t('label_fax')}</strong>
+                  <p>+91-172-2237050 / +91-172-2237051</p>
                 </div>
               </div>
 
@@ -174,7 +182,7 @@ const ContactForm = () => {
                 <div className="point-icon"><FaEnvelope /></div>
                 <div>
                   <strong>{t('label_email')}</strong>
-                  <p>support.oralcancer@icmr.gov.in</p>
+                  <p>enquiry-mohali@cdac.in</p>
                 </div>
               </div>
             </div>
@@ -277,7 +285,7 @@ const ContactForm = () => {
                     type="email"
                     name="email"
                     className={`ux4g-input ${errors.email ? 'is-invalid' : ''}`}
-                    placeholder="name@icmr.gov.in"
+                    placeholder="name@cdac.in"
                     value={formData.email}
                     onChange={handleChange}
                     aria-invalid={!!errors.email}

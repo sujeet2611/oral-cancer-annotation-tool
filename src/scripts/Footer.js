@@ -1,7 +1,7 @@
 import React from 'react';
 import '../assets/styles/Footer.css';
 import { useTranslation } from 'react-i18next';
-import { FaExternalLinkAlt, FaShieldAlt, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt, FaPlane, FaTrain } from 'react-icons/fa';
+import { FaExternalLinkAlt, FaPhoneAlt, FaFax, FaEnvelope, FaMapMarkerAlt, FaPlane, FaTrain } from 'react-icons/fa';
 
 const Footer = () => {
   const { t } = useTranslation();
@@ -20,10 +20,6 @@ const Footer = () => {
             <p className="footer-desc">
               {t('footer_desc')}
             </p>
-            <div className="footer-gov-badge">
-              <FaShieldAlt aria-hidden="true" />
-              <span>{t('footer_badge')}</span>
-            </div>
           </div>
 
           {/* Column 2: Useful National Portals */}
@@ -31,14 +27,8 @@ const Footer = () => {
             <h3 className="footer-heading">{t('footer_heading_1')}</h3>
             <ul className="footer-link-list">
               <li>
-                <a href="https://icmr.gov.in" target="_blank" rel="noopener noreferrer">
-                  <span>{t('link_icmr')}</span>
-                  <FaExternalLinkAlt className="ext-icon" aria-hidden="true" />
-                </a>
-              </li>
-              <li>
-                <a href="https://nhm.gov.in" target="_blank" rel="noopener noreferrer">
-                  <span>{t('link1')}</span>
+                <a href="https://cdac.in" target="_blank" rel="noopener noreferrer">
+                  <span>{t('link_cdac')}</span>
                   <FaExternalLinkAlt className="ext-icon" aria-hidden="true" />
                 </a>
               </li>
@@ -49,8 +39,14 @@ const Footer = () => {
                 </a>
               </li>
               <li>
-                <a href="https://cdac.in" target="_blank" rel="noopener noreferrer">
-                  <span>{t('link_cdac')}</span>
+                <a href="https://icmr.gov.in" target="_blank" rel="noopener noreferrer">
+                  <span>{t('link_icmr')}</span>
+                  <FaExternalLinkAlt className="ext-icon" aria-hidden="true" />
+                </a>
+              </li>
+              <li>
+                <a href="https://nhm.gov.in" target="_blank" rel="noopener noreferrer">
+                  <span>{t('link1')}</span>
                   <FaExternalLinkAlt className="ext-icon" aria-hidden="true" />
                 </a>
               </li>
@@ -69,21 +65,25 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Column 3: Contact & Nodal Office */}
+          {/* Column 3: Contact & Nodal Office (C-DAC Mohali) */}
           <div className="footer-col contact-col">
             <h3 className="footer-heading">{t('footer_heading2')}</h3>
             <div className="footer-contact-items">
               <div className="footer-contact-item">
                 <FaMapMarkerAlt className="footer-icon" aria-hidden="true" />
-                <span>{t('location')}, {t('address')}</span>
+                <span>{t('location')} — {t('address')}</span>
               </div>
               <div className="footer-contact-item">
                 <FaPhoneAlt className="footer-icon" aria-hidden="true" />
                 <span>{t('contacts')}</span>
               </div>
               <div className="footer-contact-item">
+                <FaFax className="footer-icon" aria-hidden="true" />
+                <span>{t('fax_info')}</span>
+              </div>
+              <div className="footer-contact-item">
                 <FaEnvelope className="footer-icon" aria-hidden="true" />
-                <span>support.oralcancer@icmr.gov.in</span>
+                <span>enquiry-mohali@cdac.in</span>
               </div>
             </div>
           </div>
